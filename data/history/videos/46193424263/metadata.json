@@ -1,0 +1,185 @@
+{
+  "script": {
+    "title": "How a NASA Orbiter Mapped Every Metre of the Moon",
+    "description": "Since 2009, NASA's Lunar Reconnaissance Orbiter has circled the Moon, capturing unprecedented details of its battered surface. From permanently shadowed polar craters to preserved Apollo landing sites, here is our neighbour seen anew.",
+    "hook_card": "The Moon Mapped in Detail",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c01",
+        "narration": "The Moon is 3,474 kilometres wide and sits 384,400 kilometres away from Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c02",
+        "narration": "The South Pole-Aitken basin spans about 2,500 kilometres across and drops 8 kilometres deep.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c00",
+        "narration": "With no wind or rain, the footprints left by astronauts will last for millions of years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c01",
+        "narration": "Impacts scarred the surface, creating Tycho crater, 86 kilometres wide with a 2-kilometre central peak.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c03",
+        "narration": "At the lunar poles, deep crater floors have not seen sunlight in billions of years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c04",
+        "narration": "These shadowed crater floors stay colder than minus 230 degrees Celsius and hold water ice.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c02",
+        "narration": "This ancient, heavily cratered world continues its slow journey through space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c04",
+        "narration": "As it orbits, the Moon quietly drifts outward by 3.8 centimetres every single year.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre. The Moon is 3,474 kilometres wide and sits 384,400 kilometres away from Earth. The South Pole-Aitken basin spans about 2,500 kilometres across and drops 8 kilometres deep. With no wind or rain, the footprints left by astronauts will last for millions of years. Impacts scarred the surface, creating Tycho crater, 86 kilometres wide with a 2-kilometre central peak. At the lunar poles, deep crater floors have not seen sunlight in billions of years. These shadowed crater floors stay colder than minus 230 degrees Celsius and hold water ice. This ancient, heavily cratered world continues its slow journey through space. As it orbits, the Moon quietly drifts outward by 3.8 centimetres every single year.",
+    "event": {
+      "id": "film_moon-tour_20261128T214900896130Z",
+      "title": "The Moon Mapped in Detail",
+      "series": "NASA footage",
+      "issue": "moon-tour",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "moon-tour",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+        "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+        "https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+      ]
+    },
+    "scenario": "moon-tour",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre.",
+        "label": "NASA · LRO · 2011",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "The Moon is 3,474 kilometres wide and sits 384,400 kilometres away from Earth.",
+        "label": "NASA · LRO · 2011",
+        "callout": {
+          "value": "3.8 cm",
+          "label": "farther away every year"
+        }
+      },
+      {
+        "clip": "c02",
+        "narration": "The South Pole-Aitken basin spans about 2,500 kilometres across and drops 8 kilometres deep.",
+        "label": "NASA · LRO · 2019",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "With no wind or rain, the footprints left by astronauts will last for millions of years.",
+        "label": "NASA · LRO · 2011",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "Impacts scarred the surface, creating Tycho crater, 86 kilometres wide with a 2-kilometre central peak.",
+        "label": "NASA · LRO · 2011",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "At the lunar poles, deep crater floors have not seen sunlight in billions of years.",
+        "label": "NASA · LRO · 2021",
+        "callout": {
+          "value": "-230 °C",
+          "label": "inside polar craters"
+        }
+      },
+      {
+        "clip": "c04",
+        "narration": "These shadowed crater floors stay colder than minus 230 degrees Celsius and hold water ice.",
+        "label": "NASA · LRO · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "This ancient, heavily cratered world continues its slow journey through space.",
+        "label": "NASA · LRO · 2019",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "As it orbits, the Moon quietly drifts outward by 3.8 centimetres every single year.",
+        "label": "NASA · LRO · 2021",
+        "callout": null
+      }
+    ],
+    "closing": "The footprints remain untouched in the silence.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "Since 2009, NASA's Lunar Reconnaissance Orbiter has circled the Moon, capturing unprecedented details of its battered surface. From permanently shadowed polar craters to preserved Apollo landing sites, here is our neighbour seen anew.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: Genna Duberstein, Ernie Wright, Chris Smith — LRO PDS Release (https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS); David Ladd, Tom Waters, Ernie Wright — Lee Lincoln Scarp at the Apollo 17 Landing Site (https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover); ARC — Tour of NASA Moon Rover South Pole Landing Site (https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "How a NASA Orbiter Mapped Every Metre of the Moon\n\nSince 2009, NASA's Lunar Reconnaissance Orbiter has circled the Moon, capturing unprecedented details of its battered surface. From permanently shadowed polar craters to preserved Apollo landing sites, here is our neighbour seen anew.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
