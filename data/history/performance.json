@@ -6065,5 +6065,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "xgfoOD-MNkc",
+    "platform": "youtube",
+    "run_id": "46168011282",
+    "published_at": "2026-11-28T17:17:51+00:00",
+    "event": {
+      "title": "The windiest world in our system.",
+      "series": "NASA footage",
+      "issue": "neptune",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 7,
+      "words": 125,
+      "duration": 68.3,
+      "words_per_minute": 110,
+      "hook": "Neptune orbits so far from the Sun that its light takes over four hours to reach Earth.",
+      "hook_words": 17,
+      "title": "The fastest winds ever measured on a planet",
+      "title_length": 43,
+      "emphasis": {
+        "normal": 7
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

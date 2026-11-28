@@ -1,0 +1,132 @@
+{
+  "title": "The fastest winds ever measured on a planet",
+  "description": "Voyager 2 remains the only spacecraft to visit Neptune, revealing a world of supersonic winds and disappearing storms. This distant ice giant takes 165 years to complete a single orbit around the Sun.",
+  "hook_card": "The windiest world in our system.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c04",
+      "narration": "Neptune orbits so far from the Sun that its light takes over four hours to reach Earth.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c00",
+      "narration": "On August twenty-fifth, nineteen eighty-nine, Voyager two became the only spacecraft to ever visit this distant planet.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c04",
+      "narration": "The mission measured winds reaching two thousand kilometres per hour, the fastest speeds ever recorded on any planet.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c00",
+      "narration": "Voyager saw an Earth-sized storm called the Great Dark Spot, which had vanished when Hubble looked a few years later.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c03",
+      "narration": "The moon Triton orbits backwards and is likely a captured world from the Kuiper Belt with nitrogen geysers.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c01",
+      "narration": "Beyond Triton, other moons orbit this world where a single year lasts one hundred and sixty-five Earth years.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c02",
+      "narration": "No other spacecraft has visited this world, which sits four point five billion kilometres from the Sun.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Neptune orbits so far from the Sun that its light takes over four hours to reach Earth. On August twenty-fifth, nineteen eighty-nine, Voyager two became the only spacecraft to ever visit this distant planet. The mission measured winds reaching two thousand kilometres per hour, the fastest speeds ever recorded on any planet. Voyager saw an Earth-sized storm called the Great Dark Spot, which had vanished when Hubble looked a few years later. The moon Triton orbits backwards and is likely a captured world from the Kuiper Belt with nitrogen geysers. Beyond Triton, other moons orbit this world where a single year lasts one hundred and sixty-five Earth years. No other spacecraft has visited this world, which sits four point five billion kilometres from the Sun.",
+  "event": {
+    "id": "film_neptune_20261128T165955573590Z",
+    "title": "The windiest world in our system.",
+    "series": "NASA footage",
+    "issue": "neptune",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "neptune",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://esahubble.org/videos/ann1115a/",
+      "https://esahubble.org/videos/heic1904a/",
+      "https://esahubble.org/videos/heic2113b/"
+    ]
+  },
+  "scenario": "neptune",
+  "beats": [
+    {
+      "clip": "c04",
+      "narration": "Neptune orbits so far from the Sun that its light takes over four hours to reach Earth.",
+      "label": "NASA · HUBBLE · 2018",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "On August twenty-fifth, nineteen eighty-nine, Voyager two became the only spacecraft to ever visit this distant planet.",
+      "label": "NASA · VOYAGER 2 · 1989",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "The mission measured winds reaching two thousand kilometres per hour, the fastest speeds ever recorded on any planet.",
+      "label": "NASA · HUBBLE · 1994",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Voyager saw an Earth-sized storm called the Great Dark Spot, which had vanished when Hubble looked a few years later.",
+      "label": "NASA · VOYAGER 2 · 1989",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "The moon Triton orbits backwards and is likely a captured world from the Kuiper Belt with nitrogen geysers.",
+      "label": "NASA · VOYAGER 2 · 1989",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Beyond Triton, other moons orbit this world where a single year lasts one hundred and sixty-five Earth years.",
+      "label": "NASA · HUBBLE · 2013",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "No other spacecraft has visited this world, which sits four point five billion kilometres from the Sun.",
+      "label": "NASA · HUBBLE · 2013",
+      "callout": null
+    }
+  ],
+  "closing": "It remains the most distant world ever visited.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

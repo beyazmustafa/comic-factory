@@ -1,0 +1,261 @@
+{
+ "candidates": [
+  {
+   "id": "nasa:ksc_020105_why_jpl",
+   "title": "KSC-05-S-00036",
+   "date": "2005-02-03",
+   "source": "nasa"
+  },
+  {
+   "id": "svs:4667",
+   "title": "Neptune's Magnetosphere",
+   "date": "2018-07-27",
+   "source": "svs"
+  },
+  {
+   "id": "svs:4140",
+   "title": "Voyager 2 Trajectory through the Solar System",
+   "date": "2017-08-31",
+   "source": "svs"
+  },
+  {
+   "id": "svs:4145",
+   "title": "Neptune's Magnetosphere",
+   "date": "2017-07-12",
+   "source": "svs"
+  },
+  {
+   "id": "svs:4559",
+   "title": "Kepler Stares at Neptune",
+   "date": "2017-04-27",
+   "source": "svs"
+  },
+  {
+   "id": "svs:4087",
+   "title": "IBEX Heliotail Observations",
+   "date": "2013-07-10",
+   "source": "svs"
+  },
+  {
+   "id": "svs:3595",
+   "title": "Sentinels of the Heliosphere",
+   "date": "2009-07-27",
+   "source": "svs"
+  },
+  {
+   "id": "svs:3570",
+   "title": "NASA's Heliophysics Observatories Study the Sun and Geospace",
+   "date": "2008-12-15",
+   "source": "svs"
+  },
+  {
+   "id": "svs:20245",
+   "title": "Roman Space Telescope Orbit Diagrams",
+   "date": "2016-09-20",
+   "source": "svs"
+  },
+  {
+   "id": "svs:15092",
+   "title": "Tiny Worlds Discovered by Hubble and Webb",
+   "date": "2026-09-08",
+   "source": "svs"
+  },
+  {
+   "id": "svs:14840",
+   "title": "Why Is Neptune Glowing Like This?",
+   "date": "2025-05-20",
+   "source": "svs"
+  },
+  {
+   "id": "svs:14780",
+   "title": "NASA Scientists Spot Candidate for Speediest Exoplanet System",
+   "date": "2025-02-10",
+   "source": "svs"
+  },
+  {
+   "id": "svs:14397",
+   "title": "Neptune’s Disappearing Clouds Linked to the Solar Cycle",
+   "date": "2023-08-17",
+   "source": "svs"
+  },
+  {
+   "id": "hubble:search",
+   "title": "Advanced Search",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "hubble:heic1904a",
+   "title": "Animation of Neptune’s moon Hippocamp",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "hubble:heic1420a",
+   "title": "Zoom into HAT-P-11",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "hubble:ann1115a",
+   "title": "Neptune and its moons",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "hubble:heic2113c",
+   "title": "Hubble Takes a Grand Tour of the Solar System",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "hubble:heic2113b",
+   "title": "Pans of Hubble’s Grand Tour of the Solar System",
+   "date": "",
+   "source": "hubble"
+  },
+  {
+   "id": "webb:weic2214b",
+   "title": "Info and downloads",
+   "date": "",
+   "source": "webb"
+  },
+  {
+   "id": "webb:weic2214a",
+   "title": "Info and downloads",
+   "date": "",
+   "source": "webb"
+  }
+ ],
+ "ranked": [
+  "svs:14840",
+  "svs:14397",
+  "hubble:ann1115a",
+  "hubble:heic1904a",
+  "svs:4667",
+  "svs:4145",
+  "svs:4559",
+  "svs:4140",
+  "hubble:heic2113b",
+  "hubble:heic2113c",
+  "svs:15092",
+  "svs:20245"
+ ],
+ "judged": [
+  {
+   "id": "hubble:ann1115a",
+   "title": "Neptune and its moons",
+   "relevant": true,
+   "usable": true,
+   "quality": 7,
+   "kind": "visualization",
+   "what": "A rotating visualization of Neptune showing cloud patterns and atmospheric features against a black background.",
+   "excluded": [],
+   "stretches": [
+    {
+     "start": 0,
+     "end": 10,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Neptune rotating, showing its blue atmosphere and white cloud streaks.",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "id": "hubble:heic1904a",
+   "title": "Animation of Neptune’s moon Hippocamp",
+   "relevant": true,
+   "usable": true,
+   "quality": 8,
+   "kind": "animation",
+   "what": "Artist's animation of Neptune's small moon Hippocamp orbiting the blue gas giant.",
+   "excluded": [
+    0
+   ],
+   "stretches": [
+    {
+     "start": 1,
+     "end": 2,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Close-up of the small, irregular moon Hippocamp in deep space.",
+     "score": 7
+    },
+    {
+     "start": 3,
+     "end": 3,
+     "focus": [
+      0.15,
+      0.5
+     ],
+     "width": 0.6,
+     "shows": "Neptune and Hippocamp together in the frame.",
+     "score": 8
+    },
+    {
+     "start": 4,
+     "end": 5,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Detailed view of the cratered surface of Hippocamp.",
+     "score": 8
+    },
+    {
+     "start": 6,
+     "end": 7,
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "width": 0.6,
+     "shows": "Hippocamp passing in front of the crescent of Neptune.",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hubble:heic2113b",
+   "title": "Pans of Hubble’s Grand Tour of the Solar System",
+   "relevant": true,
+   "usable": true,
+   "quality": 9,
+   "kind": "footage",
+   "what": "Hubble Space Telescope views of Jupiter, Saturn, Uranus, and Neptune",
+   "excluded": [],
+   "stretches": [
+    {
+     "start": 8,
+     "end": 9,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Hubble Space Telescope view of Neptune showing atmospheric bands and dark spots",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "hubble:heic2113c",
+   "title": "Hubble Takes a Grand Tour of the Solar System",
+   "relevant": true,
+   "usable": false,
+   "quality": 7,
+   "kind": "footage",
+   "what": "A multi-panel collage showing Hubble observations of Jupiter, Saturn, Uranus, and Neptune.",
+   "excluded": [],
+   "stretches": []
+  }
+ ]
+}
