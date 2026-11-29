@@ -1,11 +1,11 @@
-run_id: 46287047865  attempt: 1  event: schedule
-produce step outcome: failure
---- data/runs/20261129T170022442019Z/run.json
+run_id: 46314389603  attempt: 1  event: schedule
+produce step outcome: success
+--- data/runs/20261129T215125326522Z/run.json
 {
   "schema": 2,
   "version": "",
-  "status": "failed",
-  "stage": "setup",
+  "status": "ready",
+  "stage": "Tamamlandı",
   "topic": "",
   "settings": {
     "target_seconds": 150,
@@ -40,27 +40,43 @@ produce step outcome: failure
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "46287047865",
-  "error": "SpeechFailure: 2. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir."
+  "run_id": "46314389603",
+  "technical_passed": true,
+  "quality_passed": true,
+  "video_sha256": "548d34335194b14b2ccb1346cccb3d823c8f9fc56da5ec72e1c6f1f2ce79660f",
+  "metadata_sha256": "931f8f58200bd5b3b72d904a94a3d9892b76fc147b2278e3f5295ff5fc6d5504",
+  "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
+  "api_calls": 33,
+  "duration": 71.17,
+  "voice": "Charon",
+  "event": {
+    "id": "film_sdo-sun_20261129T215125326522Z",
+    "title": "The Sun, every twelve seconds.",
+    "series": "NASA footage",
+    "issue": "sdo-sun",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "sdo-sun",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
+      "https://images.nasa.gov/details/GSFC_20150211_SDO_m11762_5Years",
+      "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+    ]
+  },
+  "localized": []
 }
---- data/runs/20261129T170022442019Z/diagnostics/provider_events.json
+--- data/runs/20261129T215125326522Z/diagnostics/provider_events.json
 [
   "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4862: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4862: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4862: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:5649: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor."
+  "Senaryo düzelti: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261129T170022442019Z/diagnostics/providers.json
+--- data/runs/20261129T215125326522Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-2.5-flash",
@@ -87,8 +103,8 @@ produce step outcome: failure
     "gemini-4-neon"
   ],
   "groq": [
-    "qwen/qwen3.8-27b",
     "openai/gpt-oss-20b",
+    "qwen/qwen3.8-27b",
     "openai/gpt-oss-120b"
   ],
   "errors": [],
@@ -186,95 +202,86 @@ produce step outcome: failure
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261129T170022442019Z/diagnostics/api_024.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=270 candidates_tokens_details=None prompt_token_count=1917 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=829\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 772,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"footage\",\n    \"what\": \"NASA SDO footage of an M6.7 solar flare and active regions in multiple extreme ultraviolet wavelengths.\",\n    \"text_frames\": [0, 6, 10, 11, 12],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 1,\n        \"end\": 5,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Full disk and close-up views of the Sun in orange and purple wavelengths showing a bright flare on the limb.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 7,\n        \"end\": 9,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Teal and pink-toned views of solar active regions and magnetic loops.\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261129T170022442019Z/diagnostics/api_042.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=271 candidates_tokens_details=None prompt_token_count=1862 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 709,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"footage\",\n    \"what\": \"High-resolution extreme ultraviolet footage of the Sun's atmosphere showing magnetic loops and active regions from the Solar Dynamics Observatory.\",\n    \"text_frames\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 23,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Continuous observation of the Sun in the 171 Angstrom wavelength, revealing the complex magnetic structure of the corona and evolving active regions.\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261129T170022442019Z/audio/chunk_001/failures.json
-[
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 19.4 sn); whisper-large-v3-turbo: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 19.4 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 19.1 sn); whisper-large-v3-turbo: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 19.1 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: ValueError: Geçersiz veya sırasız ses zamanları: ASR kelimesi 22.; whisper-large-v3-turbo: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 17.4 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: ValueError: Geçersiz veya sırasız ses zamanları: ASR kelimesi 22.; whisper-large-v3-turbo: 77.7/100 (duyulan: “The Sun is 1.39 million kilometers across, wide enough to fit 109 Earths. Glowing loops of”, 18.4 sn)"
-]
 --- studio.log (son 300 satır)
 → Konu: bennu
 Görüntü adayları: 52 (bennu)
 Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-Sıralanan aday: 12
-Çözümlenemedi svs:4886: ValueError: no usable rendition
+Sıralanan aday: 9
 Çözümlenemedi svs:5069: ValueError: no usable rendition
-Çözümlenen video: 10
-nasa:GSFC_20201021_M13745_TAG: elendi (6/10, footage) OSIRIS-REx Touch-And-Go (TAG) sample collection event at asteroid Benn
-Görüntü değerlendirme svs:4862: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme svs:4862: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme svs:4862: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
-svs:4862: elendi (7/10, visualization) A data-driven visualization of OSIRIS-REx's orbital trajectory and des
-svs:20360: kullanılır (9/10, visualization) A data-driven visualization of the OSIRIS-REx spacecraft performing th
-svs:5010: elendi (7/10, visualization) A data visualization showing surface height changes at the Nightingale
+Çözümlenen video: 8
+nasa:GSFC_20201021_M13745_TAG: elendi (6/10, animation) OSIRIS-REx Touch-And-Go sample collection coverage featuring animation
+svs:20360: kullanılır (8/10, animation) Data-driven animation showing OSIRIS-REx sampling asteroid Bennu's sur
+svs:4862: elendi (6/10, visualization) Visualization of OSIRIS-REx trajectory and maneuvers during the TAG ev
+svs:5010: elendi (6/10, visualization) Visualization of surface height changes on Bennu after the TAG event
+nasa:GSFC_20210415_M13837_Flyover: kullanılır (8/10, footage) Real imagery and visualizations from OSIRIS-REx showing asteroid Bennu
 Görüntü adayları: 4 (bennu, Commons)
 Sıralanan aday: 4
-Çözümlenemedi commons:OSIRIS-REx-AsteroidBennu-TakingSample-20201020.webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
 Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (no titles).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (long form).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
 Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (short form).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenen video: 0
-Kullanılır kesit: 1 (22 sn temiz görüntü)
-Konu atlandı (bennu): Yeterli temiz görüntü yok (1 kesit, 22 sn).
+Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (long form).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenen video: 1
+Kullanılır kesit: 3 (49 sn temiz görüntü)
+Konu atlandı (bennu): Yeterli temiz görüntü yok (3 kesit, 49 sn).
 → Konu: sdo-sun
 Görüntü adayları: 91 (sdo-sun)
 Sıralanan aday: 12
 Çözümlenen video: 12
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (8/10, footage) NASA's Solar Dynamics Observatory captures solar flares and coronal lo
-Görüntü değerlendirme svs:5649: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-svs:5649: elendi (8/10, footage) Four days of solar dynamics showing coronal loops and solar activity
-nasa:GSFC_20150211_SDO_m11762_5Years: kullanılır (9/10, footage) A five-year time-lapse of the Sun captured by the Solar Dynamics Obser
-nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) NASA Solar Dynamics Observatory footage of a mid-level solar flare and
-nasa:GSFC_20160426_SDO_m12224_SolarFlare: kullanılır (9/10, footage) NASA's Solar Dynamics Observatory captures an M6.7 solar flare and mag
-Kullanılır kesit: 8 (147 sn temiz görüntü)
+nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's Solar Dynamics Observatory views of an M6.7 solar flare in extr
+nasa:GSFC_20150211_SDO_m11762_5Years: kullanılır (9/10, footage) 5-year SDO solar observations showing different wavelengths of the Sun
+nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) NASA SDO extreme ultraviolet observations of a solar flare and magneti
+nasa:GSFC_20150630_SDO_m11908_ArchingEruption: kullanılır (9/10, footage) Extreme ultraviolet views from NASA's Solar Dynamics Observatory showi
+Kullanılır kesit: 8 (161 sn temiz görüntü)
 → Senaryo
+Senaryo düzelti: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 88.6/100 | whisper-large-v3
+Ses eşleştirme: 96.7/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 77.7/100 | whisper-large-v3
-Ses eşleştirme: 77.7/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 2
-Ses eşleştirme: 77.7/100 | whisper-large-v3
-Ses eşleştirme: 77.7/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 3
-Ses eşleştirme: 77.7/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 4
-Ses eşleştirme: 77.7/100 | whisper-large-v3-turbo
-HATA: 2. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir.
+Ses eşleştirme: 90.0/100 | whisper-large-v3
+Ses bölümü 3, deneme 1
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses bölümü 4, deneme 1
+Ses eşleştirme: 89.3/100 | whisper-large-v3
+→ Kurgu (71.2 sn, 8 beat, 8 kesit)
+  kurgu 10/71 sn
+  kurgu 20/71 sn
+  kurgu 30/71 sn
+  kurgu 40/71 sn
+  kurgu 50/71 sn
+  kurgu 60/71 sn
+  kurgu 70/71 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261129T215125326522Z/review.html
+
+==============================================================================
+YOUTUBE YÜKLEME
+==============================================================================
+
+Başlık: A satellite has watched the Sun non-stop since 2010 #Shorts
+Görünürlük: public
+
+Yükleme: %6
+Yükleme: %13
+Yükleme: %19
+Yükleme: %26
+Yükleme: %33
+Yükleme: %39
+Yükleme: %46
+Yükleme: %53
+Yükleme: %59
+Yükleme: %66
+Yükleme: %73
+Yükleme: %79
+Yükleme: %86
+Yükleme: %93
+Yükleme: %99
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=96TSLKlShNA&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+====================================================================
+COMIC FACTORY - INSTAGRAM REELS
+====================================================================
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261129T215125326522Z/video.mp4
+Boyut: 120.3 MB
+Açıklama uzunluğu: 392 karakter
+Cloudinary: video geçici olarak yükleniyor...
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 126127007. Maximum is 104857600.
