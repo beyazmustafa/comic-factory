@@ -1,6 +1,6 @@
-run_id: 46314389603  attempt: 1  event: schedule
+run_id: 46517581702  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261129T215125326522Z/run.json
+--- data/runs/20261130T213224941937Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,43 +40,40 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "46314389603",
+  "run_id": "46517581702",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "548d34335194b14b2ccb1346cccb3d823c8f9fc56da5ec72e1c6f1f2ce79660f",
-  "metadata_sha256": "931f8f58200bd5b3b72d904a94a3d9892b76fc147b2278e3f5295ff5fc6d5504",
+  "video_sha256": "fe08bf73bd7e2b57c6a6058b7e705831ab6833599ec2bd1fad1d94fcd8e57d20",
+  "metadata_sha256": "b3a25329ae59c85e9118a85cbdd2e63d0a6752090e89efb648361502a6543440",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 33,
-  "duration": 71.17,
+  "api_calls": 20,
+  "duration": 78.36,
   "voice": "Charon",
   "event": {
-    "id": "film_sdo-sun_20261129T215125326522Z",
-    "title": "The Sun, every twelve seconds.",
+    "id": "film_bennu_20261130T213224941937Z",
+    "title": "Touching an asteroid",
     "series": "NASA footage",
-    "issue": "sdo-sun",
+    "issue": "bennu",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "sdo-sun",
+    "scenario": "bennu",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
-      "https://images.nasa.gov/details/GSFC_20150211_SDO_m11762_5Years",
-      "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
-      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+      "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover"
     ]
   },
   "localized": []
 }
---- data/runs/20261129T215125326522Z/diagnostics/provider_events.json
+--- data/runs/20261130T213224941937Z/diagnostics/provider_events.json
 [
   "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Senaryo düzelti: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
 ]
---- data/runs/20261129T215125326522Z/diagnostics/providers.json
+--- data/runs/20261130T213224941937Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-2.5-flash",
@@ -103,9 +100,9 @@ produce step outcome: success
     "gemini-4-neon"
   ],
   "groq": [
+    "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b",
-    "openai/gpt-oss-120b"
+    "qwen/qwen3.8-27b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -208,80 +205,68 @@ Görüntü adayları: 52 (bennu)
 Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-Sıralanan aday: 9
-Çözümlenemedi svs:5069: ValueError: no usable rendition
-Çözümlenen video: 8
-nasa:GSFC_20201021_M13745_TAG: elendi (6/10, animation) OSIRIS-REx Touch-And-Go sample collection coverage featuring animation
-svs:20360: kullanılır (8/10, animation) Data-driven animation showing OSIRIS-REx sampling asteroid Bennu's sur
-svs:4862: elendi (6/10, visualization) Visualization of OSIRIS-REx trajectory and maneuvers during the TAG ev
-svs:5010: elendi (6/10, visualization) Visualization of surface height changes on Bennu after the TAG event
-nasa:GSFC_20210415_M13837_Flyover: kullanılır (8/10, footage) Real imagery and visualizations from OSIRIS-REx showing asteroid Bennu
+Sıralanan aday: 12
+Süre uygun değil nasa:GSFC_20210510_OSIRIS_Departure: 3540 sn
+Çözümlenemedi svs:5010: HTTPError: 503 Server Error: Service Unavailable for url: https://svs.gsfc.nasa.gov/api/5010
+Çözümlenemedi svs:4862: HTTPError: 503 Server Error: Service Unavailable for url: https://svs.gsfc.nasa.gov/api/4862
+Çözümlenemedi svs:5069: HTTPError: 503 Server Error: Service Unavailable for url: https://svs.gsfc.nasa.gov/api/5069
+Çözümlenemedi svs:20360: ReadTimeout: HTTPSConnectionPool(host='svs.gsfc.nasa.gov', port=443): Read timed out. (read timeout=40)
+Çözümlenemedi svs:4863: ReadTimeout: HTTPSConnectionPool(host='svs.gsfc.nasa.gov', port=443): Read timed out. (read timeout=40)
+Çözümlenen video: 6
+nasa:GSFC_20201021_M13745_TAG: elendi (6/10, footage) Coverage of the OSIRIS-REx Touch-And-Go sample collection event at ast
+nasa:GSFC_20210415_M13837_Flyover: kullanılır (8/10, footage) Footage and imagery showing the aftermath of OSIRIS-REx's sample colle
+Kesitte temiz pencere yok nasa:GSFC_20210415_M13837_Flyover 54-60 (yazı: 1, kesme: 5)
+nasa:GSFC_20201008_M13729_BennuTour: kullanılır (8/10, visualization) A 3D scientific visualization tour of asteroid Bennu based on OSIRIS-R
 Görüntü adayları: 4 (bennu, Commons)
 Sıralanan aday: 4
-Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (no titles).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (short form).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (long form).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenen video: 1
-Kullanılır kesit: 3 (49 sn temiz görüntü)
-Konu atlandı (bennu): Yeterli temiz görüntü yok (3 kesit, 49 sn).
-→ Konu: sdo-sun
-Görüntü adayları: 91 (sdo-sun)
-Sıralanan aday: 12
-Çözümlenen video: 12
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's Solar Dynamics Observatory views of an M6.7 solar flare in extr
-nasa:GSFC_20150211_SDO_m11762_5Years: kullanılır (9/10, footage) 5-year SDO solar observations showing different wavelengths of the Sun
-nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) NASA SDO extreme ultraviolet observations of a solar flare and magneti
-nasa:GSFC_20150630_SDO_m11908_ArchingEruption: kullanılır (9/10, footage) Extreme ultraviolet views from NASA's Solar Dynamics Observatory showi
-Kullanılır kesit: 8 (161 sn temiz görüntü)
+Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (no titles).webm: ValueError: file too large
+Çözümlenemedi commons:Asteroid Bennu's Surprising Surface Revealed by OSIRIS-REx (long form).webm: ValueError: file too large
+Çözümlenen video: 2
+Kullanılır kesit: 4 (80 sn temiz görüntü)
 → Senaryo
-Senaryo düzelti: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+Senaryo yeniden yazılıyor: Senaryo biçimi uygun değil (7 beat, 106 kelime).
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 96.7/100 | whisper-large-v3
+Ses eşleştirme: 99.8/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 90.0/100 | whisper-large-v3
+Ses eşleştirme: 99.8/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
 Ses eşleştirme: 100.0/100 | whisper-large-v3
-Ses bölümü 4, deneme 1
-Ses eşleştirme: 89.3/100 | whisper-large-v3
-→ Kurgu (71.2 sn, 8 beat, 8 kesit)
-  kurgu 10/71 sn
-  kurgu 20/71 sn
-  kurgu 30/71 sn
-  kurgu 40/71 sn
-  kurgu 50/71 sn
-  kurgu 60/71 sn
-  kurgu 70/71 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261129T215125326522Z/review.html
+→ Kurgu (78.4 sn, 9 beat, 4 kesit)
+  kurgu 10/78 sn
+  kurgu 20/78 sn
+  kurgu 30/78 sn
+  kurgu 40/78 sn
+  kurgu 50/78 sn
+  kurgu 60/78 sn
+  kurgu 70/78 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261130T213224941937Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: A satellite has watched the Sun non-stop since 2010 #Shorts
+Başlık: A space probe touched an asteroid to collect ancient dust #Shorts
 Görünürlük: public
 
-Yükleme: %6
-Yükleme: %13
-Yükleme: %19
-Yükleme: %26
-Yükleme: %33
-Yükleme: %39
+Yükleme: %7
+Yükleme: %15
+Yükleme: %23
+Yükleme: %31
+Yükleme: %38
 Yükleme: %46
-Yükleme: %53
-Yükleme: %59
-Yükleme: %66
-Yükleme: %73
-Yükleme: %79
-Yükleme: %86
+Yükleme: %54
+Yükleme: %62
+Yükleme: %69
+Yükleme: %77
+Yükleme: %85
 Yükleme: %93
-Yükleme: %99
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=96TSLKlShNA&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=quf3SXnDOzU&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261129T215125326522Z/video.mp4
-Boyut: 120.3 MB
-Açıklama uzunluğu: 392 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261130T213224941937Z/video.mp4
+Boyut: 103.1 MB
+Açıklama uzunluğu: 378 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 126127007. Maximum is 104857600.
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 108060603. Maximum is 104857600.
