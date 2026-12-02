@@ -1,0 +1,167 @@
+{
+  "title": "NASA is searching for an ocean on Jupiter's moon",
+  "description": "The Europa Clipper mission will investigate whether the icy moon Europa could support life within its vast subsurface ocean. Launched in 2024, the spacecraft will perform dozens of close flybys to study the moon's frozen crust and the liquid water beneath.",
+  "hook_card": "An ocean under the ice",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c03",
+      "narration": "Europa Clipper is the largest spacecraft NASA has ever built for a planetary mission, prepared here for its journey.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c00",
+      "narration": "Europa is a moon slightly smaller than our own, with a surface of water ice cracked by long reddish lines.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c05",
+      "narration": "Beneath fifteen to twenty-five kilometres of ice lies a salty ocean, kept liquid by Jupiter's gravitational flexing.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c01",
+      "narration": "Europa Clipper launched on fourteen October twenty-twenty-four, beginning its long journey toward the outer solar system.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "Built for a planetary mission, the spacecraft is designed to reach Jupiter in twenty-thirty.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c02",
+      "narration": "In space, the spacecraft deploys massive solar arrays that span about thirty metres from end to end.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c06",
+      "narration": "The spacecraft arrives at Jupiter in twenty-thirty to begin its close encounters with the icy moon.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c00",
+      "narration": "The mission will complete forty-nine flybys of Europa, with some passes dropping as low as twenty-five kilometres.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c05",
+      "narration": "Hidden beneath its cracked surface, this world may hold about twice the water of all Earth's oceans.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Europa Clipper is the largest spacecraft NASA has ever built for a planetary mission, prepared here for its journey. Europa is a moon slightly smaller than our own, with a surface of water ice cracked by long reddish lines. Beneath fifteen to twenty-five kilometres of ice lies a salty ocean, kept liquid by Jupiter's gravitational flexing. Europa Clipper launched on fourteen October twenty-twenty-four, beginning its long journey toward the outer solar system. Built for a planetary mission, the spacecraft is designed to reach Jupiter in twenty-thirty. In space, the spacecraft deploys massive solar arrays that span about thirty metres from end to end. The spacecraft arrives at Jupiter in twenty-thirty to begin its close encounters with the icy moon. The mission will complete forty-nine flybys of Europa, with some passes dropping as low as twenty-five kilometres. Hidden beneath its cracked surface, this world may hold about twice the water of all Earth's oceans.",
+  "event": {
+    "id": "film_europa_20261202T055620526733Z",
+    "title": "An ocean under the ice",
+    "series": "NASA footage",
+    "issue": "europa",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "europa",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://esahubble.org/videos/heic1322a/",
+      "https://esahubble.org/videos/heic1322b/",
+      "https://images.nasa.gov/details/2022-H1_V_EuropaClipper-4",
+      "https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations"
+    ]
+  },
+  "scenario": "europa",
+  "beats": [
+    {
+      "clip": "c03",
+      "narration": "Europa Clipper is the largest spacecraft NASA has ever built for a planetary mission, prepared here for its journey.",
+      "label": "NASA · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Europa is a moon slightly smaller than our own, with a surface of water ice cracked by long reddish lines.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Beneath fifteen to twenty-five kilometres of ice lies a salty ocean, kept liquid by Jupiter's gravitational flexing.",
+      "label": "NASA · 2024",
+      "callout": {
+        "value": "2×",
+        "label": "Earth's oceans, under the ice"
+      }
+    },
+    {
+      "clip": "c01",
+      "narration": "Europa Clipper launched on fourteen October twenty-twenty-four, beginning its long journey toward the outer solar system.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "Built for a planetary mission, the spacecraft is designed to reach Jupiter in twenty-thirty.",
+      "label": "NASA · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "In space, the spacecraft deploys massive solar arrays that span about thirty metres from end to end.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "The spacecraft arrives at Jupiter in twenty-thirty to begin its close encounters with the icy moon.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "The mission will complete forty-nine flybys of Europa, with some passes dropping as low as twenty-five kilometres.",
+      "label": "NASA · 2024",
+      "callout": {
+        "value": "49",
+        "label": "flybys planned"
+      }
+    },
+    {
+      "clip": "c05",
+      "narration": "Hidden beneath its cracked surface, this world may hold about twice the water of all Earth's oceans.",
+      "label": "NASA · 2024",
+      "callout": null
+    }
+  ],
+  "closing": "The spacecraft arrives at Jupiter in 2030.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

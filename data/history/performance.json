@@ -6270,5 +6270,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "0zwcVAtir68",
+    "platform": "youtube",
+    "run_id": "46820651138",
+    "published_at": "2026-12-02T06:25:50+00:00",
+    "event": {
+      "title": "An ocean under the ice",
+      "series": "NASA footage",
+      "issue": "europa",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 153,
+      "duration": 85.6,
+      "words_per_minute": 107,
+      "hook": "Europa Clipper is the largest spacecraft NASA has ever built for a planetary mission, prepared here for its journey.",
+      "hook_words": 19,
+      "title": "NASA is searching for an ocean on Jupiter's moon",
+      "title_length": 48,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
