@@ -1,6 +1,6 @@
-run_id: 47085345985  attempt: 1  event: schedule
+run_id: 47153601985  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261203T102316545717Z/run.json
+--- data/runs/20261203T164237169979Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,39 +40,36 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47085345985",
+  "run_id": "47153601985",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "a16d12ddde1eaa00cae99f6a3e04e17337a602171118aac9d4eb9b624c9ac318",
-  "metadata_sha256": "e4401fa9cf377bc734d465413edee36679a731a61b68e2f9c30698a999525d1d",
+  "video_sha256": "f78db076137912edc092d55bbe8d38f5f67d30cacf3a8cd58e80e25bf4c0b714",
+  "metadata_sha256": "567c86fa67383162dc8c9d3c36262f1089db6b987f388f46aeb0dbfb355ee3dc",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 58,
-  "duration": 94.79,
+  "api_calls": 53,
+  "duration": 76.79,
   "voice": "Charon",
   "event": {
-    "id": "film_hubble-servicing_20261203T102316545717Z",
-    "title": "The telescope that was born blind",
+    "id": "film_ingenuity_20261203T164237169979Z",
+    "title": "A helicopter on Mars.",
     "series": "NASA footage",
-    "issue": "hubble-servicing",
+    "issue": "ingenuity",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "hubble-servicing",
+    "scenario": "ingenuity",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://esahubble.org/videos/heic0907b/",
-      "https://esahubble.org/videos/heic1608c/",
-      "https://esahubble.org/videos/mountain-neb_4kultrahd/",
-      "https://images.nasa.gov/details/GSFC_20080519_HST_m10212_OutNaround",
-      "https://images.nasa.gov/details/GSFC_20080519_HST_m10213-SlowLook1",
-      "https://images.nasa.gov/details/GSFC_20080520_HST_m10214_Slow_Look2",
-      "https://images.nasa.gov/details/GSFC_20080520_HST_m10216_Whip_Pan"
+      "https://images.nasa.gov/details/JPL-20200429-TECHf-0002-Mars Helicopter Animation",
+      "https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "https://images.nasa.gov/details/JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "https://images.nasa.gov/details/JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080"
     ]
   },
   "localized": []
 }
---- data/runs/20261203T102316545717Z/diagnostics/provider_events.json
+--- data/runs/20261203T164237169979Z/diagnostics/provider_events.json
 [
   "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
@@ -80,19 +77,18 @@ produce step outcome: success
   "Görüntü adayları: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic0907b: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20080520_HST_m10216_Whip_Pan: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme hubble:heic1608c: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme hubble:heic1808b: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme hubble:heic1808b: gemini-3.5-flash-lite yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261203T102316545717Z/diagnostics/providers.json
+--- data/runs/20261203T164237169979Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -120,9 +116,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
-    "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b"
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -221,48 +217,47 @@ produce step outcome: success
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261203T102316545717Z/diagnostics/api_039.json
+--- data/runs/20261203T164237169979Z/diagnostics/api_018.json
 {
   "provider": "gemini",
   "model": "gemini-3-flash-preview",
   "info": {
     "finish_reason": "FinishReason.STOP",
     "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=173 candidates_tokens_details=None prompt_token_count=1840 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1092\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=177 candidates_tokens_details=None prompt_token_count=1886 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1080\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
   },
   "error": "JSON nesnesi gerekli.",
-  "response_length": 556,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"animation\",\n    \"what\": \"An artist's animation of the Hubble Space Telescope in orbit passing the camera and receding into the distance over Earth.\",\n    \"text_frames\": [],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 7,\n        \"focus\": [\n          0.5,\n          0.5\n        ],\n        \"width\": 0.6,\n        \"shows\": \"Hubble Space Telescope orbiting Earth with lens flare and atmospheric glow\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
+  "response_length": 553,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"The Ingenuity Mars Helicopter performing its historic first flight as seen from the Perseverance rover.\",\n    \"text_frames\": [\n      9\n    ],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 8,\n        \"focus\": [\n          0.5,\n          0.6\n        ],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity helicopter taking off, hovering, and landing on the Martian surface.\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
 }
---- data/runs/20261203T102316545717Z/diagnostics/api_042.json
+--- data/runs/20261203T164237169979Z/diagnostics/api_038.json
 {
   "provider": "gemini",
   "model": "gemini-3-flash-preview",
   "info": {
     "finish_reason": "FinishReason.STOP",
     "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=186 candidates_tokens_details=None prompt_token_count=1800 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=708\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=408 candidates_tokens_details=None prompt_token_count=1891 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
   },
   "error": "JSON nesnesi gerekli.",
-  "response_length": 573,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"footage\",\n    \"what\": \"A slow pan across the Bubble Nebula (NGC 7635) captured by the Hubble Space Telescope.\",\n    \"text_frames\": [],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 7,\n        \"focus\": [\n          0.5,\n          0.5\n        ],\n        \"width\": 0.32,\n        \"shows\": \"A cinematic pan across the glowing gas and dust of the Bubble Nebula, revealing the central star and the expanding shell of gas.\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
+  "response_length": 1157,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"Raw mission footage of the Ingenuity helicopter flying and landing on the Martian surface, captured by the Perseverance rover.\",\n    \"text_frames\": [0, 2, 8, 9],\n    \"people_frames\": [10],\n    \"stretches\": [\n      {\n        \"start\": 3,\n        \"end\": 5,\n        \"focus\": [0.8, 0.75],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity helicopter flying low over the Martian horizon\",\n        \"score\": 7\n      },\n      {\n        \"start\": 11,\n        \"end\": 14,\n        \"focus\": [0.78, 0.6],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity landing on the dusty Martian surface\",\n        \"score\": 8\n      },\n      {\n        \"start\": 15,\n        \"end\": 15,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Downward-facing navigation camera view of Ingenuity's shadow on Mars\",\n        \"score\": 9\n      },\n      {\n        \"start\": 21,\n        \"end\": 23,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Wide panoramic view of the Martian landscape from the rover's perspective\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
 }
---- data/runs/20261203T102316545717Z/diagnostics/api_045.json
+--- data/runs/20261203T164237169979Z/diagnostics/api_040.json
 {
   "provider": "gemini",
   "model": "gemini-3-flash-preview",
   "info": {
     "finish_reason": "FinishReason.STOP",
     "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=294 candidates_tokens_details=None prompt_token_count=1803 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1092\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=1040 candidates_tokens_details=None prompt_token_count=1870 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=795\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: '"
   },
   "error": "JSON nesnesi gerekli.",
-  "response_length": 817,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": false,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"A time-lapse comparison of the Lagoon Nebula's core captured by Hubble in 1996, 2015, and 2018.\",\n    \"text_frames\": [\n      0,\n      1,\n      3,\n      4,\n      6,\n      7\n    ],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 2,\n        \"end\": 2,\n        \"focus\": [\n          0.5,\n          0.5\n        ],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of the turbulent gas and dust in the Lagoon Nebula\",\n        \"score\": 8\n      },\n      {\n        \"start\": 5,\n        \"end\": 5,\n        \"focus\": [\n          0.5,\n          0.5\n        ],\n        \"width\": 0.32,\n        \"shows\": \"High-resolution view of the star-forming region in the Lagoon Nebula\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
-}
+  "response_length": 2907,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"animation\",\n    \"what\": \"An artist's animation of the Ingenuity helicopter and Perseverance rover on the Martian surface.\",\n    \"text_frames\": [],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 1,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"The Perseverance rover driving across the Martian landscape.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 2,\n        \"end\": 2,\n        \"focus\": [0.8, 0.5],\n        \"width\": 0.4,\n        \"shows\": \"Ingenuity helicopter standing on the surface near the rover.\",\n        \"score\": 7\n      },\n      {\n        \"start\": 3,\n        \"end\": 4,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Wide overhead view of the rover and helicopter on the red plains.\",\n        \"score\": 6\n      },\n      {\n        \"start\": 5,\n        \"end\": 6,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of Ingenuity spinning its rotors before takeoff.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 7,\n        \"end\": 7,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Perseverance rover observing from a distance.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 9,\n        \"end\": 10,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity lifting off and hovering.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 11,\n        \"end\": 11,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of the helicopter landing legs touching down.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 12,\n        \"end\": 13,\n        \"focus\": [0.5, 0.5],\n 
 --- studio.log (son 300 satır)
-→ Konu: hubble-servicing
-Görüntü adayları: 52 (hubble-servicing)
+→ Konu: ingenuity
+Görüntü adayları: 46 (ingenuity)
 Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
@@ -270,79 +265,41 @@ Görüntü adayları: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
 Sıralanan aday: 12
-Çözümlenemedi hubble:heic0202a: ValueError: no usable rendition
-Çözümlenemedi hubble:heic0202b: ValueError: no usable rendition
+Düşük çözünürlük nasa:JPL-20220527-M2020f-0001-NASAs_Ingenuity_Mars_Helicopter_Captures_Video_of_Record_Flight2: 640x480
+Süre uygun değil nasa:Mars Helicopter Flights VF 929 FINAL: 2941 sn
 Çözümlenen video: 10
-Görüntü değerlendirme hubble:heic0907b: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme hubble:heic0907b: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic0907b: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic0907b: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic0907b: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic0907b: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic0907b: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
-hubble:heic0907b: kullanılır (8/10, animation) Space Shuttle Atlantis in orbit with the Hubble Space Telescope
-nasa:GSFC_20080520_HST_m10214_Slow_Look2: kullanılır (9/10, footage) Cinematic orbital footage of the Hubble Space Telescope in its post-se
-nasa:GSFC_20080519_HST_m10213-SlowLook1: kullanılır (9/10, footage) The Hubble Space Telescope in orbit with Earth in the background, show
-nasa:GSFC_20080519_HST_m10212_OutNaround: kullanılır (9/10, animation) A cinematic artist's rendering of the Hubble Space Telescope in orbit 
-Görüntü değerlendirme nasa:GSFC_20080520_HST_m10216_Whip_Pan: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-nasa:GSFC_20080520_HST_m10216_Whip_Pan: kullanılır (8/10, animation) An animation of the Hubble Space Telescope in orbit passing by the cam
-hubble:mountain-neb_4kultrahd: kullanılır (9/10, visualization) A 3D visualization of the Mystic Mountain region in the Carina Nebula,
-Görüntü değerlendirme hubble:heic1608c: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-hubble:heic1608c: kullanılır (9/10, footage) Hubble Space Telescope pan across the Bubble Nebula
-Görüntü değerlendirme hubble:heic1808b: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme hubble:heic1808b: gemini-3.5-flash-lite yanıt vermiyor, bu koşuda atlanacak.
-hubble:heic1808b: konu dışı (5/10, footage) Time-lapse of the Lagoon Nebula
-Kullanılır kesit: 7 (131 sn temiz görüntü)
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
+nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: kullanılır (8/10, footage) Ingenuity helicopter flying in the Martian landscape filmed by Perseve
+nasa:JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video: kullanılır (8/10, footage) Raw Mastcam-Z footage of the Ingenuity helicopter's third flight on Ma
+Görüntü değerlendirme nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: kullanılır (8/10, footage) Ingenuity Mars helicopter flights captured by Perseverance rover camer
+Görüntü değerlendirme nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: kullanılır (8/10, animation) NASA's Ingenuity helicopter operating and flying on the Martian surfac
+Kullanılır kesit: 8 (175 sn temiz görüntü)
 → Senaryo
+Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 94.0/100 | whisper-large-v3
+Ses eşleştirme: 96.9/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses eşleştirme: 86.7/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 99.9/100 | whisper-large-v3-turbo
+Ses eşleştirme: 87.8/100 | whisper-large-v3
 Ses bölümü 4, deneme 1
 Ses eşleştirme: 100.0/100 | whisper-large-v3
-Ses bölümü 5, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
-→ Kurgu (94.8 sn, 10 beat, 7 kesit)
-  kurgu 10/95 sn
-  kurgu 20/95 sn
-  kurgu 30/95 sn
-  kurgu 40/95 sn
-  kurgu 50/95 sn
-  kurgu 60/95 sn
-  kurgu 70/95 sn
-  kurgu 80/95 sn
-  kurgu 90/95 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261203T102316545717Z/review.html
-
-==============================================================================
-YOUTUBE YÜKLEME
-==============================================================================
-
-Başlık: How Astronauts Repaired the Hubble Space Telescope #Shorts
-Görünürlük: public
-
-Yükleme: %7
-Yükleme: %15
-Yükleme: %22
-Yükleme: %30
-Yükleme: %37
-Yükleme: %45
-Yükleme: %52
-Yükleme: %60
-Yükleme: %68
-Yükleme: %75
-Yükleme: %83
-Yükleme: %90
-Yükleme: %98
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=6YPWU5KoK60&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
-====================================================================
-COMIC FACTORY - INSTAGRAM REELS
-====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261203T102316545717Z/video.mp4
-Boyut: 105.8 MB
-Açıklama uzunluğu: 367 karakter
-Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 110977583. Maximum is 104857600.
+→ Kurgu (76.8 sn, 9 beat, 8 kesit)
+  kurgu 10/77 sn
+  kurgu 20/77 sn
+  kurgu 30/77 sn
+  kurgu 40/77 sn
+  kurgu 50/77 sn
+  kurgu 60/77 sn
+  kurgu 70/77 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261203T164237169979Z/review.html
+Aynı başlıklı video son günlerde yayınlanmış (e_y_8yTcvTE); tekrar yüklenmedi.
