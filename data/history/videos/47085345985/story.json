@@ -1,0 +1,184 @@
+{
+  "title": "How Astronauts Repaired the Hubble Space Telescope",
+  "description": "After launching with a flawed mirror in 1990, the Hubble Space Telescope required five daring shuttle missions to fix its vision. These repairs transformed a blurry lens into our clearest window into the deep universe.",
+  "hook_card": "The telescope that was born blind",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c01",
+      "narration": "On 24 April 1990, Hubble launched with a 2.4-metre mirror that was ground to the wrong shape.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c03",
+      "narration": "The error was two microns, a fiftieth of a hair's width, which made the first images blurred.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c00",
+      "narration": "In December 1993, shuttle astronauts performed five spacewalks to install corrective optics and fix the telescope's vision.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c02",
+      "narration": "The 1993 mission made Hubble's vision sharp, allowing the observatory to begin its work in orbit.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "Hubble orbits about 540 kilometres up and circles the Earth once every 95 minutes.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c06",
+      "narration": "The telescope has made more than 1.6 million observations while traveling through its orbit around the Earth.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c00",
+      "narration": "Astronauts returned for five servicing missions in total, with the final repair mission taking place in 2009.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c05",
+      "narration": "Upgrades from these missions, including new cameras, gyroscopes, and solar panels, allowed the telescope to continue its work.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c03",
+      "narration": "Watch as the telescope continues its mission, having been maintained by shuttle crews between 1993 and 2009.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_009",
+      "panel_id": "c01",
+      "narration": "The telescope that began with blurred images now provides a sharp view of space after five servicing missions.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "On 24 April 1990, Hubble launched with a 2.4-metre mirror that was ground to the wrong shape. The error was two microns, a fiftieth of a hair's width, which made the first images blurred. In December 1993, shuttle astronauts performed five spacewalks to install corrective optics and fix the telescope's vision. The 1993 mission made Hubble's vision sharp, allowing the observatory to begin its work in orbit. Hubble orbits about 540 kilometres up and circles the Earth once every 95 minutes. The telescope has made more than 1.6 million observations while traveling through its orbit around the Earth. Astronauts returned for five servicing missions in total, with the final repair mission taking place in 2009. Upgrades from these missions, including new cameras, gyroscopes, and solar panels, allowed the telescope to continue its work. Watch as the telescope continues its mission, having been maintained by shuttle crews between 1993 and 2009. The telescope that began with blurred images now provides a sharp view of space after five servicing missions.",
+  "event": {
+    "id": "film_hubble-servicing_20261203T102316545717Z",
+    "title": "The telescope that was born blind",
+    "series": "NASA footage",
+    "issue": "hubble-servicing",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "hubble-servicing",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://esahubble.org/videos/heic0907b/",
+      "https://esahubble.org/videos/heic1608c/",
+      "https://esahubble.org/videos/mountain-neb_4kultrahd/",
+      "https://images.nasa.gov/details/GSFC_20080519_HST_m10212_OutNaround",
+      "https://images.nasa.gov/details/GSFC_20080519_HST_m10213-SlowLook1",
+      "https://images.nasa.gov/details/GSFC_20080520_HST_m10214_Slow_Look2",
+      "https://images.nasa.gov/details/GSFC_20080520_HST_m10216_Whip_Pan"
+    ]
+  },
+  "scenario": "hubble-servicing",
+  "beats": [
+    {
+      "clip": "c01",
+      "narration": "On 24 April 1990, Hubble launched with a 2.4-metre mirror that was ground to the wrong shape.",
+      "label": "NASA · HUBBLE · 1990",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "The error was two microns, a fiftieth of a hair's width, which made the first images blurred.",
+      "label": "NASA · HUBBLE · 1990",
+      "callout": {
+        "value": "2 microns",
+        "label": "the error in the mirror"
+      }
+    },
+    {
+      "clip": "c00",
+      "narration": "In December 1993, shuttle astronauts performed five spacewalks to install corrective optics and fix the telescope's vision.",
+      "label": "NASA · STS-61 · 1993",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "The 1993 mission made Hubble's vision sharp, allowing the observatory to begin its work in orbit.",
+      "label": "NASA · HUBBLE · 2002",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "Hubble orbits about 540 kilometres up and circles the Earth once every 95 minutes.",
+      "label": "NASA · HUBBLE · 2008",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "The telescope has made more than 1.6 million observations while traveling through its orbit around the Earth.",
+      "label": "NASA · BUBBLE NEBULA · 2016",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Astronauts returned for five servicing missions in total, with the final repair mission taking place in 2009.",
+      "label": "NASA · STS-125 · 2009",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Upgrades from these missions, including new cameras, gyroscopes, and solar panels, allowed the telescope to continue its work.",
+      "label": "NASA · MYSTIC MOUNTAIN · 2010",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "Watch as the telescope continues its mission, having been maintained by shuttle crews between 1993 and 2009.",
+      "label": "NASA · HUBBLE · 2024",
+      "callout": {
+        "value": "1.6 million",
+        "label": "observations"
+      }
+    },
+    {
+      "clip": "c01",
+      "narration": "The telescope that began with blurred images now provides a sharp view of space after five servicing missions.",
+      "label": "NASA · HUBBLE · 2008",
+      "callout": null
+    }
+  ],
+  "closing": "Hubble has made more than 1.6 million observations since 1990.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
