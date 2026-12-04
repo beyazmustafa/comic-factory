@@ -1,6 +1,6 @@
-run_id: 47383870219  attempt: 1  event: schedule
+run_id: 47434510386  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261204T171020992701Z/run.json
+--- data/runs/20261204T220422197255Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,42 +40,41 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47383870219",
+  "run_id": "47434510386",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "375894320757bce7c703e8a47a2b568a1bd523f43c429a0175a9ec317eecb607",
-  "metadata_sha256": "f6125df037740dfa536a6cd03e1a4eb00891f94ce8f4757d777d1c9bc6c017a2",
+  "video_sha256": "20c3485e65a104b569c9a039590aef76e55ac8ca15cd116304a8fdcfd52e48ba",
+  "metadata_sha256": "ca75a133144417dd1902899737dc19c4ace46a7e105845ff73494dac98cbc07c",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 20,
-  "duration": 66.44,
+  "api_calls": 27,
+  "duration": 76.41,
   "voice": "Charon",
   "event": {
-    "id": "film_launch-power_20261204T171020992701Z",
-    "title": "The most powerful machines ever built.",
+    "id": "film_hurricane_20261204T220422197255Z",
+    "title": "Inside the Eye",
     "series": "NASA footage",
-    "issue": "launch-power",
+    "issue": "hurricane",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "launch-power",
+    "scenario": "hurricane",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/Artemis I Launch 2022 CU tracking from Press Site_compressed",
-      "https://images.nasa.gov/details/KSC-1960s-MH-NAS01-0001-Apollo_Saturn_V_Crawler,_VAB_Pad_Film_To_Tape",
-      "https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
-      "https://images.nasa.gov/details/KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254"
+      "https://images.nasa.gov/details/iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+      "https://images.nasa.gov/details/jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "https://images.nasa.gov/details/jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008"
     ]
   },
   "localized": []
 }
---- data/runs/20261204T171020992701Z/diagnostics/provider_events.json
+--- data/runs/20261204T220422197255Z/diagnostics/provider_events.json
 [
   "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+  "Görüntü değerlendirme nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
 ]
---- data/runs/20261204T171020992701Z/diagnostics/providers.json
+--- data/runs/20261204T220422197255Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -103,9 +102,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
+    "openai/gpt-oss-20b",
     "openai/gpt-oss-120b",
-    "qwen/qwen3.8-27b",
-    "openai/gpt-oss-20b"
+    "qwen/qwen3.8-27b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -205,65 +204,53 @@ produce step outcome: success
   ]
 }
 --- studio.log (son 300 satır)
-→ Konu: launch-power
-Görüntü adayları: 49 (launch-power)
+→ Konu: spacewalk
+Görüntü adayları: 32 (spacewalk)
 Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-Sıralanan aday: 10
-Çözümlenen video: 10
-nasa:KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595: kullanılır (9/10, footage) Slow motion footage of NASA's Space Launch System launching for Artemi
-nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595: kullanılır (8/10, footage) Isolated launch views of the Artemis I Space Launch System rocket.
-nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595: üretilmiş program gibi (0 karede insan, 15/24 kare elendi); atlandı
-nasa:KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254: kullanılır (8/10, footage) Artemis I Space Launch System night launch footage
-nasa:Ultimate Saturn V Launch w Enhanced Sound: elendi (8/10, footage) Footage of Saturn V rocket launches with high quality engineering came
-nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed: kullanılır (8/10, footage) Artemis I Space Launch System night launch from Kennedy Space Center
-nasa:Artemis I Launches to the Moon (Official NASA Recap): elendi (8/10, footage) NASA recap of the Artemis I launch featuring launch footage, interview
-nasa:KSC-1960s-MH-NAS01-0001-Apollo_Saturn_V_Crawler,_VAB_Pad_Film_To_Tape: kullanılır (8/10, footage) Archival footage of the Saturn V rocket, mobile launcher platform, cra
-Kullanılır kesit: 8 (196 sn temiz görüntü)
+Sıralanan aday: 12
+Süre uygun değil svs:13566: 2779 sn
+Çözümlenen video: 11
+nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) Spacewalk exterior footage during the Expedition 61 battery charge-dis
+nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: üretilmiş program gibi (0 karede insan, 16/24 kare elendi); atlandı
+nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) Produced news report about the first all-woman spacewalk featuring pol
+nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: elendi (5/10, animation) Computer animation/CGI simulation of Russian Spacewalk 56 relocating a
+nasa:jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4: konu dışı (4/10, animation) Computer animation simulation of cosmonauts conducting a spacewalk on 
+Görüntü değerlendirme nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: kullanılır (7/10, animation) Computer animation demonstrating the planned U.S. Spacewalk 83 procedu
+Görüntü adayları: 4 (spacewalk, Commons)
+Sıralanan aday: 4
+Çözümlenemedi commons:U S Spacewalk 93 Animation (jsc2025m000112).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:U S Spacewalk 94 Animation – March 17, 2026 (jsc2026m000049).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenen video: 2
+Kullanılır kesit: 2 (51 sn temiz görüntü)
+Konu atlandı (spacewalk): Yeterli temiz görüntü yok (2 kesit, 51 sn).
+→ Konu: hurricane
+Görüntü adayları: 64 (hurricane)
+Sıralanan aday: 12
+Çözümlenen video: 12
+nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701: kullanılır (9/10, footage) International Space Station external camera views of Hurricane Beryl o
+nasa:jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008: kullanılır (9/10, footage) Views of Hurricane Milton captured from external cameras on the Intern
+nasa:iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926: kullanılır (8/10, footage) Live camera footage of Hurricane Helene over the Gulf of Mexico captur
+Kullanılır kesit: 8 (207 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 99.6/100 | whisper-large-v3
+Ses eşleştirme: 46.8/100 | whisper-large-v3
+Ses eşleştirme: 87.3/100 | whisper-large-v3-turbo
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses eşleştirme: 86.1/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 99.9/100 | whisper-large-v3
-→ Kurgu (66.4 sn, 8 beat, 8 kesit)
-  kurgu 10/66 sn
-  kurgu 20/66 sn
-  kurgu 30/66 sn
-  kurgu 40/66 sn
-  kurgu 50/66 sn
-  kurgu 60/66 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261204T171020992701Z/review.html
-
-==============================================================================
-YOUTUBE YÜKLEME
-==============================================================================
-
-Başlık: Comparing Saturn V and NASA's Artemis Launchers #Shorts
-Görünürlük: public
-
-Yükleme: %11
-Yükleme: %23
-Yükleme: %35
-Yükleme: %47
-Yükleme: %59
-Yükleme: %71
-Yükleme: %83
-Yükleme: %95
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=dXsqhQE9siM&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
-====================================================================
-COMIC FACTORY - INSTAGRAM REELS
-====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261204T171020992701Z/video.mp4
-Boyut: 66.9 MB
-Açıklama uzunluğu: 287 karakter
-Cloudinary: video geçici olarak yükleniyor...
-Cloudinary: video hazır.
-Cloudinary CDN erişimi kontrol ediliyor...
-Cloudinary CDN: video erişilebilir.
-Instagram: Reel container oluşturuluyor...
-Cloudinary: geçici video silindi (ok).
-instagram: yükleme başarısız, YouTube yayını korunuyor: Instagram API hatası: HTTP 401 - Error validating access token: Session has expired on Wednesday, 21-Oct-26 06:39:40 PDT. The current time is Friday, 04-Dec-26 09:30:48 PST. (code=190, subcode=0)
+Ses eşleştirme: 90.2/100 | whisper-large-v3
+Ses bölümü 4, deneme 1
+Ses eşleştirme: 86.0/100 | whisper-large-v3
+→ Kurgu (76.4 sn, 10 beat, 8 kesit)
+  kurgu 10/76 sn
+  kurgu 20/76 sn
+  kurgu 30/76 sn
+  kurgu 40/76 sn
+  kurgu 50/76 sn
+  kurgu 60/76 sn
+  kurgu 70/76 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261204T220422197255Z/review.html
+Aynı başlıklı video son günlerde yayınlanmış (6R56VEF-vyY); tekrar yüklenmedi.
