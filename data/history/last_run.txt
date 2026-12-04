@@ -1,6 +1,6 @@
-run_id: 47153601985  attempt: 1  event: schedule
+run_id: 47383870219  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261203T164237169979Z/run.json
+--- data/runs/20261204T171020992701Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,55 +40,42 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47153601985",
+  "run_id": "47383870219",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "f78db076137912edc092d55bbe8d38f5f67d30cacf3a8cd58e80e25bf4c0b714",
-  "metadata_sha256": "567c86fa67383162dc8c9d3c36262f1089db6b987f388f46aeb0dbfb355ee3dc",
+  "video_sha256": "375894320757bce7c703e8a47a2b568a1bd523f43c429a0175a9ec317eecb607",
+  "metadata_sha256": "f6125df037740dfa536a6cd03e1a4eb00891f94ce8f4757d777d1c9bc6c017a2",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 53,
-  "duration": 76.79,
+  "api_calls": 20,
+  "duration": 66.44,
   "voice": "Charon",
   "event": {
-    "id": "film_ingenuity_20261203T164237169979Z",
-    "title": "A helicopter on Mars.",
+    "id": "film_launch-power_20261204T171020992701Z",
+    "title": "The most powerful machines ever built.",
     "series": "NASA footage",
-    "issue": "ingenuity",
+    "issue": "launch-power",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "ingenuity",
+    "scenario": "launch-power",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/JPL-20200429-TECHf-0002-Mars Helicopter Animation",
-      "https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
-      "https://images.nasa.gov/details/JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
-      "https://images.nasa.gov/details/JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080"
+      "https://images.nasa.gov/details/Artemis I Launch 2022 CU tracking from Press Site_compressed",
+      "https://images.nasa.gov/details/KSC-1960s-MH-NAS01-0001-Apollo_Saturn_V_Crawler,_VAB_Pad_Film_To_Tape",
+      "https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+      "https://images.nasa.gov/details/KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254"
     ]
   },
   "localized": []
 }
---- data/runs/20261203T164237169979Z/diagnostics/provider_events.json
+--- data/runs/20261204T171020992701Z/diagnostics/provider_events.json
 [
   "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
   "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü adayları: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
 ]
---- data/runs/20261203T164237169979Z/diagnostics/providers.json
+--- data/runs/20261204T171020992701Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -116,9 +103,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
-    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b",
     "qwen/qwen3.8-27b",
-    "openai/gpt-oss-120b"
+    "openai/gpt-oss-20b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -217,89 +204,66 @@ produce step outcome: success
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261203T164237169979Z/diagnostics/api_018.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=177 candidates_tokens_details=None prompt_token_count=1886 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1080\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 553,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"The Ingenuity Mars Helicopter performing its historic first flight as seen from the Perseverance rover.\",\n    \"text_frames\": [\n      9\n    ],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 8,\n        \"focus\": [\n          0.5,\n          0.6\n        ],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity helicopter taking off, hovering, and landing on the Martian surface.\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261203T164237169979Z/diagnostics/api_038.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=408 candidates_tokens_details=None prompt_token_count=1891 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 1157,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"Raw mission footage of the Ingenuity helicopter flying and landing on the Martian surface, captured by the Perseverance rover.\",\n    \"text_frames\": [0, 2, 8, 9],\n    \"people_frames\": [10],\n    \"stretches\": [\n      {\n        \"start\": 3,\n        \"end\": 5,\n        \"focus\": [0.8, 0.75],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity helicopter flying low over the Martian horizon\",\n        \"score\": 7\n      },\n      {\n        \"start\": 11,\n        \"end\": 14,\n        \"focus\": [0.78, 0.6],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity landing on the dusty Martian surface\",\n        \"score\": 8\n      },\n      {\n        \"start\": 15,\n        \"end\": 15,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Downward-facing navigation camera view of Ingenuity's shadow on Mars\",\n        \"score\": 9\n      },\n      {\n        \"start\": 21,\n        \"end\": 23,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Wide panoramic view of the Martian landscape from the rover's perspective\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261203T164237169979Z/diagnostics/api_040.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=1040 candidates_tokens_details=None prompt_token_count=1870 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=795\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: '"
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 2907,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"animation\",\n    \"what\": \"An artist's animation of the Ingenuity helicopter and Perseverance rover on the Martian surface.\",\n    \"text_frames\": [],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 1,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"The Perseverance rover driving across the Martian landscape.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 2,\n        \"end\": 2,\n        \"focus\": [0.8, 0.5],\n        \"width\": 0.4,\n        \"shows\": \"Ingenuity helicopter standing on the surface near the rover.\",\n        \"score\": 7\n      },\n      {\n        \"start\": 3,\n        \"end\": 4,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Wide overhead view of the rover and helicopter on the red plains.\",\n        \"score\": 6\n      },\n      {\n        \"start\": 5,\n        \"end\": 6,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of Ingenuity spinning its rotors before takeoff.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 7,\n        \"end\": 7,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Perseverance rover observing from a distance.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 9,\n        \"end\": 10,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Ingenuity lifting off and hovering.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 11,\n        \"end\": 11,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of the helicopter landing legs touching down.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 12,\n        \"end\": 13,\n        \"focus\": [0.5, 0.5],\n 
 --- studio.log (son 300 satır)
-→ Konu: ingenuity
-Görüntü adayları: 46 (ingenuity)
+→ Konu: launch-power
+Görüntü adayları: 49 (launch-power)
 Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
 Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü adayları: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü adayları: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü adayları: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
-Sıralanan aday: 12
-Düşük çözünürlük nasa:JPL-20220527-M2020f-0001-NASAs_Ingenuity_Mars_Helicopter_Captures_Video_of_Record_Flight2: 640x480
-Süre uygun değil nasa:Mars Helicopter Flights VF 929 FINAL: 2941 sn
+Sıralanan aday: 10
 Çözümlenen video: 10
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
-nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight: kullanılır (8/10, footage) Ingenuity helicopter flying in the Martian landscape filmed by Perseve
-nasa:JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video: kullanılır (8/10, footage) Raw Mastcam-Z footage of the Ingenuity helicopter's third flight on Ma
-Görüntü değerlendirme nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080: kullanılır (8/10, footage) Ingenuity Mars helicopter flights captured by Perseverance rover camer
-Görüntü değerlendirme nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-nasa:JPL-20200429-TECHf-0002-Mars Helicopter Animation: kullanılır (8/10, animation) NASA's Ingenuity helicopter operating and flying on the Martian surfac
-Kullanılır kesit: 8 (175 sn temiz görüntü)
+nasa:KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595: kullanılır (9/10, footage) Slow motion footage of NASA's Space Launch System launching for Artemi
+nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595: kullanılır (8/10, footage) Isolated launch views of the Artemis I Space Launch System rocket.
+nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595: üretilmiş program gibi (0 karede insan, 15/24 kare elendi); atlandı
+nasa:KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254: kullanılır (8/10, footage) Artemis I Space Launch System night launch footage
+nasa:Ultimate Saturn V Launch w Enhanced Sound: elendi (8/10, footage) Footage of Saturn V rocket launches with high quality engineering came
+nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed: kullanılır (8/10, footage) Artemis I Space Launch System night launch from Kennedy Space Center
+nasa:Artemis I Launches to the Moon (Official NASA Recap): elendi (8/10, footage) NASA recap of the Artemis I launch featuring launch footage, interview
+nasa:KSC-1960s-MH-NAS01-0001-Apollo_Saturn_V_Crawler,_VAB_Pad_Film_To_Tape: kullanılır (8/10, footage) Archival footage of the Saturn V rocket, mobile launcher platform, cra
+Kullanılır kesit: 8 (196 sn temiz görüntü)
 → Senaryo
-Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 96.9/100 | whisper-large-v3
+Ses eşleştirme: 99.6/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 86.7/100 | whisper-large-v3
-Ses bölümü 3, deneme 1
-Ses eşleştirme: 87.8/100 | whisper-large-v3
-Ses bölümü 4, deneme 1
 Ses eşleştirme: 100.0/100 | whisper-large-v3
-→ Kurgu (76.8 sn, 9 beat, 8 kesit)
-  kurgu 10/77 sn
-  kurgu 20/77 sn
-  kurgu 30/77 sn
-  kurgu 40/77 sn
-  kurgu 50/77 sn
-  kurgu 60/77 sn
-  kurgu 70/77 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261203T164237169979Z/review.html
-Aynı başlıklı video son günlerde yayınlanmış (e_y_8yTcvTE); tekrar yüklenmedi.
+Ses bölümü 3, deneme 1
+Ses eşleştirme: 99.9/100 | whisper-large-v3
+→ Kurgu (66.4 sn, 8 beat, 8 kesit)
+  kurgu 10/66 sn
+  kurgu 20/66 sn
+  kurgu 30/66 sn
+  kurgu 40/66 sn
+  kurgu 50/66 sn
+  kurgu 60/66 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261204T171020992701Z/review.html
+
+==============================================================================
+YOUTUBE YÜKLEME
+==============================================================================
+
+Başlık: Comparing Saturn V and NASA's Artemis Launchers #Shorts
+Görünürlük: public
+
+Yükleme: %11
+Yükleme: %23
+Yükleme: %35
+Yükleme: %47
+Yükleme: %59
+Yükleme: %71
+Yükleme: %83
+Yükleme: %95
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=dXsqhQE9siM&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+====================================================================
+COMIC FACTORY - INSTAGRAM REELS
+====================================================================
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261204T171020992701Z/video.mp4
+Boyut: 66.9 MB
+Açıklama uzunluğu: 287 karakter
+Cloudinary: video geçici olarak yükleniyor...
+Cloudinary: video hazır.
+Cloudinary CDN erişimi kontrol ediliyor...
+Cloudinary CDN: video erişilebilir.
+Instagram: Reel container oluşturuluyor...
+Cloudinary: geçici video silindi (ok).
+instagram: yükleme başarısız, YouTube yayını korunuyor: Instagram API hatası: HTTP 401 - Error validating access token: Session has expired on Wednesday, 21-Oct-26 06:39:40 PDT. The current time is Friday, 04-Dec-26 09:30:48 PST. (code=190, subcode=0)
