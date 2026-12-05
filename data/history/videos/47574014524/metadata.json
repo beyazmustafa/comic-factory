@@ -1,0 +1,198 @@
+{
+  "script": {
+    "title": "What Working in Space Really Looks Like",
+    "description": "Step outside the International Space Station with astronauts working 400 kilometres above Earth. Learn the extreme conditions of every spacewalk.",
+    "hook_card": "Outside the Station",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "Astronauts work outside the International Space Station, capturing their view from cameras attached directly to their helmets.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c02",
+        "narration": "More than 270 spacewalks have been completed to build and repair this massive orbital complex over the years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c01",
+        "narration": "A protective spacesuit features 14 layers and weighs about 145 kilograms when measured on Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c03",
+        "narration": "In orbit the suit weighs nothing, but it still has to be moved by the astronaut inside.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c04",
+        "narration": "Astronauts breathe pure oxygen for hours beforehand because the suit pressure is a third of sea level.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c00",
+        "narration": "In sunlight the suit faces about plus 120 °C, plunging to about minus 150 °C in shadow.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c05",
+        "narration": "The space station circles Earth every 90 minutes, bringing a new sunrise with every single orbit.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c01",
+        "narration": "A standard spacewalk usually lasts six to eight hours as astronauts complete complex repairs in orbit.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c03",
+        "narration": "A small jetpack called SAFER is worn on the suit in case a primary tether ever fails.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_009",
+        "panel_id": "c02",
+        "narration": "The very first spacewalk was Alexei Leonov's in March 1965, which lasted just twelve minutes.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "Astronauts work outside the International Space Station, capturing their view from cameras attached directly to their helmets. More than 270 spacewalks have been completed to build and repair this massive orbital complex over the years. A protective spacesuit features 14 layers and weighs about 145 kilograms when measured on Earth. In orbit the suit weighs nothing, but it still has to be moved by the astronaut inside. Astronauts breathe pure oxygen for hours beforehand because the suit pressure is a third of sea level. In sunlight the suit faces about plus 120 °C, plunging to about minus 150 °C in shadow. The space station circles Earth every 90 minutes, bringing a new sunrise with every single orbit. A standard spacewalk usually lasts six to eight hours as astronauts complete complex repairs in orbit. A small jetpack called SAFER is worn on the suit in case a primary tether ever fails. The very first spacewalk was Alexei Leonov's in March 1965, which lasted just twelve minutes.",
+    "event": {
+      "id": "film_spacewalk_20261205T215735637843Z",
+      "title": "Outside the Station",
+      "series": "NASA footage",
+      "issue": "spacewalk",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "spacewalk",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/jsc2021m000170_US_Spacewalk_74_Animation",
+        "https://images.nasa.gov/details/jsc2022m000290_U.S._Spacewalk_83_Animation_221221"
+      ]
+    },
+    "scenario": "spacewalk",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "Astronauts work outside the International Space Station, capturing their view from cameras attached directly to their helmets.",
+        "label": "NASA · EVA 83 · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "More than 270 spacewalks have been completed to build and repair this massive orbital complex over the years.",
+        "label": "NASA · ISS · 2022",
+        "callout": {
+          "value": "270+",
+          "label": "spacewalks"
+        }
+      },
+      {
+        "clip": "c01",
+        "narration": "A protective spacesuit features 14 layers and weighs about 145 kilograms when measured on Earth.",
+        "label": "NASA · EVA 83 · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "In orbit the suit weighs nothing, but it still has to be moved by the astronaut inside.",
+        "label": "NASA · EVA 74 · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Astronauts breathe pure oxygen for hours beforehand because the suit pressure is a third of sea level.",
+        "label": "NASA · EVA 74 · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "In sunlight the suit faces about plus 120 °C, plunging to about minus 150 °C in shadow.",
+        "label": "NASA · EVA 83 · 2022",
+        "callout": {
+          "value": "+120 °C / -150 °C",
+          "label": "sun and shade"
+        }
+      },
+      {
+        "clip": "c05",
+        "narration": "The space station circles Earth every 90 minutes, bringing a new sunrise with every single orbit.",
+        "label": "NASA · EVA 74 · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "A standard spacewalk usually lasts six to eight hours as astronauts complete complex repairs in orbit.",
+        "label": "NASA · EVA 83 · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "A small jetpack called SAFER is worn on the suit in case a primary tether ever fails.",
+        "label": "NASA · EVA 74 · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "The very first spacewalk was Alexei Leonov's in March 1965, which lasted just twelve minutes.",
+        "label": "NASA · ISS · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "The first walk lasted twelve minutes. Today they work for hours.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "Step outside the International Space Station with astronauts working 400 kilometres above Earth. Learn the extreme conditions of every spacewalk.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — U.S. Spacewalk 83 Animation - Dec. 21, 2022 (https://images.nasa.gov/details/jsc2022m000290_U.S._Spacewalk_83_Animation_221221); JSC — U.S. Spacewalk 74 Animation (https://images.nasa.gov/details/jsc2021m000170_US_Spacewalk_74_Animation)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "What Working in Space Really Looks Like\n\nStep outside the International Space Station with astronauts working 400 kilometres above Earth. Learn the extreme conditions of every spacewalk.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}

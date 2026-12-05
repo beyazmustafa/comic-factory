@@ -6434,5 +6434,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "1fwtrW0m7x8",
+    "platform": "youtube",
+    "run_id": "47574014524",
+    "published_at": "2026-12-05T22:21:33+00:00",
+    "event": {
+      "title": "Outside the Station",
+      "series": "NASA footage",
+      "issue": "spacewalk",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 10,
+      "words": 165,
+      "duration": 91.1,
+      "words_per_minute": 109,
+      "hook": "Astronauts work outside the International Space Station, capturing their view from cameras attached directly to their helmets.",
+      "hook_words": 17,
+      "title": "What Working in Space Really Looks Like",
+      "title_length": 39,
+      "emphasis": {
+        "normal": 10
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
