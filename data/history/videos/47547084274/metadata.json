@@ -1,0 +1,171 @@
+{
+  "script": {
+    "title": "How a human capsule flew beyond the Moon",
+    "description": "In 2022, the uncrewed Orion capsule journeyed farther into space than any vessel designed for human flight. Cameras mounted on its solar arrays recorded Earth and the Moon together across twenty-five days in deep space.",
+    "hook_card": "Farther than Apollo",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "This capsule flew farther from Earth than any spacecraft built for humans.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c07",
+        "narration": "Artemis One launched on sixteen November 2022 aboard the most powerful rocket ever to fly at the time.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c01",
+        "narration": "Here, Orion looks back as Earth slips behind the curved rim of the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c03",
+        "narration": "The capsule carried no crew, but in the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c06",
+        "narration": "Cameras on the tips of the solar wings filmed our home planet and the Moon sharing the quiet dark.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c04",
+        "narration": "At the furthest point of its twenty-five-day journey, Orion reached four hundred thirty-two thousand kilometres from Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c05",
+        "narration": "Then the spacecraft began its long fall home, steering back toward the atmosphere at forty thousand kilometres per hour.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c02",
+        "narration": "Its heat shield endured temperatures near twenty-eight hundred degrees Celsius before Orion splashed down safely in the Pacific Ocean.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "This capsule flew farther from Earth than any spacecraft built for humans. Artemis One launched on sixteen November 2022 aboard the most powerful rocket ever to fly at the time. Here, Orion looks back as Earth slips behind the curved rim of the Moon. The capsule carried no crew, but in the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos. Cameras on the tips of the solar wings filmed our home planet and the Moon sharing the quiet dark. At the furthest point of its twenty-five-day journey, Orion reached four hundred thirty-two thousand kilometres from Earth. Then the spacecraft began its long fall home, steering back toward the atmosphere at forty thousand kilometres per hour. Its heat shield endured temperatures near twenty-eight hundred degrees Celsius before Orion splashed down safely in the Pacific Ocean.",
+    "event": {
+      "id": "film_artemis-1_20261205T171939294348Z",
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "artemis-1",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+        "https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+        "https://images.nasa.gov/details/FD13",
+        "https://images.nasa.gov/details/FD14 SAW",
+        "https://images.nasa.gov/details/Flight Day 14",
+        "https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022"
+      ]
+    },
+    "scenario": "artemis-1",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "This capsule flew farther from Earth than any spacecraft built for humans.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "Artemis One launched on sixteen November 2022 aboard the most powerful rocket ever to fly at the time.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "Here, Orion looks back as Earth slips behind the curved rim of the Moon.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "The capsule carried no crew, but in the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "Cameras on the tips of the solar wings filmed our home planet and the Moon sharing the quiet dark.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "At the furthest point of its twenty-five-day journey, Orion reached four hundred thirty-two thousand kilometres from Earth.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": {
+          "value": "432,000 km",
+          "label": "from Earth"
+        }
+      },
+      {
+        "clip": "c05",
+        "narration": "Then the spacecraft began its long fall home, steering back toward the atmosphere at forty thousand kilometres per hour.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "Its heat shield endured temperatures near twenty-eight hundred degrees Celsius before Orion splashed down safely in the Pacific Ocean.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "Human crews will fly this exact path next.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "In 2022, the uncrewed Orion capsule journeyed farther into space than any vessel designed for human flight. Cameras mounted on its solar arrays recorded Earth and the Moon together across twenty-five days in deep space.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Earthset as Orion Prepares for Outbound Powered Flyby (https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209); JSC — Flight Day 6: Orion Captures Earthset (https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B); JSC — Artemis I Flight Day 14: Orion Sees the Earth and Moon (https://images.nasa.gov/details/Flight Day 14); JSC — Flight Day 14: Orion's Solar Array Splits Earth and Moon (https://images.nasa.gov/details/FD14 SAW); JSC — Flight Day 13: Orion Looks Back at Moon and Earth (https://images.nasa.gov/details/FD13); JSC — Artemis I Flight Day Five: Orion and the Moon (https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "How a human capsule flew beyond the Moon\n\nIn 2022, the uncrewed Orion capsule journeyed farther into space than any vessel designed for human flight. Cameras mounted on its solar arrays recorded Earth and the Moon together across twenty-five days in deep space.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}

@@ -6393,5 +6393,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "ro6ZN9dgIDA",
+    "platform": "youtube",
+    "run_id": "47547084274",
+    "published_at": "2026-12-05T17:59:33+00:00",
+    "event": {
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 138,
+      "duration": 80.5,
+      "words_per_minute": 103,
+      "hook": "This capsule flew farther from Earth than any spacecraft built for humans.",
+      "hook_words": 12,
+      "title": "How a human capsule flew beyond the Moon",
+      "title_length": 40,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
