@@ -1,0 +1,485 @@
+{
+  "duration": 85.01,
+  "handle": "@Facctsaboutspace",
+  "hook": "The Moon in 4K",
+  "kicker": "NASA visualization",
+  "closing": "The lunar surface remains a perfect archive of time.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.995,
+      "src_out": 16.005,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 5.676,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 4.346,
+      "src_out": 9.324,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 5.676,
+      "t1": 10.32,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c06",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_2.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 1.4,
+      "src_out": 7.8,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 10.32,
+      "t1": 16.386,
+      "label": "NASA · LRO · 2013",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.737,
+      "src_out": 12.033,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": [
+        0,
+        112,
+        1920,
+        968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 16.386,
+      "t1": 21.35,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 1.488,
+      "src_out": 10.742,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 21.35,
+      "t1": 30.27,
+      "label": "NASA · LRO · 2011",
+      "callout": {
+        "value": "3.8 cm",
+        "label": "farther away every year"
+      },
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 14.8,
+      "src_out": 19.27,
+      "speed": 0.827,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        176,
+        0,
+        1104,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 30.27,
+      "t1": 35.341,
+      "label": "NASA · LRO · 2019",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 3,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 2.774,
+      "src_out": 7.256,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        620,
+        0,
+        660,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 35.341,
+      "t1": 39.49,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.0,
+      "src_out": 13.6,
+      "speed": 0.8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        620,
+        0,
+        660,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 39.49,
+      "t1": 43.657,
+      "label": "NASA · LRO · 2013",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 7.8,
+      "src_out": 12.2,
+      "speed": 0.839,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        176,
+        0,
+        1104,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 43.657,
+      "t1": 48.57,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20130306_moons_m11218_shadowed/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 0.0,
+      "src_out": 3.97,
+      "speed": 0.8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        176,
+        0,
+        1104,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 48.57,
+      "t1": 53.199,
+      "label": "NASA · LRO · 2013",
+      "callout": {
+        "value": "-230 °C",
+        "label": "inside polar craters"
+      },
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c07",
+      "asset": "nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_arc_20210920_aav3366_viper_landingsiteannouncement_yout/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 16.033,
+      "src_out": 19.867,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 53.199,
+      "t1": 56.7,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c07",
+      "asset": "nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_arc_20210920_aav3366_viper_landingsiteannouncement_yout/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.958,
+      "src_out": 6.572,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 56.7,
+      "t1": 61.98,
+      "label": "NASA · VIPER · 2021",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c07",
+      "asset": "nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_arc_20210920_aav3366_viper_landingsiteannouncement_yout/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.238,
+      "src_out": 12.892,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 61.98,
+      "t1": 66.3,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.878,
+      "src_out": 17.122,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 66.3,
+      "t1": 74.21,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.248,
+      "src_out": 12.522,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": [
+        0,
+        112,
+        1920,
+        968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 74.21,
+      "t1": 80.15,
+      "label": "NASA · LRO · 2019",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.403,
+      "src_out": 15.597,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 80.15,
+      "t1": 85.01,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    }
+  ]
+}

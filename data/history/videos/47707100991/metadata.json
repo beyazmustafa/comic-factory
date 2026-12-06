@@ -1,0 +1,186 @@
+{
+  "script": {
+    "title": "A spacecraft has mapped the Moon in high definition",
+    "description": "The Lunar Reconnaissance Orbiter has spent over a decade capturing the lunar surface in unprecedented detail. These maps reveal ancient craters and the preserved footprints of human history.",
+    "hook_card": "The Moon in 4K",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "Since 2009, the Lunar Reconnaissance Orbiter has photographed almost every square metre of the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c06",
+        "narration": "This spacecraft circles a world that is 3,474 kilometres wide and 384,400 kilometres away.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c01",
+        "narration": "Every year, the Moon drifts 3.8 centimetres further from Earth as it orbits in space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c03",
+        "narration": "The South Pole-Aitken basin spans 2,500 kilometres across and reaches depths of 8 kilometres.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c05",
+        "narration": "Some polar craters have not seen sunlight in billions of years, leaving their floors in permanent shadow.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c04",
+        "narration": "These regions are colder than minus 230 degrees Celsius and hold water ice within the darkness.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c07",
+        "narration": "The lunar south pole contains these frozen environments where ice has been preserved for billions of years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c00",
+        "narration": "Tycho crater is 86 kilometres wide, with a central peak that rises 2 kilometres high.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c02",
+        "narration": "With no wind or rain, the footprints of astronauts will last for millions of years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "Since 2009, the Lunar Reconnaissance Orbiter has photographed almost every square metre of the Moon. This spacecraft circles a world that is 3,474 kilometres wide and 384,400 kilometres away. Every year, the Moon drifts 3.8 centimetres further from Earth as it orbits in space. The South Pole-Aitken basin spans 2,500 kilometres across and reaches depths of 8 kilometres. Some polar craters have not seen sunlight in billions of years, leaving their floors in permanent shadow. These regions are colder than minus 230 degrees Celsius and hold water ice within the darkness. The lunar south pole contains these frozen environments where ice has been preserved for billions of years. Tycho crater is 86 kilometres wide, with a central peak that rises 2 kilometres high. With no wind or rain, the footprints of astronauts will last for millions of years.",
+    "event": {
+      "id": "film_moon-tour_20261206T215851669331Z",
+      "title": "The Moon in 4K",
+      "series": "NASA footage",
+      "issue": "moon-tour",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "moon-tour",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+        "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+        "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
+        "https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+      ]
+    },
+    "scenario": "moon-tour",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "Since 2009, the Lunar Reconnaissance Orbiter has photographed almost every square metre of the Moon.",
+        "label": "NASA · LRO · 2011",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "This spacecraft circles a world that is 3,474 kilometres wide and 384,400 kilometres away.",
+        "label": "NASA · LRO · 2013",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "Every year, the Moon drifts 3.8 centimetres further from Earth as it orbits in space.",
+        "label": "NASA · LRO · 2011",
+        "callout": {
+          "value": "3.8 cm",
+          "label": "farther away every year"
+        }
+      },
+      {
+        "clip": "c03",
+        "narration": "The South Pole-Aitken basin spans 2,500 kilometres across and reaches depths of 8 kilometres.",
+        "label": "NASA · LRO · 2019",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "Some polar craters have not seen sunlight in billions of years, leaving their floors in permanent shadow.",
+        "label": "NASA · LRO · 2013",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "These regions are colder than minus 230 degrees Celsius and hold water ice within the darkness.",
+        "label": "NASA · LRO · 2013",
+        "callout": {
+          "value": "-230 °C",
+          "label": "inside polar craters"
+        }
+      },
+      {
+        "clip": "c07",
+        "narration": "The lunar south pole contains these frozen environments where ice has been preserved for billions of years.",
+        "label": "NASA · VIPER · 2021",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "Tycho crater is 86 kilometres wide, with a central peak that rises 2 kilometres high.",
+        "label": "NASA · LRO · 2011",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "With no wind or rain, the footprints of astronauts will last for millions of years.",
+        "label": "NASA · LRO · 2019",
+        "callout": null
+      }
+    ],
+    "closing": "The lunar surface remains a perfect archive of time.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "The Lunar Reconnaissance Orbiter has spent over a decade capturing the lunar surface in unprecedented detail. These maps reveal ancient craters and the preserved footprints of human history.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: Genna Duberstein, Ernie Wright, Chris Smith — LRO PDS Release (https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS); David Ladd, Tom Waters, Ernie Wright — Lee Lincoln Scarp at the Apollo 17 Landing Site (https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover); Dan Gallagher, Chris Smith — The Moon's Permanently Shadowed Regions (https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed); ARC — Tour of NASA Moon Rover South Pole Landing Site (https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "A spacecraft has mapped the Moon in high definition\n\nThe Lunar Reconnaissance Orbiter has spent over a decade capturing the lunar surface in unprecedented detail. These maps reveal ancient craters and the preserved footprints of human history.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}

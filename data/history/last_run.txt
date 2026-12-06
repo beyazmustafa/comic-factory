@@ -1,11 +1,11 @@
-run_id: 47678109723  attempt: 1  event: schedule
-produce step outcome: failure
---- data/runs/20261206T171735131064Z/run.json
+run_id: 47707100991  attempt: 1  event: schedule
+produce step outcome: success
+--- data/runs/20261206T215851669331Z/run.json
 {
   "schema": 2,
   "version": "",
-  "status": "failed",
-  "stage": "setup",
+  "status": "ready",
+  "stage": "Tamamlandı",
   "topic": "",
   "settings": {
     "target_seconds": 150,
@@ -40,23 +40,56 @@ produce step outcome: failure
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47678109723",
-  "error": "SpeechFailure: 1. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir."
+  "run_id": "47707100991",
+  "technical_passed": true,
+  "quality_passed": true,
+  "video_sha256": "4d55dc0fd58d66a469c2bb0229c81de68bc3bfbbf5b234a92fc8fefd29e378f6",
+  "metadata_sha256": "6393f74028791d80f56162a465404e9a552b15e3b552ad2aff14747a292e6823",
+  "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
+  "api_calls": 67,
+  "duration": 85.01,
+  "voice": "Charon",
+  "event": {
+    "id": "film_moon-tour_20261206T215851669331Z",
+    "title": "The Moon in 4K",
+    "series": "NASA footage",
+    "issue": "moon-tour",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "moon-tour",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+      "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+      "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
+      "https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+    ]
+  },
+  "localized": []
 }
---- data/runs/20261206T171735131064Z/diagnostics/provider_events.json
+--- data/runs/20261206T215851669331Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme hubble:heic2113b: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic2113b: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic2113b: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic2113b: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic2113b: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme hubble:heic2113b: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4140: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme svs:4140: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4140: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme svs:4140: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:GSFC_20150317_LRO_m11806_NewCrater: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:GSFC_20130306_Moons_m11218_Shadowed: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor."
 ]
---- data/runs/20261206T171735131064Z/diagnostics/providers.json
+--- data/runs/20261206T215851669331Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -84,9 +117,9 @@ produce step outcome: failure
     "genie-4"
   ],
   "groq": [
-    "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b"
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -185,62 +218,142 @@ produce step outcome: failure
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261206T171735131064Z/diagnostics/api_025.json
+--- data/runs/20261206T215851669331Z/diagnostics/api_055.json
 {
   "provider": "gemini",
   "model": "gemini-3-flash-preview",
   "info": {
     "finish_reason": "FinishReason.STOP",
     "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=160 candidates_tokens_details=None prompt_token_count=1945 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=865\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=335 candidates_tokens_details=None prompt_token_count=1884 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=809\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
   },
   "error": "JSON nesnesi gerekli.",
-  "response_length": 356,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": false,\n    \"quality\": 4,\n    \"kind\": \"visualization\",\n    \"what\": \"A visualization of the Voyager 2 trajectory through the solar system with orbital lines and labels.\",\n    \"text_frames\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],\n    \"people_frames\": [],\n    \"stretches\": []\n  }\n]"
+  "response_length": 827,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": false,\n    \"quality\": 7,\n    \"kind\": \"visualization\",\n    \"what\": \"A produced documentary about new impact craters on the Moon featuring interviews and diagrams.\",\n    \"text_frames\": [0, 1, 2, 3, 5, 6, 7, 8, 13, 16, 17, 18, 19, 20, 21, 22, 23],\n    \"people_frames\": [3, 5, 10, 16, 17, 18, 19, 21],\n    \"stretches\": [\n      {\n        \"start\": 11,\n        \"end\": 12,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Visualization of the Moon with impact markers and a close-up of a bright rayed crater.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 14,\n        \"end\": 15,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Visualization of the lunar surface and a flash of light from a new impact.\",\n        \"score\": 7\n      }\n    ]\n  }\n]"
 }
---- data/runs/20261206T171735131064Z/audio/chunk_000/failures.json
-[
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.4 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.4 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 17.8 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 17.8 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.1 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.1 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: ValueError: Geçersiz veya sırasız ses zamanları: ASR kelimesi 16.; whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 19.0 sn)"
-]
+--- data/runs/20261206T215851669331Z/diagnostics/api_057.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=550 candidates_tokens_details=None prompt_token_count=1886 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=806\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 1553,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"visualization\",\n    \"what\": \"A visualization of the Moon's permanently shadowed regions and topographic data from the Lunar Reconnaissance Orbiter.\",\n    \"text_frames\": [0, 2, 3, 8, 14, 19],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 1,\n        \"end\": 1,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"The full Moon against a black background\",\n        \"score\": 8\n      },\n      {\n        \"start\": 4,\n        \"end\": 5,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Blue highlights indicating permanently shadowed regions in lunar craters\",\n        \"score\": 7\n      },\n      {\n        \"start\": 6,\n        \"end\": 7,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Animation of the LRO spacecraft and a close-up of a dark crater rim\",\n        \"score\": 9\n      },\n      {\n        \"start\": 11,\n        \"end\": 13,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up lunar surface texture and data overlays of shadowed regions\",\n        \"score\": 7\n      },\n      {\n        \"start\": 15,\n        \"end\": 15,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Blue-tinted visualization of crater topography\",\n        \"score\": 8\n      },\n      {\n        \"start\": 17,\n        \"end\": 18,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"The Moon in different phases against black space\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
+}
+--- data/runs/20261206T215851669331Z/diagnostics/api_059.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=339 candidates_tokens_details=None prompt_token_count=1897 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 938,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"visualization\",\n    \"what\": \"A visualization of the Moon's South Pole and the VIPER rover mission landing site based on LRO data.\",\n    \"text_frames\": [2, 4, 5, 14],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 0,\n        \"end\": 1,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Cinematic view of the Moon in space and a close-up of the cratered surface\",\n        \"score\": 9\n      },\n      {\n        \"start\": 7,\n        \"end\": 10,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Artist's animation of the VIPER rover on the lunar surface\",\n        \"score\": 8\n      },\n      {\n        \"start\": 20,\n        \"end\": 22,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Dramatic lighting on lunar craters and a final view of the Moon\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
+}
 --- studio.log (son 300 satır)
 → Konu: neptune
 Görüntü adayları: 21 (neptune)
+Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
 Sıralanan aday: 10
 Çözümlenen video: 10
-svs:14840: elendi (5/10, visualization) Explainer on Neptune's auroras and magnetic field with continuous subt
-svs:14397: elendi (5/10, visualization) Vertical explainer video about Neptune's disappearing clouds and the s
-hubble:ann1115a: kullanılır (7/10, footage) Hubble Space Telescope time-lapse sequence showing the rotation of Nep
+svs:14840: elendi (5/10, visualization) A science communication video discussing Neptune's auroras observed by
+svs:14397: elendi (5/10, visualization) Vertical short explaining the link between Neptune's disappearing clou
+hubble:ann1115a: kullanılır (7/10, footage) Hubble Space Telescope time-lapse of Neptune rotating, marking one ful
 hubble:heic1904a: kullanılır (8/10, animation) Artist animation of Neptune's tiny moon Hippocamp orbiting Neptune
-Görüntü değerlendirme hubble:heic2113b: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic2113b: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic2113b: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic2113b: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic2113b: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme hubble:heic2113b: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
-hubble:heic2113b: kullanılır (9/10, footage) Hubble Space Telescope observations of Jupiter, Saturn, Uranus, and Ne
-hubble:heic2113c: elendi (7/10, footage) A multi-panel collage showing Hubble observations of Jupiter, Saturn, 
-Görüntü değerlendirme svs:4140: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme svs:4140: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme svs:4140: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme svs:4140: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
-svs:4140: konu dışı (3/10, visualization) Trajectory visualization diagram showing Voyager flight paths through 
-svs:4559: kullanılır (7/10, visualization) A visualization of Neptune rotating against a starfield, based on Kepl
-Kesitte temiz pencere yok svs:4559 7-31 (yazı: 22, kesme: 0)
-Kullanılır kesit: 5 (70 sn temiz görüntü)
+svs:4140: konu dışı (3/10, visualization) Trajectory diagram visualization of Voyager 1 and Voyager 2 through th
+Görüntü adayları: 4 (neptune, Commons)
+Sıralanan aday: 1
+Düşük çözünürlük commons:Voyager 2 neptune rotation 6-22-89.ogv: 400x300
+Çözümlenen video: 0
+Kullanılır kesit: 3 (58 sn temiz görüntü)
+Konu atlandı (neptune): Yeterli temiz görüntü yok (3 kesit, 58 sn).
+→ Konu: moon-tour
+Görüntü adayları: 75 (moon-tour)
+Sıralanan aday: 12
+Çözümlenen video: 12
+svs:4619: elendi (2/10, visualization) Coordinates, scale indicators, and text overlays against a black scree
+nasa:GSFC_20110315_LRO_m10146_PDS: kullanılır (8/10, visualization) High-resolution orbital views and close-up surface imagery of the Moon
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
+nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: kullanılır (8/10, visualization) Flyover of the Lee Lincoln scarp at the Apollo 17 landing site
+Görüntü değerlendirme nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: kullanılır (8/10, visualization) NASA's Lunar Reconnaissance Orbiter mapping lunar pits
+nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: üretilmiş program gibi (0 karede insan, 10/13 kare elendi); atlandı
+nasa:GSFC_20120220_LRO_m10915_ graben_moon: elendi (7/10, visualization) NASA's Lunar Reconnaissance Orbiter data showing geological activity a
+Görüntü değerlendirme nasa:GSFC_20150317_LRO_m11806_NewCrater: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:GSFC_20150317_LRO_m11806_NewCrater: elendi (5/10, visualization) NASA Lunar Reconnaissance Orbiter discovering new impact craters on th
+Görüntü değerlendirme nasa:GSFC_20130306_Moons_m11218_Shadowed: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:GSFC_20130306_Moons_m11218_Shadowed: kullanılır (8/10, visualization) Mapping permanently shadowed regions on the Moon using LRO data
+Görüntü değerlendirme nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD: kullanılır (8/10, visualization) NASA visualization of the VIPER rover landing site at the Moon's South
+Kullanılır kesit: 8 (103 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 79.9/100 | whisper-large-v3
-Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
-Ses bölümü 1, deneme 2
-Ses eşleştirme: 79.9/100 | whisper-large-v3
-Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
-Ses bölümü 1, deneme 3
-Ses eşleştirme: 79.9/100 | whisper-large-v3
-Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
-Ses bölümü 1, deneme 4
-Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
-HATA: 1. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir.
+Ses eşleştirme: 99.6/100 | whisper-large-v3
+Ses bölümü 2, deneme 1
+Ses eşleştirme: 89.7/100 | whisper-large-v3
+Ses bölümü 3, deneme 1
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses bölümü 4, deneme 1
+Ses eşleştirme: 96.7/100 | whisper-large-v3
+Ses bölümü 5, deneme 1
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+→ Kurgu (85.0 sn, 9 beat, 8 kesit)
+  kurgu 10/85 sn
+  kurgu 20/85 sn
+  kurgu 30/85 sn
+  kurgu 40/85 sn
+  kurgu 50/85 sn
+  kurgu 60/85 sn
+  kurgu 70/85 sn
+  kurgu 80/85 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/review.html
+
+==============================================================================
+YOUTUBE YÜKLEME
+==============================================================================
+
+Başlık: A spacecraft has mapped the Moon in high definition #Shorts
+Görünürlük: public
+
+Yükleme: %7
+Yükleme: %14
+Yükleme: %21
+Yükleme: %28
+Yükleme: %35
+Yükleme: %42
+Yükleme: %49
+Yükleme: %56
+Yükleme: %63
+Yükleme: %71
+Yükleme: %78
+Yükleme: %85
+Yükleme: %92
+Yükleme: %99
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=KQlIJskObXA&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+====================================================================
+COMIC FACTORY - INSTAGRAM REELS
+====================================================================
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261206T215851669331Z/video.mp4
+Boyut: 112.5 MB
+Açıklama uzunluğu: 340 karakter
+Cloudinary: video geçici olarak yükleniyor...
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 118016119. Maximum is 104857600.
