@@ -1,11 +1,11 @@
-run_id: 47574014524  attempt: 1  event: schedule
-produce step outcome: success
---- data/runs/20261205T215735637843Z/run.json
+run_id: 47678109723  attempt: 1  event: schedule
+produce step outcome: failure
+--- data/runs/20261206T171735131064Z/run.json
 {
   "schema": 2,
   "version": "",
-  "status": "ready",
-  "stage": "Tamamlandı",
+  "status": "failed",
+  "stage": "setup",
   "topic": "",
   "settings": {
     "target_seconds": 150,
@@ -40,40 +40,23 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47574014524",
-  "technical_passed": true,
-  "quality_passed": true,
-  "video_sha256": "e1192f8ccf9609388a1b57cc223eedb60a54272efd7ed6adad3a6ab2d793f7af",
-  "metadata_sha256": "d799c791421aee1d5fcac8e7ddd0c93aefc832a7a73d3a59fcd1853ec3a763b5",
-  "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 25,
-  "duration": 91.13,
-  "voice": "Charon",
-  "event": {
-    "id": "film_spacewalk_20261205T215735637843Z",
-    "title": "Outside the Station",
-    "series": "NASA footage",
-    "issue": "spacewalk",
-    "year": 2026,
-    "publisher": "NASA",
-    "universe": "science",
-    "scenario": "spacewalk",
-    "_source": "film",
-    "url": "",
-    "source_urls": [
-      "https://images.nasa.gov/details/jsc2021m000170_US_Spacewalk_74_Animation",
-      "https://images.nasa.gov/details/jsc2022m000290_U.S._Spacewalk_83_Animation_221221"
-    ]
-  },
-  "localized": []
+  "run_id": "47678109723",
+  "error": "SpeechFailure: 1. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir."
 }
---- data/runs/20261205T215735637843Z/diagnostics/provider_events.json
+--- data/runs/20261206T171735131064Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+  "Görüntü değerlendirme hubble:heic2113b: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:heic2113b: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:heic2113b: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:heic2113b: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:heic2113b: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:heic2113b: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme svs:4140: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme svs:4140: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme svs:4140: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme svs:4140: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261205T215735637843Z/diagnostics/providers.json
+--- data/runs/20261206T171735131064Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -101,9 +84,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
-    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b",
     "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b"
+    "qwen/qwen3.8-27b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -202,75 +185,62 @@ produce step outcome: success
     "qwen/qwen3.8-27b"
   ]
 }
+--- data/runs/20261206T171735131064Z/diagnostics/api_025.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=160 candidates_tokens_details=None prompt_token_count=1945 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=865\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 356,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": false,\n    \"quality\": 4,\n    \"kind\": \"visualization\",\n    \"what\": \"A visualization of the Voyager 2 trajectory through the solar system with orbital lines and labels.\",\n    \"text_frames\": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],\n    \"people_frames\": [],\n    \"stretches\": []\n  }\n]"
+}
+--- data/runs/20261206T171735131064Z/audio/chunk_000/failures.json
+[
+  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.4 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.4 sn)",
+  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 17.8 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 17.8 sn)",
+  "Bu ses bölümü eşleşmedi: whisper-large-v3: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.1 sn); whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 18.1 sn)",
+  "Bu ses bölümü eşleşmedi: whisper-large-v3: ValueError: Geçersiz veya sırasız ses zamanları: ASR kelimesi 16.; whisper-large-v3-turbo: 79.9/100 (duyulan: “On August 25, 1989, Voyager 2 reached Neptune, which sits 4.5 billion kilometers from the ”, 19.0 sn)"
+]
 --- studio.log (son 300 satır)
-→ Konu: spacewalk
-Görüntü adayları: 32 (spacewalk)
-Sıralanan aday: 12
-Süre uygun değil svs:13566: 2779 sn
-Çözümlenen video: 11
-Görüntü değerlendirme nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) Spacewalk exterior footage and helmet camera views during Expedition 6
-nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: üretilmiş program gibi (0 karede insan, 18/24 kare elendi); atlandı
-nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) Produced news report about the first all-woman spacewalk with intervie
-Görüntü değerlendirme nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: elendi (3/10, animation) 3D computer animation visualizing Russian Spacewalk 56 outside the ISS
-nasa:jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4: konu dışı (6/10, animation) 3D computer graphic animation illustrating planned spacewalk procedure
-nasa:jsc2022m000290_U.S._Spacewalk_83_Animation_221221: kullanılır (7/10, animation) 3D computer animation detailing the procedure for U.S. Spacewalk 83 to
-nasa:jsc2022m000176_Russian_European_Space_Agency_Spacewalk_Animation: konu dışı (6/10, animation) Computer animation of planned ISS spacewalk tasks and robotic arm oper
-nasa:jsc2021m000170_US_Spacewalk_74_Animation: kullanılır (7/10, animation) 3D computer animation demonstrating the procedures for U.S. Spacewalk 
-nasa:jsc2021m000069_US_Spacewalk_71_Animation_MP4: elendi (6/10, animation) Computer animation demonstrating the procedure for U.S. Spacewalk 71 o
-Kullanılır kesit: 6 (143 sn temiz görüntü)
+→ Konu: neptune
+Görüntü adayları: 21 (neptune)
+Sıralanan aday: 10
+Çözümlenen video: 10
+svs:14840: elendi (5/10, visualization) Explainer on Neptune's auroras and magnetic field with continuous subt
+svs:14397: elendi (5/10, visualization) Vertical explainer video about Neptune's disappearing clouds and the s
+hubble:ann1115a: kullanılır (7/10, footage) Hubble Space Telescope time-lapse sequence showing the rotation of Nep
+hubble:heic1904a: kullanılır (8/10, animation) Artist animation of Neptune's tiny moon Hippocamp orbiting Neptune
+Görüntü değerlendirme hubble:heic2113b: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:heic2113b: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:heic2113b: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:heic2113b: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:heic2113b: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:heic2113b: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
+hubble:heic2113b: kullanılır (9/10, footage) Hubble Space Telescope observations of Jupiter, Saturn, Uranus, and Ne
+hubble:heic2113c: elendi (7/10, footage) A multi-panel collage showing Hubble observations of Jupiter, Saturn, 
+Görüntü değerlendirme svs:4140: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+Görüntü değerlendirme svs:4140: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme svs:4140: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme svs:4140: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
+svs:4140: konu dışı (3/10, visualization) Trajectory visualization diagram showing Voyager flight paths through 
+svs:4559: kullanılır (7/10, visualization) A visualization of Neptune rotating against a starfield, based on Kepl
+Kesitte temiz pencere yok svs:4559 7-31 (yazı: 22, kesme: 0)
+Kullanılır kesit: 5 (70 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
-Ses bölümü 2, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
-Ses bölümü 3, deneme 1
-Ses eşleştirme: 88.9/100 | whisper-large-v3
-Ses bölümü 4, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
-Ses bölümü 5, deneme 1
-Ses eşleştirme: 93.8/100 | whisper-large-v3
-→ Kurgu (91.1 sn, 10 beat, 6 kesit)
-  kurgu 10/91 sn
-  kurgu 20/91 sn
-  kurgu 30/91 sn
-  kurgu 40/91 sn
-  kurgu 50/91 sn
-  kurgu 60/91 sn
-  kurgu 70/91 sn
-  kurgu 80/91 sn
-  kurgu 90/91 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261205T215735637843Z/review.html
-
-==============================================================================
-YOUTUBE YÜKLEME
-==============================================================================
-
-Başlık: What Working in Space Really Looks Like #Shorts
-Görünürlük: public
-
-Yükleme: %7
-Yükleme: %15
-Yükleme: %22
-Yükleme: %30
-Yükleme: %38
-Yükleme: %45
-Yükleme: %53
-Yükleme: %61
-Yükleme: %68
-Yükleme: %76
-Yükleme: %84
-Yükleme: %91
-Yükleme: %99
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=1fwtrW0m7x8&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
-====================================================================
-COMIC FACTORY - INSTAGRAM REELS
-====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261205T215735637843Z/video.mp4
-Boyut: 104.4 MB
-Açıklama uzunluğu: 283 karakter
-Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 109464385. Maximum is 104857600.
+Ses eşleştirme: 79.9/100 | whisper-large-v3
+Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
+Ses bölümü 1, deneme 2
+Ses eşleştirme: 79.9/100 | whisper-large-v3
+Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
+Ses bölümü 1, deneme 3
+Ses eşleştirme: 79.9/100 | whisper-large-v3
+Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
+Ses bölümü 1, deneme 4
+Ses eşleştirme: 79.9/100 | whisper-large-v3-turbo
+HATA: 1. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir.
