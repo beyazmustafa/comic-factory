@@ -1,6 +1,6 @@
-run_id: 47928905531  attempt: 1  event: schedule
+run_id: 47980537695  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261207T215930708115Z/run.json
+--- data/runs/20261208T034031452960Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,40 +40,54 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "47928905531",
+  "run_id": "47980537695",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "3dfb2fc2c4eb701e265f503822e06f598c86efedd61205d697fb3d704c028c21",
-  "metadata_sha256": "a8ae631bd38d81bb726b98baf400dee50d2cd929656250f334e942f866fd0965",
+  "video_sha256": "1dbbf928641098199a55d9e52d57542ba94f17ad13844b06b5c63a86300a33ee",
+  "metadata_sha256": "054730a4943545c5963ef3dd78573647d470aa5feda1ee3998b18413d2106e56",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 42,
-  "duration": 86.3,
+  "api_calls": 65,
+  "duration": 85.44,
   "voice": "Charon",
   "event": {
-    "id": "film_sdo-sun_20261207T215930708115Z",
-    "title": "The Sun, every twelve seconds.",
+    "id": "film_bennu_20261208T034031452960Z",
+    "title": "Touching an asteroid.",
     "series": "NASA footage",
-    "issue": "sdo-sun",
+    "issue": "bennu",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "sdo-sun",
+    "scenario": "bennu",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/GSFC_20150501_SDO_m11864_Phoenix",
-      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
+      "https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell",
+      "https://svs.gsfc.nasa.gov/20360"
     ]
   },
   "localized": []
 }
---- data/runs/20261207T215930708115Z/diagnostics/provider_events.json
+--- data/runs/20261208T034031452960Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme sdo:20240510_0131: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme sdo:20240510_0131: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme sdo:20240510_0131: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+  "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme hubble:ann1115a: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi.",
+  "Belgesel senaryosu: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi.",
+  "Senaryo düzelti: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi."
 ]
---- data/runs/20261207T215930708115Z/diagnostics/providers.json
+--- data/runs/20261208T034031452960Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -102,8 +116,8 @@ produce step outcome: success
   ],
   "groq": [
     "qwen/qwen3.8-27b",
-    "openai/gpt-oss-120b",
-    "openai/gpt-oss-20b"
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -205,95 +219,110 @@ produce step outcome: success
 --- studio.log (son 300 satır)
 → Konu: neptune
 Görüntü adayları: 21 (neptune)
-Sıralanan aday: 10
-Çözümlenen video: 10
-svs:14840: elendi (5/10, visualization) Explainer video about Neptune's auroras observed by Webb and Hubble wi
-svs:14397: elendi (5/10, visualization) Vertical explainer video about Neptune's disappearing clouds and the s
-hubble:ann1115a: kullanılır (7/10, footage) Hubble Space Telescope time-lapse footage showing Neptune rotating wit
-svs:4140: konu dışı (4/10, visualization) Trajectory visualization of Voyager 1 and Voyager 2 through the solar 
+Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+Sıralanan aday: 11
+Çözümlenen video: 11
+svs:14840: elendi (6/10, visualization) Exploration of Neptune's mid-latitude auroras and magnetic field based
+svs:14397: elendi (6/10, visualization) A video explaining the link between Neptune's disappearing cloud cover
+Görüntü değerlendirme hubble:ann1115a: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme hubble:ann1115a: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
+hubble:ann1115a: kullanılır (8/10, footage) Telescope footage of Neptune rotating against a black background
+svs:4667: elendi (5/10, visualization) Visualization of Neptune's magnetosphere with field lines and moon lab
+svs:4145: konu dışı (3/10, visualization) Scientific visualization of Neptune's magnetosphere with coordinate gr
+svs:4559: kullanılır (8/10, visualization) Kepler telescope visualization of Neptune rotating in space
+Kesitte temiz pencere yok svs:4559 7-31 (yazı: 22, kesme: 0)
+hubble:heic1904a: kullanılır (8/10, animation) Animation of Neptune's small moon Hippocamp orbiting near the planet
+svs:15092: konu dışı (5/10, animation) Trans-Neptunian objects and tiny worlds discovered by Hubble and Webb
+svs:4140: konu dışı (3/10, visualization) Voyager 2 trajectory visualization through the solar system with diagr
+hubble:heic2113c: konu dışı (3/10, visualization) Hubble observations of outer planets including Jupiter, Saturn, Uranus
+hubble:heic2113b: kullanılır (8/10, footage) Hubble telescope observations of Jupiter, Saturn, Uranus, and Neptune
 Görüntü adayları: 4 (neptune, Commons)
-Sıralanan aday: 1
+Görüntü adayları: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi.
+Sıralanan aday: 2
 Çözümlenemedi commons:Voyager 2 neptune rotation 6-22-89.ogv: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:Voyager the Grand Tour.ogv: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
 Çözümlenen video: 0
-Kullanılır kesit: 1 (26 sn temiz görüntü)
-Konu atlandı (neptune): Yeterli temiz görüntü yok (1 kesit, 26 sn).
-→ Konu: sdo-sun
-Görüntü adayları: 91 (sdo-sun)
+Kullanılır kesit: 3 (60 sn temiz görüntü)
+Konu atlandı (neptune): Yeterli temiz görüntü yok (3 kesit, 60 sn).
+→ Konu: bennu
+Görüntü adayları: 52 (bennu)
 Sıralanan aday: 12
-Çözümlenen video: 12
-sdo:20240510_0171: elendi (8/10, footage) Full-disk view of the Sun showing coronal loops at 171 Å from the Sola
-sdo:20241003_0171: elendi (7/10, footage) Full-disc Solar Dynamics Observatory observation of coronal loops in e
-sdo:20240510_0304: elendi (7/10, footage) Full-disk view of the solar chromosphere in extreme ultraviolet (SDO A
-sdo:20241003_0304: elendi (7/10, footage) Solar Dynamics Observatory full-disk observation of the chromosphere i
-Görüntü değerlendirme sdo:20240510_0131: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme sdo:20240510_0131: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme sdo:20240510_0131: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-sdo:20240510_0131: elendi (8/10, footage) Full-disk extreme ultraviolet (131 Å) view of the Sun from SDO showing
-sdo:20241003_0131: elendi (8/10, footage) Solar Dynamics Observatory daily movie showing the Sun in 131 Å extrem
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's SDO views of an M6.7 solar flare in multiple extreme ultraviole
-nasa:GSFC_20150501_SDO_m11864_Phoenix: kullanılır (9/10, footage) Solar Dynamics Observatory footage of a wing-like prominence eruption 
-Görüntü adayları: 4 (sdo-sun, Commons)
-Sıralanan aday: 4
-Çözümlenemedi commons:Largest Flare yet from Solar Cycle 25 (SVS14592 SDO X8pt7 flare May 14 2024 ProRes Outro).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:NASA's SDO Captures a February Solar Flare Triple Play (SVS14536).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:February 16, 2024 X2 5 Solar Flare (SVS14531 - SDO 131 02162024 033333-093333 4k).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:Solar flare X2.1 2011-09-06.ogv: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenen video: 0
-Kullanılır kesit: 4 (74 sn temiz görüntü)
+Çözümlenemedi svs:5069: ValueError: no usable rendition
+Çözümlenen video: 11
+nasa:GSFC_20201021_M13745_TAG: elendi (5/10, footage) OSIRIS-REx spacecraft touching asteroid Bennu
+svs:4862: elendi (5/10, visualization) Visualization of the OSIRIS-REx trajectory and maneuvers near asteroid
+svs:20360: kullanılır (8/10, animation) Data-driven animation of the OSIRIS-REx spacecraft touching down and c
+svs:5010: elendi (5/10, visualization) Visualization of surface height changes at the OSIRIS-REx TAG site on 
+nasa:GSFC_20210510_M13854_BennuFarewell: kullanılır (8/10, animation) OSIRIS-REx spacecraft collecting a sample from asteroid Bennu and retu
+nasa:GSFC_20210415_M13837_Flyover: kullanılır (7/10, footage) OSIRIS-REx spacecraft sampling asteroid Bennu and its aftermath
+Kesitte temiz pencere yok nasa:GSFC_20210415_M13837_Flyover 54-60 (yazı: 1, kesme: 5)
+svs:4863: kullanılır (7/10, visualization) Visualization of OSIRIS-REx approaching and mapping asteroid Bennu
+svs:4863: üretilmiş program gibi (0 karede insan, 8/10 kare elendi); atlandı
+Kullanılır kesit: 7 (101 sn temiz görüntü)
 → Senaryo
+Belgesel senaryosu: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi.
+Senaryo düzelti: Gemini'de yalnız küçük model kaldı; metin işi Groq'a verildi.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 96.9/100 | whisper-large-v3
+Ses eşleştirme: 99.8/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 90.6/100 | whisper-large-v3
+Ses eşleştirme: 99.8/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
 Ses eşleştirme: 100.0/100 | whisper-large-v3
 Ses bölümü 4, deneme 1
-Ses eşleştirme: 94.1/100 | whisper-large-v3
+Ses eşleştirme: 89.2/100 | whisper-large-v3
 Ses bölümü 5, deneme 1
-Ses eşleştirme: 92.9/100 | whisper-large-v3
-→ Kurgu (86.3 sn, 9 beat, 4 kesit)
-  kurgu 10/86 sn
-  kurgu 20/86 sn
-  kurgu 30/86 sn
-  kurgu 40/86 sn
-  kurgu 50/86 sn
-  kurgu 60/86 sn
-  kurgu 70/86 sn
-  kurgu 80/86 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261207T215930708115Z/review.html
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+→ Kurgu (85.4 sn, 9 beat, 7 kesit)
+  kurgu 10/85 sn
+  kurgu 20/85 sn
+  kurgu 30/85 sn
+  kurgu 40/85 sn
+  kurgu 50/85 sn
+  kurgu 60/85 sn
+  kurgu 70/85 sn
+  kurgu 80/85 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261208T034031452960Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: A satellite images the Sun every twelve seconds #Shorts
+Başlık: Robotic Arm Touches Asteroid Bennu, Returns Sample #Shorts
 Görünürlük: public
 
-Yükleme: %5
-Yükleme: %10
-Yükleme: %15
-Yükleme: %21
-Yükleme: %26
-Yükleme: %31
+Yükleme: %6
+Yükleme: %12
+Yükleme: %18
+Yükleme: %24
+Yükleme: %30
 Yükleme: %37
-Yükleme: %42
-Yükleme: %47
-Yükleme: %53
-Yükleme: %58
-Yükleme: %63
-Yükleme: %69
+Yükleme: %43
+Yükleme: %49
+Yükleme: %55
+Yükleme: %61
+Yükleme: %67
 Yükleme: %74
-Yükleme: %79
-Yükleme: %85
-Yükleme: %90
-Yükleme: %95
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=XszuEDppW24&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Yükleme: %80
+Yükleme: %86
+Yükleme: %92
+Yükleme: %98
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=p0-I1KdF-2Q&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261207T215930708115Z/video.mp4
-Boyut: 150.4 MB
-Açıklama uzunluğu: 364 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261208T034031452960Z/video.mp4
+Boyut: 129.5 MB
+Açıklama uzunluğu: 306 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 157751797. Maximum is 104857600.
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 135820592. Maximum is 104857600.

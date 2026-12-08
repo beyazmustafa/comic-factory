@@ -1,0 +1,163 @@
+{
+  "title": "Robotic Arm Touches Asteroid Bennu, Returns Sample",
+  "description": "OSIRIS‑REx collected a historic sample from the asteroid Bennu in October 2020. The mission reveals clues about water and organics in the early solar system.",
+  "hook_card": "Touching an asteroid.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c06",
+      "narration": "A robotic arm reaches out and touches Bennu, a half‑kilometre asteroid, from 320 million kilometres away.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c04",
+      "narration": "The spacecraft hovers just above the regolith, positioning the Touch‑and‑Go arm for contact.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c02",
+      "narration": "When the arm presses down, the surface yields like a ball pit, sinking half a metre.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c00",
+      "narration": "The arm pauses, then retracts, sealing the sample inside the collection container.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c01",
+      "narration": "With the sample secured, the spacecraft lifts away, leaving a fresh crater on Bennu's surface.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c03",
+      "narration": "After a three‑year trek, the capsule lands in Utah, delivering 121.6 grams of asteroid material.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c05",
+      "narration": "Scientists examine the rocks, finding water‑bearing minerals and organic molecules that hint at the solar system's origins.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c06",
+      "narration": "Bennu's chance of Earth impact in 2182 is about one in two thousand seven hundred, a reminder of cosmic risk.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c02",
+      "narration": "The spacecraft fires its thrusters to pull back, ensuring the arm clears the loose regolith without damage.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "A robotic arm reaches out and touches Bennu, a half‑kilometre asteroid, from 320 million kilometres away. The spacecraft hovers just above the regolith, positioning the Touch‑and‑Go arm for contact. When the arm presses down, the surface yields like a ball pit, sinking half a metre. The arm pauses, then retracts, sealing the sample inside the collection container. With the sample secured, the spacecraft lifts away, leaving a fresh crater on Bennu's surface. After a three‑year trek, the capsule lands in Utah, delivering 121.6 grams of asteroid material. Scientists examine the rocks, finding water‑bearing minerals and organic molecules that hint at the solar system's origins. Bennu's chance of Earth impact in 2182 is about one in two thousand seven hundred, a reminder of cosmic risk. The spacecraft fires its thrusters to pull back, ensuring the arm clears the loose regolith without damage.",
+  "event": {
+    "id": "film_bennu_20261208T034031452960Z",
+    "title": "Touching an asteroid.",
+    "series": "NASA footage",
+    "issue": "bennu",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "bennu",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
+      "https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell",
+      "https://svs.gsfc.nasa.gov/20360"
+    ]
+  },
+  "scenario": "bennu",
+  "beats": [
+    {
+      "clip": "c06",
+      "narration": "A robotic arm reaches out and touches Bennu, a half‑kilometre asteroid, from 320 million kilometres away.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "The spacecraft hovers just above the regolith, positioning the Touch‑and‑Go arm for contact.",
+      "label": "NASA · OSIRIS‑REx · 2018",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "When the arm presses down, the surface yields like a ball pit, sinking half a metre.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "The arm pauses, then retracts, sealing the sample inside the collection container.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "With the sample secured, the spacecraft lifts away, leaving a fresh crater on Bennu's surface.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "After a three‑year trek, the capsule lands in Utah, delivering 121.6 grams of asteroid material.",
+      "label": "NASA · OSIRIS‑REx · 2023",
+      "callout": {
+        "value": "121.6 g",
+        "label": "brought home"
+      }
+    },
+    {
+      "clip": "c05",
+      "narration": "Scientists examine the rocks, finding water‑bearing minerals and organic molecules that hint at the solar system's origins.",
+      "label": "NASA · OSIRIS‑REx · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "Bennu's chance of Earth impact in 2182 is about one in two thousand seven hundred, a reminder of cosmic risk.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "The spacecraft fires its thrusters to pull back, ensuring the arm clears the loose regolith without damage.",
+      "label": "NASA · OSIRIS‑REx · 2020",
+      "callout": null
+    }
+  ],
+  "closing": "A tiny rock holds clues to our planetary origins.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
