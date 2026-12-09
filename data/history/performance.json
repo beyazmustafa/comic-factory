@@ -6639,5 +6639,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "J-RDQ0IQx4s",
+    "platform": "youtube",
+    "run_id": "48199748811",
+    "published_at": "2026-12-09T01:28:55+00:00",
+    "event": {
+      "title": "An ocean under the ice",
+      "series": "NASA footage",
+      "issue": "europa",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 118,
+      "duration": 68.4,
+      "words_per_minute": 104,
+      "hook": "Europa is slightly smaller than our Moon, with a surface of water ice cracked by long reddish lines.",
+      "hook_words": 18,
+      "title": "NASA sent a spacecraft to explore Jupiter's icy ocean moon",
+      "title_length": 58,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
