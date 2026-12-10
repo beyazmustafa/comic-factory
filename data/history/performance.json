@@ -6680,5 +6680,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "tPdBraTZpjM",
+    "platform": "youtube",
+    "run_id": "48476985220",
+    "published_at": "2026-12-10T05:37:08+00:00",
+    "event": {
+      "title": "The telescope that was born blind",
+      "series": "NASA footage",
+      "issue": "hubble-servicing",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 111,
+      "duration": 70.8,
+      "words_per_minute": 94,
+      "hook": "Hubble launched on 24 April 1990 aboard space shuttle Discovery with a 2.4-metre mirror.",
+      "hook_words": 14,
+      "title": "How Astronauts Fixed the Flawed Hubble Telescope",
+      "title_length": 48,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

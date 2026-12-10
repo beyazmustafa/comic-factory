@@ -1,0 +1,155 @@
+{
+  "title": "How Astronauts Fixed the Flawed Hubble Telescope",
+  "description": "Hubble launched in 1990 with a flawed primary mirror that produced blurred images. Shuttle astronauts later conducted spacewalks to install corrective optics and restore its vision.",
+  "hook_card": "The telescope that was born blind",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c03",
+      "narration": "Hubble launched on 24 April 1990 aboard space shuttle Discovery with a 2.4-metre mirror.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c06",
+      "narration": "Its mirror was ground to the wrong shape by about 2 microns, a fiftieth of a hair's width.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c04",
+      "narration": "Because of this microscopic defect, the telescope's first images came back blurred.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c00",
+      "narration": "In December 1993, shuttle astronauts installed corrective optics during five spacewalks, making Hubble's vision sharp.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c01",
+      "narration": "Five servicing missions, the last in 2009, replaced cameras, gyroscopes, and solar panels.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c02",
+      "narration": "Here, Hubble orbits about 540 kilometres up and circles Earth every 95 minutes.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c03",
+      "narration": "This orbiting observatory has completed more than 1.6 million observations across its lifetime.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c04",
+      "narration": "Space shuttle servicing missions repaired and upgraded the spacecraft high above the planet.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Hubble launched on 24 April 1990 aboard space shuttle Discovery with a 2.4-metre mirror. Its mirror was ground to the wrong shape by about 2 microns, a fiftieth of a hair's width. Because of this microscopic defect, the telescope's first images came back blurred. In December 1993, shuttle astronauts installed corrective optics during five spacewalks, making Hubble's vision sharp. Five servicing missions, the last in 2009, replaced cameras, gyroscopes, and solar panels. Here, Hubble orbits about 540 kilometres up and circles Earth every 95 minutes. This orbiting observatory has completed more than 1.6 million observations across its lifetime. Space shuttle servicing missions repaired and upgraded the spacecraft high above the planet.",
+  "event": {
+    "id": "film_hubble-servicing_20261210T050720739019Z",
+    "title": "The telescope that was born blind",
+    "series": "NASA footage",
+    "issue": "hubble-servicing",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "hubble-servicing",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://esahubble.org/videos/heic0907b/",
+      "https://images.nasa.gov/details/GSFC_20080519_HST_m10212_OutNaround",
+      "https://images.nasa.gov/details/GSFC_20080519_HST_m10213-SlowLook1",
+      "https://images.nasa.gov/details/GSFC_20080520_HST_m10214_Slow_Look2",
+      "https://images.nasa.gov/details/GSFC_20080520_HST_m10216_Whip_Pan",
+      "https://svs.gsfc.nasa.gov/15072"
+    ]
+  },
+  "scenario": "hubble-servicing",
+  "beats": [
+    {
+      "clip": "c03",
+      "narration": "Hubble launched on 24 April 1990 aboard space shuttle Discovery with a 2.4-metre mirror.",
+      "label": "NASA · DISCOVERY · 1990",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "Its mirror was ground to the wrong shape by about 2 microns, a fiftieth of a hair's width.",
+      "label": "NASA · HUBBLE MIRROR · 1990",
+      "callout": {
+        "value": "2 microns",
+        "label": "the error in the mirror"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "Because of this microscopic defect, the telescope's first images came back blurred.",
+      "label": "NASA · HUBBLE · 1990",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "In December 1993, shuttle astronauts installed corrective optics during five spacewalks, making Hubble's vision sharp.",
+      "label": "NASA · SERVICING MISSION · 1993",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Five servicing missions, the last in 2009, replaced cameras, gyroscopes, and solar panels.",
+      "label": "NASA · HUBBLE · 2009",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Here, Hubble orbits about 540 kilometres up and circles Earth every 95 minutes.",
+      "label": "NASA · HUBBLE · 2008",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "This orbiting observatory has completed more than 1.6 million observations across its lifetime.",
+      "label": "NASA · HUBBLE · 2008",
+      "callout": {
+        "value": "1.6 million",
+        "label": "observations"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "Space shuttle servicing missions repaired and upgraded the spacecraft high above the planet.",
+      "label": "NASA · HUBBLE · 2008",
+      "callout": null
+    }
+  ],
+  "closing": "It continues circling Earth every 95 minutes.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
