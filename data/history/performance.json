@@ -6721,5 +6721,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "ZK_ugzdwD8s",
+    "platform": "youtube",
+    "run_id": "48734241105",
+    "published_at": "2026-12-11T07:26:53+00:00",
+    "event": {
+      "title": "A helicopter on Mars.",
+      "series": "NASA footage",
+      "issue": "ingenuity",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 115,
+      "duration": 69.6,
+      "words_per_minute": 99,
+      "hook": "Perseverance captured the first powered aircraft to ever attempt a controlled flight on another world.",
+      "hook_words": 15,
+      "title": "The First Helicopter Flying on Mars",
+      "title_length": 35,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
