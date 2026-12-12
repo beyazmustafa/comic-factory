@@ -1,0 +1,150 @@
+{
+  "title": "The Raw Power Needed to Escape Earth",
+  "description": "Reaching deep space demands engines capable of burning through tonnes of fuel every single second. This is how the most powerful rockets in history break free of Earth.",
+  "hook_card": "The most powerful machines ever built",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "NASA's Space Launch System flew Artemis One in 2022, standing ninety-eight metres tall on the pad.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c06",
+      "narration": "At liftoff, most of the mass of a rocket stack is fuel waiting to burn.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c07",
+      "narration": "Decades earlier, the Saturn Five stood one hundred and ten metres tall and weighed about 2,900 tonnes fuelled.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c04",
+      "narration": "Its five F-1 engines produced about thirty-four million newtons of thrust during liftoff.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c01",
+      "narration": "Those engines burned roughly thirteen tonnes of propellant every second, creating one of the loudest sounds ever made.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c02",
+      "narration": "Thirteen Saturn Fives flew between 1967 and 1973, and every one of them succeeded.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c03",
+      "narration": "Now, the Space Launch System produces about thirty-nine million newtons at liftoff, more than the Saturn Five.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c05",
+      "narration": "All this thrust lifts a stack where the Apollo capsule was only a tiny fraction of the mass.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "NASA's Space Launch System flew Artemis One in 2022, standing ninety-eight metres tall on the pad. At liftoff, most of the mass of a rocket stack is fuel waiting to burn. Decades earlier, the Saturn Five stood one hundred and ten metres tall and weighed about 2,900 tonnes fuelled. Its five F-1 engines produced about thirty-four million newtons of thrust during liftoff. Those engines burned roughly thirteen tonnes of propellant every second, creating one of the loudest sounds ever made. Thirteen Saturn Fives flew between 1967 and 1973, and every one of them succeeded. Now, the Space Launch System produces about thirty-nine million newtons at liftoff, more than the Saturn Five. All this thrust lifts a stack where the Apollo capsule was only a tiny fraction of the mass.",
+  "event": {
+    "id": "film_launch-power_20261212T014059016586Z",
+    "title": "The most powerful machines ever built",
+    "series": "NASA footage",
+    "issue": "launch-power",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "launch-power",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/Artemis I Launch 2022 CU tracking from Press Site_compressed",
+      "https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+      "https://images.nasa.gov/details/KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+      "https://images.nasa.gov/details/KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254"
+    ]
+  },
+  "scenario": "launch-power",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "NASA's Space Launch System flew Artemis One in 2022, standing ninety-eight metres tall on the pad.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "At liftoff, most of the mass of a rocket stack is fuel waiting to burn.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c07",
+      "narration": "Decades earlier, the Saturn Five stood one hundred and ten metres tall and weighed about 2,900 tonnes fuelled.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": {
+        "value": "110 m",
+        "label": "tall"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "Its five F-1 engines produced about thirty-four million newtons of thrust during liftoff.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Those engines burned roughly thirteen tonnes of propellant every second, creating one of the loudest sounds ever made.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Thirteen Saturn Fives flew between 1967 and 1973, and every one of them succeeded.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "Now, the Space Launch System produces about thirty-nine million newtons at liftoff, more than the Saturn Five.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "All this thrust lifts a stack where the Apollo capsule was only a tiny fraction of the mass.",
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null
+    }
+  ],
+  "closing": "The tiny capsule was a fraction of the mass.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

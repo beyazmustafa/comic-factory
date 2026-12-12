@@ -6762,5 +6762,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "QT1xAAQ2aHA",
+    "platform": "youtube",
+    "run_id": "48914288734",
+    "published_at": "2026-12-12T02:02:30+00:00",
+    "event": {
+      "title": "The most powerful machines ever built",
+      "series": "NASA footage",
+      "issue": "launch-power",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 129,
+      "duration": 75.2,
+      "words_per_minute": 103,
+      "hook": "NASA's Space Launch System flew Artemis One in 2022, standing ninety-eight metres tall on the pad.",
+      "hook_words": 16,
+      "title": "The Raw Power Needed to Escape Earth",
+      "title_length": 36,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
