@@ -6844,5 +6844,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "VNTBS-DJo7I",
+    "platform": "youtube",
+    "run_id": "49072714803",
+    "published_at": "2026-12-13T05:57:15+00:00",
+    "event": {
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 136,
+      "duration": 81.9,
+      "words_per_minute": 100,
+      "hook": "On 16 November 2022, Artemis I launched aboard the Space Launch System, the most powerful rocket ever flown.",
+      "hook_words": 18,
+      "title": "The Spacecraft That Flew Farther Than Apollo",
+      "title_length": 44,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

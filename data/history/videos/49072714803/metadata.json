@@ -1,0 +1,186 @@
+{
+  "script": {
+    "title": "The Spacecraft That Flew Farther Than Apollo",
+    "description": "In 2022, NASA launched Artemis I on an uncrewed flight around the Moon. The Orion capsule set a new distance record for human-rated spacecraft before returning safely to Earth.",
+    "hook_card": "Farther than Apollo",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "On 16 November 2022, Artemis I launched aboard the Space Launch System, the most powerful rocket ever flown.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c03",
+        "narration": "The uncrewed Orion capsule flew for 25.5 days, travelling farther than any spacecraft built for humans.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c01",
+        "narration": "Orion reached 432,000 km from Earth during its journey around the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c02",
+        "narration": "In the commander's seat, a mannequin named Commander Moonikin Campos sat wired with sensors to collect flight data.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c04",
+        "narration": "Cameras on the solar arrays captured stunning views of Earth and the Moon together in space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c05",
+        "narration": "After its lunar flyby, the spacecraft turned back toward Earth to begin its return home.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c07",
+        "narration": "Orion reentered the atmosphere at about 40,000 km/h to test its critical systems.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c06",
+        "narration": "During descent, atmospheric friction heated the capsule's heat shield to around 2,800 °C.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c00",
+        "narration": "Orion splashed down in the Pacific Ocean on 11 December 2022, completing its historic mission.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "On 16 November 2022, Artemis I launched aboard the Space Launch System, the most powerful rocket ever flown. The uncrewed Orion capsule flew for 25.5 days, travelling farther than any spacecraft built for humans. Orion reached 432,000 km from Earth during its journey around the Moon. In the commander's seat, a mannequin named Commander Moonikin Campos sat wired with sensors to collect flight data. Cameras on the solar arrays captured stunning views of Earth and the Moon together in space. After its lunar flyby, the spacecraft turned back toward Earth to begin its return home. Orion reentered the atmosphere at about 40,000 km/h to test its critical systems. During descent, atmospheric friction heated the capsule's heat shield to around 2,800 °C. Orion splashed down in the Pacific Ocean on 11 December 2022, completing its historic mission.",
+    "event": {
+      "id": "film_artemis-1_20261213T054038397019Z",
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "artemis-1",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+        "https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031",
+        "https://images.nasa.gov/details/Flight Day 14",
+        "https://images.nasa.gov/details/Moon Below Orion art001m1013251756",
+        "https://images.nasa.gov/details/art001m1013241859ART-DL-1_2022_324_1859_53000_11202022_000000-033946",
+        "https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022",
+        "https://images.nasa.gov/details/art001m1203451716"
+      ]
+    },
+    "scenario": "artemis-1",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "On 16 November 2022, Artemis I launched aboard the Space Launch System, the most powerful rocket ever flown.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "The uncrewed Orion capsule flew for 25.5 days, travelling farther than any spacecraft built for humans.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "Orion reached 432,000 km from Earth during its journey around the Moon.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "In the commander's seat, a mannequin named Commander Moonikin Campos sat wired with sensors to collect flight data.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Cameras on the solar arrays captured stunning views of Earth and the Moon together in space.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "After its lunar flyby, the spacecraft turned back toward Earth to begin its return home.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "Orion reentered the atmosphere at about 40,000 km/h to test its critical systems.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": {
+          "value": "2,800 °C",
+          "label": "on the heat shield"
+        }
+      },
+      {
+        "clip": "c06",
+        "narration": "During descent, atmospheric friction heated the capsule's heat shield to around 2,800 °C.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "Orion splashed down in the Pacific Ocean on 11 December 2022, completing its historic mission.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "The next crew will fly this same path.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "In 2022, NASA launched Artemis I on an uncrewed flight around the Moon. The Orion capsule set a new distance record for human-rated spacecraft before returning safely to Earth.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Earthset as Orion Prepares for Outbound Powered Flyby (https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209); JSC — Artemis I Flight Day 14: Orion Sees the Earth and Moon (https://images.nasa.gov/details/Flight Day 14); JSC — Artemis I Flight Day Five: Orion and the Moon (https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022); JSC — Artemis I Flight Day 5: Orion and Earth (https://images.nasa.gov/details/art001m1013241859ART-DL-1_2022_324_1859_53000_11202022_000000-033946); JSC — Flight Day 6: Orion Focuses on Moon (https://images.nasa.gov/details/Moon Below Orion art001m1013251756); JSC — Flight Day 20: Orion Sees Earth After Lunar Flyby (https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031); Orion Spacecraft — Reentry video as Orion returns from Artemis I (https://images.nasa.gov/details/art001m1203451716)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "The Spacecraft That Flew Farther Than Apollo\n\nIn 2022, NASA launched Artemis I on an uncrewed flight around the Moon. The Orion capsule set a new distance record for human-rated spacecraft before returning safely to Earth.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
