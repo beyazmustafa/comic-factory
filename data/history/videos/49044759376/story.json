@@ -1,0 +1,152 @@
+{
+  "title": "What a Category 5 Hurricane Looks Like From Orbit",
+  "description": "Astronauts aboard the International Space Station can cross an entire hurricane in just two minutes. From orbit, these immense storm systems reveal both absolute stillness and staggering planetary power.",
+  "hook_card": "Inside the eye of a hurricane",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c01",
+      "narration": "From orbit, a hurricane reveals a quiet central eye surrounded by dense, swirling walls of cloud.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c00",
+      "narration": "This calm eye is typically thirty to sixty-five kilometres wide, circled by the storm's most intense winds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c06",
+      "narration": "In a category five storm, winds in the eyewall exceed two hundred and fifty kilometres per hour.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c02",
+      "narration": "North of the equator, the massive storm rotates anticlockwise, while south of it, hurricanes spin clockwise.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "A mature hurricane releases heat at a rate about two hundred times the world's electricity generation.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c07",
+      "narration": "A large hurricane can measure more than one thousand kilometres across the open sea.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c03",
+      "narration": "From thirty-five thousand eight hundred kilometres up, weather satellites can image a storm every thirty seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c05",
+      "narration": "Traveling at orbital speed, the space station crosses the entire storm in about two minutes.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "From orbit, a hurricane reveals a quiet central eye surrounded by dense, swirling walls of cloud. This calm eye is typically thirty to sixty-five kilometres wide, circled by the storm's most intense winds. In a category five storm, winds in the eyewall exceed two hundred and fifty kilometres per hour. North of the equator, the massive storm rotates anticlockwise, while south of it, hurricanes spin clockwise. A mature hurricane releases heat at a rate about two hundred times the world's electricity generation. A large hurricane can measure more than one thousand kilometres across the open sea. From thirty-five thousand eight hundred kilometres up, weather satellites can image a storm every thirty seconds. Traveling at orbital speed, the space station crosses the entire storm in about two minutes.",
+  "event": {
+    "id": "film_hurricane_20261213T001741414784Z",
+    "title": "Inside the eye of a hurricane",
+    "series": "NASA footage",
+    "issue": "hurricane",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "hurricane",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "https://images.nasa.gov/details/jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008",
+      "https://images.nasa.gov/details/jsc2024m000174_Cameras_On_The_International_Space_Station_Capture_New_Views_Of_Hurricane_Milton-241009"
+    ]
+  },
+  "scenario": "hurricane",
+  "beats": [
+    {
+      "clip": "c01",
+      "narration": "From orbit, a hurricane reveals a quiet central eye surrounded by dense, swirling walls of cloud.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "This calm eye is typically thirty to sixty-five kilometres wide, circled by the storm's most intense winds.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "In a category five storm, winds in the eyewall exceed two hundred and fifty kilometres per hour.",
+      "label": "NASA · ISS · 2024",
+      "callout": {
+        "value": "250 km/h",
+        "label": "in the eyewall"
+      }
+    },
+    {
+      "clip": "c02",
+      "narration": "North of the equator, the massive storm rotates anticlockwise, while south of it, hurricanes spin clockwise.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "A mature hurricane releases heat at a rate about two hundred times the world's electricity generation.",
+      "label": "NASA · ISS · 2024",
+      "callout": {
+        "value": "200×",
+        "label": "the world's electricity"
+      }
+    },
+    {
+      "clip": "c07",
+      "narration": "A large hurricane can measure more than one thousand kilometres across the open sea.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "From thirty-five thousand eight hundred kilometres up, weather satellites can image a storm every thirty seconds.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Traveling at orbital speed, the space station crosses the entire storm in about two minutes.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    }
+  ],
+  "closing": "Two minutes above a storm over one thousand kilometres wide.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

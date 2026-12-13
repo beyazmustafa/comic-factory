@@ -6803,5 +6803,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "qssIVkWr27M",
+    "platform": "youtube",
+    "run_id": "49044759376",
+    "published_at": "2026-12-13T00:30:01+00:00",
+    "event": {
+      "title": "Inside the eye of a hurricane",
+      "series": "NASA footage",
+      "issue": "hurricane",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 127,
+      "duration": 70.3,
+      "words_per_minute": 108,
+      "hook": "From orbit, a hurricane reveals a quiet central eye surrounded by dense, swirling walls of cloud.",
+      "hook_words": 16,
+      "title": "What a Category 5 Hurricane Looks Like From Orbit",
+      "title_length": 49,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
