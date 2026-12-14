@@ -1,0 +1,167 @@
+{
+  "title": "How a Satellite Mapped Every Metre of the Moon",
+  "description": "Since 2009, NASA's Lunar Reconnaissance Orbiter has charted the lunar terrain in unprecedented detail. From permanently frozen polar craters to preserved Apollo landing sites, here is the Moon mapped.",
+  "hook_card": "Mapping Every Metre of the Moon",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c05",
+      "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, steadily photographing almost every square metre.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c00",
+      "narration": "From orbit, its cameras document a world 3,474 kilometres wide, sitting 384,400 kilometres away from Earth.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c01",
+      "narration": "As it circles our planet, the Moon slowly drifts outward by 3.8 centimetres every year.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c03",
+      "narration": "Across its battered surface lies the South Pole-Aitken basin, about 2,500 kilometres wide and 8 kilometres deep.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "This colossal depression remains one of the largest impact craters known anywhere in the solar system.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c07",
+      "narration": "Near the poles, some deep craters have not seen sunlight in billions of years.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c02",
+      "narration": "Their frozen floors drop colder than minus 230 °C, safely holding deposits of water ice.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c06",
+      "narration": "Farther across the rugged landscape, impact scars and pristine ridges remain untouched by wind or rain.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c05",
+      "narration": "Because no weather disturbs the dust, the astronauts' footprints will last for millions of years.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, steadily photographing almost every square metre. From orbit, its cameras document a world 3,474 kilometres wide, sitting 384,400 kilometres away from Earth. As it circles our planet, the Moon slowly drifts outward by 3.8 centimetres every year. Across its battered surface lies the South Pole-Aitken basin, about 2,500 kilometres wide and 8 kilometres deep. This colossal depression remains one of the largest impact craters known anywhere in the solar system. Near the poles, some deep craters have not seen sunlight in billions of years. Their frozen floors drop colder than minus 230 °C, safely holding deposits of water ice. Farther across the rugged landscape, impact scars and pristine ridges remain untouched by wind or rain. Because no weather disturbs the dust, the astronauts' footprints will last for millions of years.",
+  "event": {
+    "id": "film_moon-tour_20261213T235605298982Z",
+    "title": "Mapping Every Metre of the Moon",
+    "series": "NASA footage",
+    "issue": "moon-tour",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "moon-tour",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+      "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+      "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
+      "https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+    ]
+  },
+  "scenario": "moon-tour",
+  "beats": [
+    {
+      "clip": "c05",
+      "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, steadily photographing almost every square metre.",
+      "label": "NASA · LRO · 2019",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "From orbit, its cameras document a world 3,474 kilometres wide, sitting 384,400 kilometres away from Earth.",
+      "label": "NASA · LRO · 2011",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "As it circles our planet, the Moon slowly drifts outward by 3.8 centimetres every year.",
+      "label": "NASA · LRO · 2011",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "Across its battered surface lies the South Pole-Aitken basin, about 2,500 kilometres wide and 8 kilometres deep.",
+      "label": "NASA · LRO · 2021",
+      "callout": {
+        "value": "3.8 cm",
+        "label": "farther away every year"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "This colossal depression remains one of the largest impact craters known anywhere in the solar system.",
+      "label": "NASA · LRO · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c07",
+      "narration": "Near the poles, some deep craters have not seen sunlight in billions of years.",
+      "label": "NASA · LRO · 2013",
+      "callout": {
+        "value": "-230 °C",
+        "label": "inside polar craters"
+      }
+    },
+    {
+      "clip": "c02",
+      "narration": "Their frozen floors drop colder than minus 230 °C, safely holding deposits of water ice.",
+      "label": "NASA · VIPER · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "Farther across the rugged landscape, impact scars and pristine ridges remain untouched by wind or rain.",
+      "label": "NASA · LRO · 2019",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Because no weather disturbs the dust, the astronauts' footprints will last for millions of years.",
+      "label": "NASA · APOLLO 17 · 2019",
+      "callout": null
+    }
+  ],
+  "closing": "The astronauts' footprints will last for millions of years.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

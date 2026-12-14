@@ -6885,5 +6885,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "r5Pzlciw_H0",
+    "platform": "youtube",
+    "run_id": "49181637886",
+    "published_at": "2026-12-14T00:32:55+00:00",
+    "event": {
+      "title": "Mapping Every Metre of the Moon",
+      "series": "NASA footage",
+      "issue": "moon-tour",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 140,
+      "duration": 92.9,
+      "words_per_minute": 90,
+      "hook": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, steadily photographing almost every square metre.",
+      "hook_words": 16,
+      "title": "How a Satellite Mapped Every Metre of the Moon",
+      "title_length": 46,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
