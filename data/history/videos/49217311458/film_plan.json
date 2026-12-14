@@ -1,0 +1,490 @@
+{
+  "duration": 83.26,
+  "handle": "@Facctsaboutspace",
+  "hook": "The Sun, every twelve seconds.",
+  "kicker": "Real footage · NASA",
+  "closing": "1.5 terabytes of solar data continue to arrive every day.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20150211_SDO_m11762_5Years",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20150211_sdo_m11762_5years/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.682,
+      "src_out": 16.318,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.303,
+      "label": "NASA · SDO · 2015",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.14,
+      "src_out": 12.63,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.303,
+      "t1": 11.46,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.962,
+      "src_out": 15.608,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        68,
+        3348,
+        2024
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 11.46,
+      "t1": 16.773,
+      "label": "NASA · SDO · 2016",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 4.625,
+      "src_out": 9.305,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        100,
+        3364,
+        1992
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 16.773,
+      "t1": 21.12,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "sdo:20241003_0171",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/sdo_20241003_0171/clip_0.mp4",
+      "width": 1024,
+      "height": 1024,
+      "src_in": 0.183,
+      "src_out": 7.017,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        72,
+        110,
+        864,
+        880
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 21.12,
+      "t1": 27.62,
+      "label": "NASA · SDO · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 0.0,
+      "src_out": 3.2,
+      "speed": 0.8,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        68,
+        3348,
+        2024
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 27.62,
+      "t1": 31.287,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "sdo:20241003_0171",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/sdo_20241003_0171/clip_0.mp4",
+      "width": 1024,
+      "height": 1024,
+      "src_in": 2.227,
+      "src_out": 4.973,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        72,
+        110,
+        864,
+        880
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 31.287,
+      "t1": 33.7,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20150211_SDO_m11762_5Years",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20150211_sdo_m11762_5years/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.929,
+      "src_out": 16.071,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 33.7,
+      "t1": 39.508,
+      "label": "NASA · SDO · 2015",
+      "callout": {
+        "value": "1,000,000 °C",
+        "label": "the outer atmosphere"
+      },
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 3,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.342,
+      "src_out": 12.428,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 39.508,
+      "t1": 44.26,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.808,
+      "src_out": 15.762,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        68,
+        3348,
+        2024
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 44.26,
+      "t1": 49.881,
+      "label": "NASA · SDO · 2016",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20150211_SDO_m11762_5Years",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20150211_sdo_m11762_5years/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.534,
+      "src_out": 15.466,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 49.881,
+      "t1": 54.48,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 2.473,
+      "src_out": 11.457,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        100,
+        3364,
+        1992
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 54.48,
+      "t1": 63.13,
+      "label": "NASA · SDO · 2016",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.144,
+      "src_out": 12.626,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 63.13,
+      "t1": 68.278,
+      "label": "NASA · SDO · 2016",
+      "callout": {
+        "value": "8 min 20 s",
+        "label": "for its light to reach us"
+      },
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20150211_SDO_m11762_5Years",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20150211_sdo_m11762_5years/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.727,
+      "src_out": 15.273,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 68.278,
+      "t1": 72.49,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c04",
+      "asset": "sdo:20241003_0171",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/sdo_20241003_0171/clip_0.mp4",
+      "width": 1024,
+      "height": 1024,
+      "src_in": 0.472,
+      "src_out": 6.728,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        72,
+        110,
+        864,
+        880
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 72.49,
+      "t1": 78.414,
+      "label": "NASA · SDO · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20150211_SDO_m11762_5Years",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/footage/nasa_gsfc_20150211_sdo_m11762_5years/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.41,
+      "src_out": 15.59,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 78.414,
+      "t1": 83.26,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-run_id: 49181637886  attempt: 1  event: schedule
+run_id: 49217311458  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261213T235605298982Z/run.json
+--- data/runs/20261214T051054889955Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,36 +40,41 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "49181637886",
+  "run_id": "49217311458",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "115e19c9d3e9de7b4e573e99b1eab7e88edf3ba5d7fc6580efe2a33732e927b9",
-  "metadata_sha256": "247db5b33e0c1455a4abae7ecce7550c5516f9b2ed1fed52249f6eb18170881b",
+  "video_sha256": "fa990d16bcf42d7a6d860410ec0976439cebbe5dc94f9aafb3a557999324f828",
+  "metadata_sha256": "1f4ef22dcb1ef26f2d681eeee3cf5d5e98724e95150495239865549c9ba9d3f6",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 22,
-  "duration": 92.92,
+  "api_calls": 30,
+  "duration": 83.26,
   "voice": "Charon",
   "event": {
-    "id": "film_moon-tour_20261213T235605298982Z",
-    "title": "Mapping Every Metre of the Moon",
+    "id": "film_sdo-sun_20261214T051054889955Z",
+    "title": "The Sun, every twelve seconds.",
     "series": "NASA footage",
-    "issue": "moon-tour",
+    "issue": "sdo-sun",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "moon-tour",
+    "scenario": "sdo-sun",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
-      "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
-      "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
-      "https://images.nasa.gov/details/GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover"
+      "https://images.nasa.gov/details/GSFC_20150211_SDO_m11762_5Years",
+      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "https://sdo.gsfc.nasa.gov/data/"
     ]
   },
   "localized": []
 }
---- data/runs/20261213T235605298982Z/diagnostics/providers.json
+--- data/runs/20261214T051054889955Z/diagnostics/provider_events.json
+[
+  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+]
+--- data/runs/20261214T051054889955Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -97,9 +102,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
+    "openai/gpt-oss-120b",
     "qwen/qwen3.8-27b",
-    "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b"
+    "openai/gpt-oss-20b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -205,82 +210,94 @@ produce step outcome: success
 → Konu: spacewalk
 Görüntü adayları: 32 (spacewalk)
 Sıralanan aday: 5
-Süre uygun değil svs:13566: 2779 sn
-Çözümlenen video: 4
-nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) Spacewalk outside the International Space Station during the first all
-nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: üretilmiş program gibi (0 karede insan, 16/24 kare elendi); atlandı
-nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) Produced news video covering the first all-woman spacewalk with interv
-nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: konu dışı (5/10, animation) Computer animation simulation of Russian Spacewalk 56 procedures on th
-nasa:jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4: konu dışı (5/10, animation) Computer-generated animation illustrating the Russian EVA spacewalk ta
+Çözümlenen video: 5
+nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) Spacewalk outside the International Space Station showing astronauts w
+nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) NASA produced news feature on the first all-woman spacewalk with inter
+nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: konu dışı (5/10, animation) Computer-generated 3D animation / simulation previewing the tasks of R
+nasa:jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4: konu dışı (4/10, animation) Computer animation simulation of Russian spacewalk EVA tasks outside t
+Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: elendi (5/10, footage) A produced retrospective on ISS spacewalks featuring a talking present
 Görüntü adayları: 4 (spacewalk, Commons)
-Sıralanan aday: 0
-Çözümlenen video: 0
-Kullanılır kesit: 0 (0 sn temiz görüntü)
-Konu atlandı (spacewalk): Yeterli temiz görüntü yok (0 kesit, 0 sn).
-→ Konu: moon-tour
-Görüntü adayları: 75 (moon-tour)
+Sıralanan aday: 4
+Çözümlenemedi commons:U S Spacewalk 93 Animation (jsc2025m000112).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:U S Spacewalk 94 Animation – January 6, 2026 (jsc2026m000001).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:U S Spacewalk 98 Animation (jsc2026m000131).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenen video: 1
+Kullanılır kesit: 3 (78 sn temiz görüntü)
+Konu atlandı (spacewalk): Yeterli temiz görüntü yok (3 kesit, 78 sn).
+→ Konu: sdo-sun
+Görüntü adayları: 91 (sdo-sun)
 Sıralanan aday: 12
-Çözümlenen video: 12
-svs:4619: elendi (8/10, visualization) Tour of the Moon 4K visualization based on LRO data with prominent coo
-nasa:GSFC_20110315_LRO_m10146_PDS: kullanılır (8/10, visualization) Global and close-up mosaic views of lunar morphology and craters captu
-nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD: kullanılır (8/10, visualization) Visualization of the lunar South Pole and VIPER rover landing site nea
-nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: kullanılır (9/10, visualization) 3D topographic flyover visualization of the Lee Lincoln Scarp at the A
-nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: kullanılır (7/10, visualization) NASA visualization showcasing deep pits and collapsed lava tubes on th
-nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: üretilmiş program gibi (0 karede insan, 10/13 kare elendi); atlandı
-nasa:GSFC_20150317_LRO_m11806_NewCrater: elendi (5/10, visualization) A produced NASA documentary featuring presenter Mark Robinson discussi
-nasa:GSFC_20120220_LRO_m10915_ graben_moon: elendi (5/10, animation) A produced NASA news feature with talking-head interviews about LRO di
-nasa:GSFC_20130306_Moons_m11218_Shadowed: kullanılır (8/10, visualization) Scientific visualization of the Moon's permanently shadowed regions ma
-Kullanılır kesit: 8 (115 sn temiz görüntü)
+Çözümlenemedi sdo:20241003_0304: ValueError: no usable rendition
+Çözümlenen video: 11
+nasa:GSFC_20150211_SDO_m11762_5Years: kullanılır (9/10, footage) A five-year time-lapse of the Sun observed by the Solar Dynamics Obser
+svs:5649: elendi (8/10, footage) Time-lapse footage of the Sun's dynamic atmosphere captured by NASA's 
+nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's Solar Dynamics Observatory views of an M6.7 solar flare in extr
+sdo:20240510_0304: elendi (8/10, footage) Full-disk view of the Sun in 304 Angstroms extreme ultraviolet light f
+sdo:20240510_0171: elendi (8/10, footage) SDO 171 Å solar observation showing coronal loops and solar dynamics
+sdo:20240510_0131: elendi (8/10, footage) Solar Dynamics Observatory view of the Sun in 131 Å extreme ultraviole
+sdo:20241003_0171: kullanılır (8/10, footage) Solar Dynamics Observatory view of the Sun showing coronal loops in ex
+Kullanılır kesit: 5 (81 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 99.7/100 | whisper-large-v3
+Ses eşleştirme: 96.9/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 99.7/100 | whisper-large-v3
+Ses eşleştirme: 94.1/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses eşleştirme: 100.0/100 | whisper-large-v3-turbo
 Ses bölümü 4, deneme 1
-Ses eşleştirme: 93.8/100 | whisper-large-v3
-Ses bölümü 5, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
-→ Kurgu (92.9 sn, 9 beat, 8 kesit)
-  kurgu 10/93 sn
-  kurgu 20/93 sn
-  kurgu 30/93 sn
-  kurgu 40/93 sn
-  kurgu 50/93 sn
-  kurgu 60/93 sn
-  kurgu 70/93 sn
-  kurgu 80/93 sn
-  kurgu 90/93 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261213T235605298982Z/review.html
+Ses eşleştirme: 90.6/100 | whisper-large-v3
+→ Kurgu (83.3 sn, 8 beat, 5 kesit)
+  kurgu 10/83 sn
+  kurgu 20/83 sn
+  kurgu 30/83 sn
+  kurgu 40/83 sn
+  kurgu 50/83 sn
+  kurgu 60/83 sn
+  kurgu 70/83 sn
+  kurgu 80/83 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: How a Satellite Mapped Every Metre of the Moon #Shorts
+Başlık: A satellite has photographed the Sun every twelve seconds #Shorts
 Görünürlük: public
 
-Yükleme: %7
-Yükleme: %14
-Yükleme: %22
-Yükleme: %29
-Yükleme: %37
+Yükleme: %4
+Yükleme: %8
+Yükleme: %12
+Yükleme: %16
+Yükleme: %20
+Yükleme: %24
+Yükleme: %28
+Yükleme: %32
+Yükleme: %36
+Yükleme: %40
 Yükleme: %44
+Yükleme: %48
 Yükleme: %52
-Yükleme: %59
-Yükleme: %67
-Yükleme: %74
-Yükleme: %82
+Yükleme: %56
+Yükleme: %60
+Yükleme: %65
+Yükleme: %69
+Yükleme: %73
+Yükleme: %77
+Yükleme: %81
+Yükleme: %85
 Yükleme: %89
+Yükleme: %93
 Yükleme: %97
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=r5Pzlciw_H0&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=E7bICmeV4TA&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261213T235605298982Z/video.mp4
-Boyut: 107.2 MB
-Açıklama uzunluğu: 345 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/video.mp4
+Boyut: 196.8 MB
+Açıklama uzunluğu: 330 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 112376508. Maximum is 104857600.
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 206382804. Maximum is 104857600.
