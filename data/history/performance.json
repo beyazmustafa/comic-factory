@@ -6967,5 +6967,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "1lQG-8U-5aE",
+    "platform": "youtube",
+    "run_id": "49470350562",
+    "published_at": "2026-12-15T06:14:51+00:00",
+    "event": {
+      "title": "Touching an asteroid.",
+      "series": "NASA footage",
+      "issue": "bennu",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 10,
+      "words": 127,
+      "duration": 77.9,
+      "words_per_minute": 98,
+      "hook": "In December 2018, OSIRIS-REx reached Bennu, a rubble-pile asteroid about 500 metres wide.",
+      "hook_words": 13,
+      "title": "A space probe touched an asteroid millions of miles away",
+      "title_length": 56,
+      "emphasis": {
+        "normal": 10
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

@@ -1,0 +1,455 @@
+{
+  "duration": 77.88,
+  "handle": "@Facctsaboutspace",
+  "hook": "Touching an asteroid.",
+  "kicker": "Real footage · NASA",
+  "closing": "These rocks contain water-bearing minerals and organic molecules.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 6.948,
+      "src_out": 13.782,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.5,
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 4.028,
+      "src_out": 9.902,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        896,
+        832,
+        2048,
+        1272
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.5,
+      "t1": 12.04,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 11.353,
+      "src_out": 18.447,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 12.04,
+      "t1": 18.8,
+      "label": "NASA · BENNU · 2018",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 16.868,
+      "src_out": 21.932,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": [
+        66,
+        492,
+        1684,
+        588
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 18.8,
+      "t1": 23.53,
+      "label": "NASA · OSIRIS-REx · 2018",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 2.53,
+      "src_out": 6.8,
+      "speed": 0.722,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 23.53,
+      "t1": 29.107,
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 3,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 2.152,
+      "src_out": 7.048,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": [
+        66,
+        492,
+        1684,
+        588
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 29.107,
+      "t1": 33.67,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c00",
+      "asset": "svs:20360",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/svs_20360/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.568,
+      "src_out": 14.262,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 33.67,
+      "t1": 40.03,
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 0.0,
+      "src_out": 2.53,
+      "speed": 0.8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 40.03,
+      "t1": 42.859,
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.448,
+      "src_out": 13.752,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        412,
+        1920,
+        668
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 42.859,
+      "t1": 46.83,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c00",
+      "asset": "svs:20360",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/svs_20360/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 21.83,
+      "src_out": 26.0,
+      "speed": 0.8,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 46.83,
+      "t1": 51.709,
+      "label": "NASA · OSIRIS-REx · 2023",
+      "callout": {
+        "value": "121.6 g",
+        "label": "brought home"
+      },
+      "kind": "animation",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.983,
+      "src_out": 13.217,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        412,
+        1920,
+        668
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 51.709,
+      "t1": 54.61,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 3.948,
+      "src_out": 9.982,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        896,
+        832,
+        2048,
+        1272
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 54.61,
+      "t1": 60.31,
+      "label": "NASA · OSIRIS-REx · 2023",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 15.953,
+      "src_out": 22.847,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": [
+        66,
+        492,
+        1684,
+        588
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 60.31,
+      "t1": 66.87,
+      "label": "NASA · SAMPLE ANALYSIS · 2023",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 9,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20201008_M13729_BennuTour",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20201008_m13729_bennutour/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 11.706,
+      "src_out": 18.094,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 66.87,
+      "t1": 72.925,
+      "label": "NASA · BENNU · 2182",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 9,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20210415_M13837_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/footage/nasa_gsfc_20210415_m13837_flyover/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.721,
+      "src_out": 13.009,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 72.925,
+      "t1": 77.88,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
-run_id: 49217311458  attempt: 1  event: schedule
+run_id: 49470350562  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261214T051054889955Z/run.json
+--- data/runs/20261215T052235988111Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,41 +40,41 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "49217311458",
+  "run_id": "49470350562",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "fa990d16bcf42d7a6d860410ec0976439cebbe5dc94f9aafb3a557999324f828",
-  "metadata_sha256": "1f4ef22dcb1ef26f2d681eeee3cf5d5e98724e95150495239865549c9ba9d3f6",
+  "video_sha256": "da60f02e23d3114900e5903d63f7b396342dbb093a5d31c90b41be39741c07e8",
+  "metadata_sha256": "0d0bc72ed2b4cfb85af2e8988d533afe7779bde44ddfdbc9a288f8fb603ab57b",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 30,
-  "duration": 83.26,
+  "api_calls": 27,
+  "duration": 77.88,
   "voice": "Charon",
   "event": {
-    "id": "film_sdo-sun_20261214T051054889955Z",
-    "title": "The Sun, every twelve seconds.",
+    "id": "film_bennu_20261215T052235988111Z",
+    "title": "Touching an asteroid.",
     "series": "NASA footage",
-    "issue": "sdo-sun",
+    "issue": "bennu",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "sdo-sun",
+    "scenario": "bennu",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/GSFC_20150211_SDO_m11762_5Years",
-      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K",
-      "https://sdo.gsfc.nasa.gov/data/"
+      "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
+      "https://svs.gsfc.nasa.gov/20360"
     ]
   },
   "localized": []
 }
---- data/runs/20261214T051054889955Z/diagnostics/provider_events.json
+--- data/runs/20261215T052235988111Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+  "Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
 ]
---- data/runs/20261214T051054889955Z/diagnostics/providers.json
+--- data/runs/20261215T052235988111Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -102,9 +102,9 @@ produce step outcome: success
     "genie-4"
   ],
   "groq": [
-    "openai/gpt-oss-120b",
     "qwen/qwen3.8-27b",
-    "openai/gpt-oss-20b"
+    "openai/gpt-oss-20b",
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -209,95 +209,81 @@ produce step outcome: success
 --- studio.log (son 300 satır)
 → Konu: spacewalk
 Görüntü adayları: 32 (spacewalk)
-Sıralanan aday: 5
-Çözümlenen video: 5
-nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) Spacewalk outside the International Space Station showing astronauts w
-nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) NASA produced news feature on the first all-woman spacewalk with inter
-nasa:jsc2022m000274_Russian_Spacewalk_56_221122-MP4: konu dışı (5/10, animation) Computer-generated 3D animation / simulation previewing the tasks of R
-nasa:jsc2022m000105_Russian_Spacewalk_52_Animation_220415-MP4: konu dışı (4/10, animation) Computer animation simulation of Russian spacewalk EVA tasks outside t
-Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-nasa:jsc2021m000187_Celebrating_20_Years_of_Space_Station_Spacewalks: elendi (5/10, footage) A produced retrospective on ISS spacewalks featuring a talking present
+Sıralanan aday: 4
+Çözümlenen video: 4
+nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: kullanılır (8/10, footage) NASA astronaut spacewalk footage outside the International Space Stati
+nasa:NHQ_201_0163_VF_FIRST ALL-WOMAN SPACEWALK REPLACES FAULTY ELECTRICAL BOX ON SPACE STATION: üretilmiş program gibi (0 karede insan, 18/24 kare elendi); atlandı
+Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:NHQ_2019_1018_all woman spacewalk: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+nasa:NHQ_2019_1018_all woman spacewalk: elendi (5/10, footage) Footage and news coverage of the first all-woman spacewalk outside the
 Görüntü adayları: 4 (spacewalk, Commons)
 Sıralanan aday: 4
 Çözümlenemedi commons:U S Spacewalk 93 Animation (jsc2025m000112).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:U S Spacewalk 94 Animation – March 17, 2026 (jsc2026m000049).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
 Çözümlenemedi commons:U S Spacewalk 94 Animation – January 6, 2026 (jsc2026m000001).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
-Çözümlenemedi commons:U S Spacewalk 98 Animation (jsc2026m000131).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
 Çözümlenen video: 1
-Kullanılır kesit: 3 (78 sn temiz görüntü)
-Konu atlandı (spacewalk): Yeterli temiz görüntü yok (3 kesit, 78 sn).
-→ Konu: sdo-sun
-Görüntü adayları: 91 (sdo-sun)
+Kullanılır kesit: 0 (0 sn temiz görüntü)
+Konu atlandı (spacewalk): Yeterli temiz görüntü yok (0 kesit, 0 sn).
+→ Konu: bennu
+Görüntü adayları: 52 (bennu)
 Sıralanan aday: 12
-Çözümlenemedi sdo:20241003_0304: ValueError: no usable rendition
+Çözümlenemedi svs:5069: ValueError: no usable rendition
 Çözümlenen video: 11
-nasa:GSFC_20150211_SDO_m11762_5Years: kullanılır (9/10, footage) A five-year time-lapse of the Sun observed by the Solar Dynamics Obser
-svs:5649: elendi (8/10, footage) Time-lapse footage of the Sun's dynamic atmosphere captured by NASA's 
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's Solar Dynamics Observatory views of an M6.7 solar flare in extr
-sdo:20240510_0304: elendi (8/10, footage) Full-disk view of the Sun in 304 Angstroms extreme ultraviolet light f
-sdo:20240510_0171: elendi (8/10, footage) SDO 171 Å solar observation showing coronal loops and solar dynamics
-sdo:20240510_0131: elendi (8/10, footage) Solar Dynamics Observatory view of the Sun in 131 Å extreme ultraviole
-sdo:20241003_0171: kullanılır (8/10, footage) Solar Dynamics Observatory view of the Sun showing coronal loops in ex
-Kullanılır kesit: 5 (81 sn temiz görüntü)
+nasa:GSFC_20201021_M13745_TAG: elendi (6/10, footage) OSIRIS-REx Touch-And-Go (TAG) sample collection event at asteroid Benn
+svs:4862: elendi (6/10, visualization) Visualization of OSIRIS-REx trajectory and maneuvers during the TAG sa
+svs:20360: kullanılır (9/10, animation) Data-driven 3D animation showing OSIRIS-REx spacecraft touching down o
+nasa:GSFC_20210415_M13837_Flyover: kullanılır (8/10, footage) Footage and imagery showing asteroid Bennu and the OSIRIS-REx sample c
+svs:5010: elendi (7/10, visualization) Visualization of surface height changes at the Nightingale sample site
+nasa:GSFC_20201008_M13729_BennuTour: kullanılır (8/10, visualization) A 3D visualization touring the rocky surface features and topography o
+Kullanılır kesit: 6 (101 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 96.9/100 | whisper-large-v3
+Ses eşleştirme: 96.8/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 94.1/100 | whisper-large-v3
+Ses eşleştirme: 99.7/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3-turbo
+Ses eşleştirme: 97.3/100 | whisper-large-v3
 Ses bölümü 4, deneme 1
-Ses eşleştirme: 90.6/100 | whisper-large-v3
-→ Kurgu (83.3 sn, 8 beat, 5 kesit)
-  kurgu 10/83 sn
-  kurgu 20/83 sn
-  kurgu 30/83 sn
-  kurgu 40/83 sn
-  kurgu 50/83 sn
-  kurgu 60/83 sn
-  kurgu 70/83 sn
-  kurgu 80/83 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/review.html
+Ses eşleştirme: 91.7/100 | whisper-large-v3
+→ Kurgu (77.9 sn, 10 beat, 6 kesit)
+  kurgu 10/78 sn
+  kurgu 20/78 sn
+  kurgu 30/78 sn
+  kurgu 40/78 sn
+  kurgu 50/78 sn
+  kurgu 60/78 sn
+  kurgu 70/78 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: A satellite has photographed the Sun every twelve seconds #Shorts
+Başlık: A space probe touched an asteroid millions of miles away #Shorts
 Görünürlük: public
 
-Yükleme: %4
-Yükleme: %8
-Yükleme: %12
-Yükleme: %16
+Yükleme: %6
+Yükleme: %13
 Yükleme: %20
-Yükleme: %24
-Yükleme: %28
-Yükleme: %32
-Yükleme: %36
+Yükleme: %27
+Yükleme: %33
 Yükleme: %40
-Yükleme: %44
-Yükleme: %48
-Yükleme: %52
-Yükleme: %56
-Yükleme: %60
-Yükleme: %65
-Yükleme: %69
-Yükleme: %73
-Yükleme: %77
+Yükleme: %47
+Yükleme: %54
+Yükleme: %61
+Yükleme: %67
+Yükleme: %74
 Yükleme: %81
-Yükleme: %85
-Yükleme: %89
-Yükleme: %93
-Yükleme: %97
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=E7bICmeV4TA&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Yükleme: %88
+Yükleme: %94
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=1lQG-8U-5aE&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261214T051054889955Z/video.mp4
-Boyut: 196.8 MB
-Açıklama uzunluğu: 330 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261215T052235988111Z/video.mp4
+Boyut: 118.0 MB
+Açıklama uzunluğu: 315 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 206382804. Maximum is 104857600.
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 123740310. Maximum is 104857600.
