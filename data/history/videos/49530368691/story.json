@@ -1,0 +1,153 @@
+{
+  "title": "Real Footage of Perseverance Landing on Mars",
+  "description": "On 18 February 2021, cameras captured real footage of the Perseverance rover descending onto Mars. The lander survived entry speeds of 20,000 kilometres per hour before touching down safely.",
+  "hook_card": "Seven minutes of terror on Mars.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "This is real footage of a rover landing on Mars, filmed by cameras riding on the craft itself.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c05",
+      "narration": "On 18 February 2021, Perseverance hit the top of the atmosphere at about 20,000 km/h.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c02",
+      "narration": "A 21.5-metre parachute opened while the spacecraft was still traveling at supersonic speeds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c01",
+      "narration": "From atmospheric entry to touchdown on the Martian surface, the descent took about seven minutes.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c03",
+      "narration": "Radio signals took about eleven minutes to reach Earth, meaning the landing was already over.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c06",
+      "narration": "A rocket-powered descent stage hovered over the surface, preparing to lower the rover.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c04",
+      "narration": "The stage lowered the 1,025 kg rover on 7.6-metre cables, then flew off to crash.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c07",
+      "narration": "Perseverance touched down in Jezero Crater, the site of an ancient lake and river delta.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "This is real footage of a rover landing on Mars, filmed by cameras riding on the craft itself. On 18 February 2021, Perseverance hit the top of the atmosphere at about 20,000 km/h. A 21.5-metre parachute opened while the spacecraft was still traveling at supersonic speeds. From atmospheric entry to touchdown on the Martian surface, the descent took about seven minutes. Radio signals took about eleven minutes to reach Earth, meaning the landing was already over. A rocket-powered descent stage hovered over the surface, preparing to lower the rover. The stage lowered the 1,025 kg rover on 7.6-metre cables, then flew off to crash. Perseverance touched down in Jezero Crater, the site of an ancient lake and river delta.",
+  "event": {
+    "id": "film_perseverance-landing_20261215T113358122126Z",
+    "title": "Seven minutes of terror on Mars.",
+    "series": "NASA footage",
+    "issue": "perseverance-landing",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "perseverance-landing",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/JPL-20201221-M2020f-0002-EDL Full Version w SFX",
+      "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "https://images.nasa.gov/details/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "https://images.nasa.gov/details/NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars"
+    ]
+  },
+  "scenario": "perseverance-landing",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "This is real footage of a rover landing on Mars, filmed by cameras riding on the craft itself.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "On 18 February 2021, Perseverance hit the top of the atmosphere at about 20,000 km/h.",
+      "label": "NASA · MARS 2020 · 2020",
+      "callout": {
+        "value": "20,000 km/h",
+        "label": "speed at entry"
+      }
+    },
+    {
+      "clip": "c02",
+      "narration": "A 21.5-metre parachute opened while the spacecraft was still traveling at supersonic speeds.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "From atmospheric entry to touchdown on the Martian surface, the descent took about seven minutes.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "Radio signals took about eleven minutes to reach Earth, meaning the landing was already over.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": {
+        "value": "11 min",
+        "label": "for the signal to reach Earth"
+      }
+    },
+    {
+      "clip": "c06",
+      "narration": "A rocket-powered descent stage hovered over the surface, preparing to lower the rover.",
+      "label": "NASA · MARS 2020 · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "The stage lowered the 1,025 kg rover on 7.6-metre cables, then flew off to crash.",
+      "label": "NASA · MARS 2020 · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c07",
+      "narration": "Perseverance touched down in Jezero Crater, the site of an ancient lake and river delta.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    }
+  ],
+  "closing": "Cameras recorded the entire landing on another world for the first time.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
