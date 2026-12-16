@@ -1,0 +1,153 @@
+{
+  "title": "The First Aircraft to Fly on Another Planet",
+  "description": "NASA's Ingenuity helicopter made history by taking flight in the thin atmosphere of Mars. Captured by the Perseverance rover, it proved controlled flight is possible on another world.",
+  "hook_card": "A helicopter on Mars.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "This is the first aircraft to fly on another planet, rising into the thin air of Mars.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c01",
+      "narration": "On 19 April 2021, Ingenuity made a three-metre hover lasting about 39 seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c02",
+      "narration": "Mars air is about one percent as dense as Earth's atmosphere at sea level.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c05",
+      "narration": "To generate lift, its rotors spin at around 2,400 rpm above the red dust.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c03",
+      "narration": "The craft weighs 1.8 kilograms, with a total rotor span of 1.2 metres.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c04",
+      "narration": "Built for five test flights in 30 days, it completed 72 flights over almost three years.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c01",
+      "narration": "It covered more than 17 kilometres, reached 36 kilometres per hour, and climbed to 24 metres.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c00",
+      "narration": "The mission ended in January 2024 when a rotor blade was damaged on landing.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "This is the first aircraft to fly on another planet, rising into the thin air of Mars. On 19 April 2021, Ingenuity made a three-metre hover lasting about 39 seconds. Mars air is about one percent as dense as Earth's atmosphere at sea level. To generate lift, its rotors spin at around 2,400 rpm above the red dust. The craft weighs 1.8 kilograms, with a total rotor span of 1.2 metres. Built for five test flights in 30 days, it completed 72 flights over almost three years. It covered more than 17 kilometres, reached 36 kilometres per hour, and climbed to 24 metres. The mission ended in January 2024 when a rotor blade was damaged on landing.",
+  "event": {
+    "id": "film_ingenuity_20261216T190036192900Z",
+    "title": "A helicopter on Mars.",
+    "series": "NASA footage",
+    "issue": "ingenuity",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "ingenuity",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/JPL-20200429-TECHf-0002-Mars Helicopter Animation",
+      "https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "https://images.nasa.gov/details/JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "https://images.nasa.gov/details/JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080"
+    ]
+  },
+  "scenario": "ingenuity",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "This is the first aircraft to fly on another planet, rising into the thin air of Mars.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "On 19 April 2021, Ingenuity made a three-metre hover lasting about 39 seconds.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Mars air is about one percent as dense as Earth's atmosphere at sea level.",
+      "label": "NASA · PERSEVERANCE · 2023",
+      "callout": {
+        "value": "1%",
+        "label": "of Earth's air density"
+      }
+    },
+    {
+      "clip": "c05",
+      "narration": "To generate lift, its rotors spin at around 2,400 rpm above the red dust.",
+      "label": "NASA · JPL · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "The craft weighs 1.8 kilograms, with a total rotor span of 1.2 metres.",
+      "label": "NASA · PERSEVERANCE · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "Built for five test flights in 30 days, it completed 72 flights over almost three years.",
+      "label": "NASA · INGENUITY · 2023",
+      "callout": {
+        "value": "72",
+        "label": "flights, planned for 5"
+      }
+    },
+    {
+      "clip": "c01",
+      "narration": "It covered more than 17 kilometres, reached 36 kilometres per hour, and climbed to 24 metres.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "The mission ended in January 2024 when a rotor blade was damaged on landing.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    }
+  ],
+  "closing": "It carried a small piece of fabric from the Wright brothers' 1903 Flyer.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
