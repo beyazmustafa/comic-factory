@@ -1,0 +1,185 @@
+{
+  "script": {
+    "title": "How Astronauts Repaired the Hubble Space Telescope",
+    "description": "Launched with a flawed mirror in 1990, the Hubble Space Telescope required daring shuttle missions to fix its vision. These astronaut servicing missions transformed a blurry lens into our clearest window into the universe.",
+    "hook_card": "The telescope that was born blind",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c03",
+        "narration": "On 24 April 1990, the Hubble Space Telescope launches aboard the space shuttle Discovery with a 2.4-metre mirror.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c01",
+        "narration": "Its mirror is ground to the wrong shape by about 2 microns, leaving the first images blurred.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c00",
+        "narration": "In December 1993, shuttle astronauts install corrective optics during five spacewalks, making Hubble's vision sharp.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c02",
+        "narration": "Now with sharp vision, the telescope circles Earth every 95 minutes from its orbital path.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c04",
+        "narration": "Five servicing missions follow, the last concluding in 2009 to replace cameras, gyroscopes, and solar panels.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c05",
+        "narration": "The telescope orbits about 540 km above Earth, continuing its journey through space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c03",
+        "narration": "These systems have now completed more than 1.6 million observations.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c01",
+        "narration": "Astronauts completed five spacewalks to ensure the telescope could achieve clear vision.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c02",
+        "narration": "This observatory maintains its orbit 540 km up, circling Earth every 95 minutes.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "On 24 April 1990, the Hubble Space Telescope launches aboard the space shuttle Discovery with a 2.4-metre mirror. Its mirror is ground to the wrong shape by about 2 microns, leaving the first images blurred. In December 1993, shuttle astronauts install corrective optics during five spacewalks, making Hubble's vision sharp. Now with sharp vision, the telescope circles Earth every 95 minutes from its orbital path. Five servicing missions follow, the last concluding in 2009 to replace cameras, gyroscopes, and solar panels. The telescope orbits about 540 km above Earth, continuing its journey through space. These systems have now completed more than 1.6 million observations. Astronauts completed five spacewalks to ensure the telescope could achieve clear vision. This observatory maintains its orbit 540 km up, circling Earth every 95 minutes.",
+    "event": {
+      "id": "film_hubble-servicing_20261216T070342592987Z",
+      "title": "The telescope that was born blind",
+      "series": "NASA footage",
+      "issue": "hubble-servicing",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "hubble-servicing",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://esahubble.org/videos/heic0907b/",
+        "https://esahubble.org/videos/heic2408b/",
+        "https://images.nasa.gov/details/GSFC_20080519_HST_m10212_OutNaround",
+        "https://images.nasa.gov/details/GSFC_20080519_HST_m10213-SlowLook1",
+        "https://images.nasa.gov/details/GSFC_20080520_HST_m10214_Slow_Look2",
+        "https://images.nasa.gov/details/GSFC_20080520_HST_m10216_Whip_Pan"
+      ]
+    },
+    "scenario": "hubble-servicing",
+    "beats": [
+      {
+        "clip": "c03",
+        "narration": "On 24 April 1990, the Hubble Space Telescope launches aboard the space shuttle Discovery with a 2.4-metre mirror.",
+        "label": "NASA · HUBBLE · 1990",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "Its mirror is ground to the wrong shape by about 2 microns, leaving the first images blurred.",
+        "label": "NASA · ESA · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "In December 1993, shuttle astronauts install corrective optics during five spacewalks, making Hubble's vision sharp.",
+        "label": "NASA · STS-61 · 1993",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "Now with sharp vision, the telescope circles Earth every 95 minutes from its orbital path.",
+        "label": "NASA · HUBBLE · 2008",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Five servicing missions follow, the last concluding in 2009 to replace cameras, gyroscopes, and solar panels.",
+        "label": "NASA · STS-125 · 2009",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "The telescope orbits about 540 km above Earth, continuing its journey through space.",
+        "label": "NASA · HUBBLE · 2008",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "These systems have now completed more than 1.6 million observations.",
+        "label": "NASA · HUBBLE · 2008",
+        "callout": {
+          "value": "1.6 million",
+          "label": "observations"
+        }
+      },
+      {
+        "clip": "c01",
+        "narration": "Astronauts completed five spacewalks to ensure the telescope could achieve clear vision.",
+        "label": "NASA · ESA · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "This observatory maintains its orbit 540 km up, circling Earth every 95 minutes.",
+        "label": "NASA · HUBBLE · 2008",
+        "callout": null
+      }
+    ],
+    "closing": "Hubble has made more than 1.6 million observations.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "Launched with a flawed mirror in 1990, the Hubble Space Telescope required daring shuttle missions to fix its vision. These astronaut servicing missions transformed a blurry lens into our clearest window into the universe.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: ESA/Hubble (M. Kornmesser) & NASA — Space Shuttle Atlantis with Hubble (https://esahubble.org/videos/heic0907b/); NASA, ESA, STScI, A. Pagan (STScI), N. Bartmann (ESA/Hubble) Music: Mylonite - Breath of my Soul — Pan: Little Dumbbell Nebula (M76) (https://esahubble.org/videos/heic2408b/); Michael McClare, Jake Dean — HST Out and Around (https://images.nasa.gov/details/GSFC_20080519_HST_m10212_OutNaround); Michael McClare, Jake Dean — Slow Look at HST 2 (https://images.nasa.gov/details/GSFC_20080520_HST_m10214_Slow_Look2); Michael McClare, Jake Dean — Slow Look at HST 1 (https://images.nasa.gov/details/GSFC_20080519_HST_m10213-SlowLook1); Michael McClare, Jake Dean — HST Fly-By (https://images.nasa.gov/details/GSFC_20080520_HST_m10216_Whip_Pan)\nLicences: CC BY 4.0, public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "How Astronauts Repaired the Hubble Space Telescope\n\nLaunched with a flawed mirror in 1990, the Hubble Space Telescope required daring shuttle missions to fix its vision. These astronaut servicing missions transformed a blurry lens into our clearest window into the universe.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
