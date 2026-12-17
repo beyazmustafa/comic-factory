@@ -7213,5 +7213,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "NiviFnvDXcQ",
+    "platform": "youtube",
+    "run_id": "50134522247",
+    "published_at": "2026-12-17T19:37:43+00:00",
+    "event": {
+      "title": "The most powerful machines ever built",
+      "series": "NASA footage",
+      "issue": "launch-power",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 119,
+      "duration": 70.8,
+      "words_per_minute": 101,
+      "hook": "Before liftoff, massive rockets stand on the pad loaded with thousands of tonnes of propellant.",
+      "hook_words": 15,
+      "title": "The Raw Power of Humanity's Biggest Rockets",
+      "title_length": 43,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
