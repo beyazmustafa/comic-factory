@@ -7254,5 +7254,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "fz4lGk-XH7I",
+    "platform": "youtube",
+    "run_id": "50322895019",
+    "published_at": "2026-12-18T15:59:56+00:00",
+    "event": {
+      "title": "The Moon in 4K.",
+      "series": "NASA footage",
+      "issue": "moon-tour",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 115,
+      "duration": 74.2,
+      "words_per_minute": 93,
+      "hook": "A spacecraft has mapped almost every single square metre of the Moon's vast surface.",
+      "hook_words": 14,
+      "title": "A spacecraft mapped the Moon in precise detail",
+      "title_length": 46,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
