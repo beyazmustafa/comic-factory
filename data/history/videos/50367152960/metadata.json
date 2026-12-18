@@ -1,0 +1,182 @@
+{
+  "script": {
+    "title": "A spacecraft touches an asteroid 320 million kilometres away",
+    "description": "The OSIRIS-REx mission successfully collected a sample from the surface of asteroid Bennu in 2020. These ancient rocks contain water-bearing minerals and organic molecules that landed in the Utah desert in 2023.",
+    "hook_card": "Touching a ball pit in space",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c01",
+        "narration": "The sampling arm touches an asteroid more than 320 million kilometres away from Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c07",
+        "narration": "This is Bennu, a rubble-pile asteroid 500 metres wide that the spacecraft reached in December 2018.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c04",
+        "narration": "On 20 October 2020, the spacecraft descends to the surface to collect a sample.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c02",
+        "narration": "The surface gives way like a ball pit when the sampling arm makes contact with the asteroid.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c01",
+        "narration": "The arm sinks about half a metre before thrusters pull the spacecraft back into space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c05",
+        "narration": "It collected 121.6 grams of material, the largest sample returned from beyond the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c03",
+        "narration": "On 24 September 2023, the sample capsule lands in the Utah desert.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c06",
+        "narration": "The returned rocks contain water-bearing minerals and organic molecules from the asteroid.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c00",
+        "narration": "Bennu has about a 1-in-2,700 chance of hitting Earth in the year 2182.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "The sampling arm touches an asteroid more than 320 million kilometres away from Earth. This is Bennu, a rubble-pile asteroid 500 metres wide that the spacecraft reached in December 2018. On 20 October 2020, the spacecraft descends to the surface to collect a sample. The surface gives way like a ball pit when the sampling arm makes contact with the asteroid. The arm sinks about half a metre before thrusters pull the spacecraft back into space. It collected 121.6 grams of material, the largest sample returned from beyond the Moon. On 24 September 2023, the sample capsule lands in the Utah desert. The returned rocks contain water-bearing minerals and organic molecules from the asteroid. Bennu has about a 1-in-2,700 chance of hitting Earth in the year 2182.",
+    "event": {
+      "id": "film_bennu_20261218T190425974988Z",
+      "title": "Touching a ball pit in space",
+      "series": "NASA footage",
+      "issue": "bennu",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "bennu",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+        "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
+        "https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell"
+      ]
+    },
+    "scenario": "bennu",
+    "beats": [
+      {
+        "clip": "c01",
+        "narration": "The sampling arm touches an asteroid more than 320 million kilometres away from Earth.",
+        "label": "NASA · OSIRIS-REx · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "This is Bennu, a rubble-pile asteroid 500 metres wide that the spacecraft reached in December 2018.",
+        "label": "NASA · BENNU · 2018",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "On 20 October 2020, the spacecraft descends to the surface to collect a sample.",
+        "label": "NASA · OSIRIS-REx · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "The surface gives way like a ball pit when the sampling arm makes contact with the asteroid.",
+        "label": "NASA · BENNU · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "The arm sinks about half a metre before thrusters pull the spacecraft back into space.",
+        "label": "NASA · OSIRIS-REx · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "It collected 121.6 grams of material, the largest sample returned from beyond the Moon.",
+        "label": "NASA · OSIRIS-REx · 2021",
+        "callout": {
+          "value": "121.6 g",
+          "label": "brought home"
+        }
+      },
+      {
+        "clip": "c03",
+        "narration": "On 24 September 2023, the sample capsule lands in the Utah desert.",
+        "label": "NASA · UTAH · 2023",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "The returned rocks contain water-bearing minerals and organic molecules from the asteroid.",
+        "label": "NASA · BENNU · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "Bennu has about a 1-in-2,700 chance of hitting Earth in the year 2182.",
+        "label": "NASA · BENNU · 2021",
+        "callout": null
+      }
+    ],
+    "closing": "The sample contains water-bearing minerals and organic molecules.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "The OSIRIS-REx mission successfully collected a sample from the surface of asteroid Bennu in 2020. These ancient rocks contain water-bearing minerals and organic molecules that landed in the Utah desert in 2023.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: GSFC — OSIRIS-REx Leaves its Mark on Bennu (https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover); GSFC — Farewell to Asteroid Bennu (https://images.nasa.gov/details/GSFC_20210510_M13854_BennuFarewell); GSFC — Tour of Asteroid Bennu (https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "A spacecraft touches an asteroid 320 million kilometres away\n\nThe OSIRIS-REx mission successfully collected a sample from the surface of asteroid Bennu in 2020. These ancient rocks contain water-bearing minerals and organic molecules that landed in the Utah desert in 2023.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
