@@ -1,0 +1,172 @@
+{
+  "script": {
+    "title": "A capsule flew farther from Earth than Apollo",
+    "description": "In 2022, NASA launched the Artemis I mission to test a human-rated capsule beyond lunar orbit. The uncrewed Orion spacecraft travelled 432,000 kilometres into deep space before returning to Earth.",
+    "hook_card": "Farther than Apollo",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c01",
+        "narration": "This capsule flew farther from Earth than any spacecraft ever built for humans.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c04",
+        "narration": "Artemis I launched on 16 November 2022 aboard the Space Launch System, the most powerful rocket at the time.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c07",
+        "narration": "In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c00",
+        "narration": "Cameras on the solar arrays filmed Earth and the Moon together as the uncrewed spacecraft travelled past.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c02",
+        "narration": "During its flight, the Orion capsule reached 432,000 kilometres from Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c03",
+        "narration": "Here, cameras mounted on the solar array captured Earth and the Moon together in deep space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c06",
+        "narration": "After 25.5 days, Orion returned to Earth, entering the atmosphere at about 40,000 kilometres per hour.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c05",
+        "narration": "Its heat shield reached around 2,800 °C before splashing down in the Pacific on 11 December 2022.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "This capsule flew farther from Earth than any spacecraft ever built for humans. Artemis I launched on 16 November 2022 aboard the Space Launch System, the most powerful rocket at the time. In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos. Cameras on the solar arrays filmed Earth and the Moon together as the uncrewed spacecraft travelled past. During its flight, the Orion capsule reached 432,000 kilometres from Earth. Here, cameras mounted on the solar array captured Earth and the Moon together in deep space. After 25.5 days, Orion returned to Earth, entering the atmosphere at about 40,000 kilometres per hour. Its heat shield reached around 2,800 °C before splashing down in the Pacific on 11 December 2022.",
+    "event": {
+      "id": "film_artemis-1_20261219T142328968756Z",
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "artemis-1",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+        "https://images.nasa.gov/details/Artemis_I_Post-RPF_Leaving_Moon_221205_1735009",
+        "https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031",
+        "https://images.nasa.gov/details/FD14 SAW",
+        "https://images.nasa.gov/details/Flight Day 14",
+        "https://images.nasa.gov/details/Moon Below Orion art001m1013251756",
+        "https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022"
+      ]
+    },
+    "scenario": "artemis-1",
+    "beats": [
+      {
+        "clip": "c01",
+        "narration": "This capsule flew farther from Earth than any spacecraft ever built for humans.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Artemis I launched on 16 November 2022 aboard the Space Launch System, the most powerful rocket at the time.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "Cameras on the solar arrays filmed Earth and the Moon together as the uncrewed spacecraft travelled past.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "During its flight, the Orion capsule reached 432,000 kilometres from Earth.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": {
+          "value": "432,000 km",
+          "label": "from Earth"
+        }
+      },
+      {
+        "clip": "c03",
+        "narration": "Here, cameras mounted on the solar array captured Earth and the Moon together in deep space.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "After 25.5 days, Orion returned to Earth, entering the atmosphere at about 40,000 kilometres per hour.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "Its heat shield reached around 2,800 °C before splashing down in the Pacific on 11 December 2022.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "Orion splashed down in the Pacific on 11 December 2022.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "In 2022, NASA launched the Artemis I mission to test a human-rated capsule beyond lunar orbit. The uncrewed Orion spacecraft travelled 432,000 kilometres into deep space before returning to Earth.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Earthset as Orion Prepares for Outbound Powered Flyby (https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209); JSC — Artemis I Flight Day 14: Orion Sees the Earth and Moon (https://images.nasa.gov/details/Flight Day 14); JSC — Flight Day 14: Orion's Solar Array Splits Earth and Moon (https://images.nasa.gov/details/FD14 SAW); JSC — Artemis I Flight Day Five: Orion and the Moon (https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022); JSC — Flight Day 20: Orion Sees Earth After Lunar Flyby (https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031); JSC — Flight Day 20: Orion Completes Lunar Flyby (https://images.nasa.gov/details/Artemis_I_Post-RPF_Leaving_Moon_221205_1735009); JSC — Flight Day 6: Orion Focuses on Moon (https://images.nasa.gov/details/Moon Below Orion art001m1013251756)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "A capsule flew farther from Earth than Apollo\n\nIn 2022, NASA launched the Artemis I mission to test a human-rated capsule beyond lunar orbit. The uncrewed Orion spacecraft travelled 432,000 kilometres into deep space before returning to Earth.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
