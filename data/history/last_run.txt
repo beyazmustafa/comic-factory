@@ -1,11 +1,11 @@
-run_id: 50524613773  attempt: 1  event: schedule
-produce step outcome: failure
---- data/runs/20261219T183810249811Z/run.json
+run_id: 50638801383  attempt: 1  event: schedule
+produce step outcome: success
+--- data/runs/20261220T144139331663Z/run.json
 {
   "schema": 2,
   "version": "",
-  "status": "failed",
-  "stage": "setup",
+  "status": "ready",
+  "stage": "Tamamlandı",
   "topic": "",
   "settings": {
     "target_seconds": 150,
@@ -40,16 +40,56 @@ produce step outcome: failure
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "50524613773",
-  "error": "SpeechFailure: 2. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir."
+  "run_id": "50638801383",
+  "technical_passed": true,
+  "quality_passed": true,
+  "video_sha256": "36a43d0793e9468942c8e6d7c2808e3350a002b660fc5f8fdcd0e0551df2f049",
+  "metadata_sha256": "8b5a6d4be5d17161d83072f516f43c542dce02e38f94063b575798b407caced3",
+  "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
+  "api_calls": 60,
+  "duration": 83.8,
+  "voice": "Charon",
+  "event": {
+    "id": "film_perseverance-landing_20261220T144139331663Z",
+    "title": "Seven minutes of terror.",
+    "series": "NASA footage",
+    "issue": "perseverance-landing",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "perseverance-landing",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/JPL-20201221-M2020f-0002-EDL Full Version w SFX",
+      "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "https://images.nasa.gov/details/JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "https://images.nasa.gov/details/NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars"
+    ]
+  },
+  "localized": []
 }
---- data/runs/20261219T183810249811Z/diagnostics/provider_events.json
+--- data/runs/20261220T144139331663Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme sdo:20241003_0131: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme sdo:20241003_0131: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme sdo:20241003_0131: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
+  "Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme sdo:20241003_0171: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme sdo:20241003_0171: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme sdo:20241003_0171: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme sdo:20241003_0171: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme sdo:20241003_0171: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Görüntü değerlendirme nasa:JPL-20201221-M2020f-0002-EDL Full Version w SFX: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
+  "Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261219T183810249811Z/diagnostics/providers.json
+--- data/runs/20261220T144139331663Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -79,9 +119,9 @@ produce step outcome: failure
     "genie-4"
   ],
   "groq": [
+    "qwen/qwen3.8-27b",
     "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b",
-    "qwen/qwen3.8-27b"
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -188,13 +228,44 @@ produce step outcome: failure
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261219T183810249811Z/audio/chunk_001/failures.json
-[
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.5 sn); whisper-large-v3-turbo: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.5 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 16.7 sn); whisper-large-v3-turbo: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 16.7 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.4 sn); whisper-large-v3-turbo: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.4 sn)",
-  "Bu ses bölümü eşleşmedi: whisper-large-v3: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.1 sn); whisper-large-v3-turbo: 61.2/100 (duyulan: “The Sun spans 1.39 million kilometers across, where 109 Earths fit side by side. Its visib”, 15.1 sn)"
-]
+--- data/runs/20261220T144139331663Z/diagnostics/api_043.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=256 candidates_tokens_details=None prompt_token_count=1914 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=839\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 718,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"footage\",\n    \"what\": \"Real onboard camera footage of the Perseverance rover's descent and landing on Mars.\",\n    \"text_frames\": [0, 1, 2, 23],\n    \"people_frames\": [0, 23],\n    \"stretches\": [\n      {\n        \"start\": 4,\n        \"end\": 18,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Downward-facing view of the Martian surface during descent, showing craters and dunes.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 22,\n        \"end\": 22,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Dust clearing after touchdown on the Martian surface.\",\n        \"score\": 7\n      }\n    ]\n  }\n]"
+}
+--- data/runs/20261220T144139331663Z/diagnostics/api_046.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=401 candidates_tokens_details=None prompt_token_count=1916 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 1106,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"footage\",\n    \"what\": \"Onboard camera footage of the Perseverance rover's descent and landing on Mars.\",\n    \"text_frames\": [0, 1, 14, 15, 16],\n    \"people_frames\": [15],\n    \"stretches\": [\n      {\n        \"start\": 2,\n        \"end\": 7,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Downward-facing view of the Martian surface during descent\",\n        \"score\": 9\n      },\n      {\n        \"start\": 9,\n        \"end\": 12,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Upward-facing view of the parachute deployment and descent stage\",\n        \"score\": 10\n      },\n      {\n        \"start\": 13,\n        \"end\": 13,\n        \"focus\": [0.5, 0.6],\n        \"width\": 1.0,\n        \"shows\": \"First high-resolution panorama from the Martian surface\",\n        \"score\": 8\n      },\n      {\n        \"start\": 17,\n        \"end\": 21,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"High-altitude descent footage showing craters and terrain\",\n        \"score\": 9\n      }\n    ]\n  }\n]"
+}
+--- data/runs/20261220T144139331663Z/diagnostics/api_048.json
+{
+  "provider": "gemini",
+  "model": "gemini-3-flash-preview",
+  "info": {
+    "finish_reason": "FinishReason.STOP",
+    "prompt_feedback": "",
+    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=744 candidates_tokens_details=None prompt_token_count=1925 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
+  },
+  "error": "JSON nesnesi gerekli.",
+  "response_length": 2080,
+  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"animation\",\n    \"what\": \"NASA animations depicting the entry, descent, and landing sequence of the Perseverance rover on Mars.\",\n    \"text_frames\": [0, 1, 2, 22, 23],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 3,\n        \"end\": 4,\n        \"focus\": [0.35, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Spacecraft approaching Mars and heat shield separation\",\n        \"score\": 7\n      },\n      {\n        \"start\": 5,\n        \"end\": 5,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Wide view of the Martian landscape with a streak in the sky\",\n        \"score\": 8\n      },\n      {\n        \"start\": 6,\n        \"end\": 6,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Entry capsule glowing during atmospheric entry\",\n        \"score\": 9\n      },\n      {\n        \"start\": 7,\n        \"end\": 7,\n        \"focus\": [0.5, 0.8],\n        \"width\": 1.0,\n        \"shows\": \"View from the descending craft looking down at the surface\",\n        \"score\": 7\n      },\n      {\n        \"start\": 8,\n        \"end\": 10,\n        \"focus\": [0.5, 0.4],\n        \"width\": 0.6,\n        \"shows\": \"Parachute deployment and backshell separation\",\n        \"score\": 8\n      },\n      {\n        \"start\": 11,\n        \"end\": 13,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Sky crane descent stage flying over the Martian surface\",\n        \"score\": 9\n      },\n      {\n        \"start\": 14,\n        \"end\": 15,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Close-up of the sky crane and rover being lowered\",\n        \"score\": 9\n      },\n      {\n        \"start\": 16,\n        \"end\": 18,\n        \"focus\": [0.5, 
 --- studio.log (son 300 satır)
 → Konu: sdo-sun
 SVS araması (SDO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
@@ -203,32 +274,99 @@ SVS araması (Sun 4K): JSONDecodeError: Expecting value: line 1 column 1 (char 0
 Görüntü adayları: 63 (sdo-sun)
 Sıralanan aday: 12
 Çözümlenen video: 12
-sdo:20240510_0171: elendi (7/10, footage) Full disk view of the Sun in extreme ultraviolet (SDO AIA 171 Å) showi
-sdo:20240510_0131: elendi (7/10, footage) Full disk observations of the Sun in extreme ultraviolet 131 Angstroms
-sdo:20241003_0171: elendi (7/10, footage) Solar Dynamics Observatory full-disk observation of the Sun in 171 Å s
-Görüntü değerlendirme sdo:20241003_0131: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme sdo:20241003_0131: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme sdo:20241003_0131: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-sdo:20241003_0131: elendi (8/10, footage) Full-disk solar imagery from SDO in 131 Å showing flaring active regio
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA's SDO captures a bright M6.7 solar flare in ultra-high definition
-nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) NASA Solar Dynamics Observatory views of an M6.5 solar flare and coron
-nasa:GSFC_20150630_SDO_m11908_ArchingEruption: kullanılır (9/10, footage) Extreme ultraviolet views from NASA's Solar Dynamics Observatory showi
-nasa:GSFC_20150501_SDO_m11864_Phoenix: kullanılır (9/10, footage) NASA Solar Dynamics Observatory extreme ultraviolet footage of a wing-
-Kullanılır kesit: 7 (152 sn temiz görüntü)
+Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+sdo:20240510_0171: elendi (7/10, footage) Solar Dynamics Observatory AIA 171 Å view of the full solar disk with 
+sdo:20240510_0131: elendi (7/10, footage) Full-disk view of the Sun in extreme ultraviolet 131 Å showing flaring
+Görüntü değerlendirme sdo:20241003_0171: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme sdo:20241003_0171: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme sdo:20241003_0171: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme sdo:20241003_0171: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme sdo:20241003_0171: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
+sdo:20241003_0171: elendi (8/10, footage) Solar Dynamics Observatory 171 Å view of the Sun showing coronal loops
+sdo:20241003_0131: elendi (9/10, footage) Solar Dynamics Observatory footage of the Sun in 131 Angstrom extreme 
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-flash-latest yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-omni-flash-preview yanıt vermiyor, bu koşuda atlanacak.
+Görüntü değerlendirme nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: gemini-pro-latest yanıt vermiyor, bu koşuda atlanacak.
+nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (8/10, footage) NASA SDO captures an M6.7 solar flare and active regions
+SVS araması (SDO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+SVS araması (solar flare): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+SVS araması (Sun 4K): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Görüntü adayları: 4 (sdo-sun, Commons)
+Sıralanan aday: 4
+Çözümlenemedi commons:Largest Flare yet from Solar Cycle 25 (SVS14592 SDO X8pt7 flare May 14 2024 ProRes Outro).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:February 16, 2024 X2 5 Solar Flare (SVS14531 - SDO 131 02162024 033333-093333 4k).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:NASA's SDO Captures a February Solar Flare Triple Play (SVS14536).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:Solar flare X2.1 2011-09-06.ogv: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenen video: 0
+Kullanılır kesit: 3 (48 sn temiz görüntü)
+Konu atlandı (sdo-sun): Yeterli temiz görüntü yok (3 kesit, 48 sn).
+→ Konu: perseverance-landing
+SVS araması (Jezero): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Görüntü adayları: 48 (perseverance-landing)
+Sıralanan aday: 12
+Çözümlenen video: 12
+Görüntü değerlendirme nasa:JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars: kullanılır (8/10, footage) Perseverance rover onboard camera views during descent and landing on 
+Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: kullanılır (8/10, footage) Perseverance rover landing on Mars captured by onboard cameras
+Görüntü değerlendirme nasa:JPL-20201221-M2020f-0002-EDL Full Version w SFX: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
+nasa:JPL-20201221-M2020f-0002-EDL Full Version w SFX: kullanılır (8/10, animation) Animations of NASA's Perseverance rover entry, descent, and landing on
+nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars: kullanılır (8/10, footage) A 360-degree panoramic view of the Martian surface from the Perseveran
+Kullanılır kesit: 8 (154 sn temiz görüntü)
 → Senaryo
+Senaryo düzelti: gemini-3-flash-preview yanıt vermiyor, bu koşuda atlanacak.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 87.5/100 | whisper-large-v3
+Ses eşleştirme: 94.1/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 61.2/100 | whisper-large-v3
-Ses eşleştirme: 61.2/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 2
-Ses eşleştirme: 61.2/100 | whisper-large-v3
-Ses eşleştirme: 61.2/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 3
-Ses eşleştirme: 61.2/100 | whisper-large-v3
-Ses eşleştirme: 61.2/100 | whisper-large-v3-turbo
-Ses bölümü 2, deneme 4
-Ses eşleştirme: 61.2/100 | whisper-large-v3
-Ses eşleştirme: 61.2/100 | whisper-large-v3-turbo
-HATA: 2. ses bölümü tamamlanamadı. Başarılı bölümler saklandı; aynı çalışmadan devam edilebilir.
+Ses eşleştirme: 96.5/100 | whisper-large-v3
+Ses bölümü 3, deneme 1
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses bölümü 4, deneme 1
+Ses eşleştirme: 94.1/100 | whisper-large-v3
+Ses bölümü 5, deneme 1
+Ses eşleştirme: 100.0/100 | whisper-large-v3
+→ Kurgu (83.8 sn, 10 beat, 8 kesit)
+  kurgu 10/84 sn
+  kurgu 20/84 sn
+  kurgu 30/84 sn
+  kurgu 40/84 sn
+  kurgu 50/84 sn
+  kurgu 60/84 sn
+  kurgu 70/84 sn
+  kurgu 80/84 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261220T144139331663Z/review.html
+
+==============================================================================
+YOUTUBE YÜKLEME
+==============================================================================
+
+Başlık: Real footage of a one ton rover landing on Mars #Shorts
+Görünürlük: public
+
+Yükleme: %7
+Yükleme: %14
+Yükleme: %21
+Yükleme: %29
+Yükleme: %36
+Yükleme: %43
+Yükleme: %51
+Yükleme: %58
+Yükleme: %65
+Yükleme: %72
+Yükleme: %80
+Yükleme: %87
+Yükleme: %94
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=TbefQoPNW50&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+====================================================================
+COMIC FACTORY - INSTAGRAM REELS
+====================================================================
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261220T144139331663Z/video.mp4
+Boyut: 109.8 MB
+Açıklama uzunluğu: 352 karakter
+Cloudinary: video geçici olarak yükleniyor...
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 115093717. Maximum is 104857600.

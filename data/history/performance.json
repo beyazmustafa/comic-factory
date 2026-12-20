@@ -7377,5 +7377,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "TbefQoPNW50",
+    "platform": "youtube",
+    "run_id": "50638801383",
+    "published_at": "2026-12-20T15:30:08+00:00",
+    "event": {
+      "title": "Seven minutes of terror.",
+      "series": "NASA footage",
+      "issue": "perseverance-landing",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 10,
+      "words": 157,
+      "duration": 83.8,
+      "words_per_minute": 112,
+      "hook": "On 18 February 2021, the Perseverance rover reached Mars, beginning its final descent to the surface.",
+      "hook_words": 16,
+      "title": "Real footage of a one ton rover landing on Mars",
+      "title_length": 47,
+      "emphasis": {
+        "normal": 10
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
