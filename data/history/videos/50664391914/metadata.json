@@ -1,0 +1,172 @@
+{
+  "script": {
+    "title": "A Satellite Has Watched the Sun Every 12 Seconds Since 2010",
+    "description": "Since 2010, NASA's Solar Dynamics Observatory has captured continuous extreme ultraviolet imagery of our star. This video breaks down the massive magnetic loops, solar flares, and atmospheric mysteries shaping the Sun.",
+    "hook_card": "The Sun, every twelve seconds.",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "Since 2010, the Solar Dynamics Observatory has imaged the Sun every twelve seconds in several wavelengths.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c06",
+        "narration": "This spacecraft sends around 1.5 terabytes of solar data back to Earth every single day.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c02",
+        "narration": "The Sun spans 1.39 million kilometres across, wide enough for 109 Earths to fit side by side.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c04",
+        "narration": "Its visible surface is 5,500 °C, but the thin outer corona exceeds a million degrees.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c03",
+        "narration": "Glowing plasma rides invisible magnetic field lines, forming loops that are each larger than many Earths.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c01",
+        "narration": "A large solar flare releases as much energy as millions of hydrogen bombs exploding.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c07",
+        "narration": "Its light reaches Earth in 8 minutes 20 seconds, while particle clouds take one to three days.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c05",
+        "narration": "Driving this activity, the Sun's magnetic poles completely swap places roughly every eleven years.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "Since 2010, the Solar Dynamics Observatory has imaged the Sun every twelve seconds in several wavelengths. This spacecraft sends around 1.5 terabytes of solar data back to Earth every single day. The Sun spans 1.39 million kilometres across, wide enough for 109 Earths to fit side by side. Its visible surface is 5,500 °C, but the thin outer corona exceeds a million degrees. Glowing plasma rides invisible magnetic field lines, forming loops that are each larger than many Earths. A large solar flare releases as much energy as millions of hydrogen bombs exploding. Its light reaches Earth in 8 minutes 20 seconds, while particle clouds take one to three days. Driving this activity, the Sun's magnetic poles completely swap places roughly every eleven years.",
+    "event": {
+      "id": "film_sdo-sun_20261220T183954012366Z",
+      "title": "The Sun, every twelve seconds.",
+      "series": "NASA footage",
+      "issue": "sdo-sun",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "sdo-sun",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
+        "https://images.nasa.gov/details/GSFC_20150501_SDO_m11864_Phoenix",
+        "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+        "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+      ]
+    },
+    "scenario": "sdo-sun",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "Since 2010, the Solar Dynamics Observatory has imaged the Sun every twelve seconds in several wavelengths.",
+        "label": "NASA · SDO · 2016",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "This spacecraft sends around 1.5 terabytes of solar data back to Earth every single day.",
+        "label": "NASA · SDO · 2015",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "The Sun spans 1.39 million kilometres across, wide enough for 109 Earths to fit side by side.",
+        "label": "NASA · SDO · 2016",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Its visible surface is 5,500 °C, but the thin outer corona exceeds a million degrees.",
+        "label": "NASA · SDO · 2014",
+        "callout": {
+          "value": "1,000,000 °C",
+          "label": "the outer atmosphere"
+        }
+      },
+      {
+        "clip": "c03",
+        "narration": "Glowing plasma rides invisible magnetic field lines, forming loops that are each larger than many Earths.",
+        "label": "NASA · SDO · 2015",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "A large solar flare releases as much energy as millions of hydrogen bombs exploding.",
+        "label": "NASA · SDO · 2016",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "Its light reaches Earth in 8 minutes 20 seconds, while particle clouds take one to three days.",
+        "label": "NASA · SDO · 2015",
+        "callout": {
+          "value": "8 min 20 s",
+          "label": "for its light to reach us"
+        }
+      },
+      {
+        "clip": "c05",
+        "narration": "Driving this activity, the Sun's magnetic poles completely swap places roughly every eleven years.",
+        "label": "NASA · SDO · 2015",
+        "callout": null
+      }
+    ],
+    "closing": "The observatory keeps watching, recording every outburst in silence.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "Since 2010, NASA's Solar Dynamics Observatory has captured continuous extreme ultraviolet imagery of our star. This video breaks down the massive magnetic loops, solar flares, and atmospheric mysteries shaping the Sun.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: Genna Duberstein, Tom Bridgman, Sarah Frazier — NASA’s SDO Captures Stunning 4K View of April 17 Solar Flare (https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K); Genna Duberstein, Tom Bridgman — Phoenix Prominence Eruption (https://images.nasa.gov/details/GSFC_20150501_SDO_m11864_Phoenix); Genna Duberstein — Graceful Eruption (https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare); Genna Duberstein, Tom Bridgman, Karen Fox — Arching Eruption (https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "A Satellite Has Watched the Sun Every 12 Seconds Since 2010\n\nSince 2010, NASA's Solar Dynamics Observatory has captured continuous extreme ultraviolet imagery of our star. This video breaks down the massive magnetic loops, solar flares, and atmospheric mysteries shaping the Sun.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
