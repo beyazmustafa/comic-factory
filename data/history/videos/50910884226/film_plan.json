@@ -1,0 +1,396 @@
+{
+  "duration": 83.07,
+  "handle": "@Facctsaboutspace",
+  "hook": "A helicopter on Mars.",
+  "kicker": "Real footage · NASA",
+  "closing": "The helicopter completed 72 flights, far exceeding its original five-flight goal.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210419_techf_0001_first_video_of_nasa_s_ingenuity/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.583,
+      "src_out": 16.417,
+      "speed": 1.0,
+      "focus": [
+        0.49,
+        0.7
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.5,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210425_techf_0001_ingenuity_third_flight_mastcamz/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.043,
+      "src_out": 15.957,
+      "speed": 1.0,
+      "focus": [
+        0.3,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.5,
+      "t1": 12.08,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c02",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 2.258,
+      "src_out": 11.412,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 12.08,
+      "t1": 20.9,
+      "label": "NASA · MARS 2020 · 2023",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.32,
+      "src_out": 15.68,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 20.9,
+      "t1": 25.927,
+      "label": "NASA · MARS 2020 · 2023",
+      "callout": {
+        "value": "1%",
+        "label": "of Earth's air density"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c02",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 17.612,
+      "src_out": 22.058,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 25.927,
+      "t1": 30.04,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c03",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.928,
+      "src_out": 17.072,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 30.04,
+      "t1": 37.85,
+      "label": "NASA · MARS 2020 · 2023",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c01",
+      "asset": "nasa:JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210425_techf_0001_ingenuity_third_flight_mastcamz/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.05,
+      "src_out": 15.95,
+      "speed": 1.0,
+      "focus": [
+        0.3,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 37.85,
+      "t1": 43.416,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210419_techf_0001_first_video_of_nasa_s_ingenuity/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.556,
+      "src_out": 15.444,
+      "speed": 1.0,
+      "focus": [
+        0.49,
+        0.7
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 43.416,
+      "t1": 47.97,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210419_techf_0001_first_video_of_nasa_s_ingenuity/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.478,
+      "src_out": 17.522,
+      "speed": 1.0,
+      "focus": [
+        0.49,
+        0.7
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 47.97,
+      "t1": 56.68,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c03",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.182,
+      "src_out": 15.818,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 56.68,
+      "t1": 61.982,
+      "label": "NASA · MARS 2020 · 2023",
+      "callout": {
+        "value": "72",
+        "label": "flights, planned for 5"
+      },
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210419_techf_0001_first_video_of_nasa_s_ingenuity/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.664,
+      "src_out": 15.336,
+      "speed": 1.0,
+      "focus": [
+        0.49,
+        0.7
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 61.982,
+      "t1": 66.32,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c01",
+      "asset": "nasa:JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210425_techf_0001_ingenuity_third_flight_mastcamz/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.493,
+      "src_out": 16.507,
+      "speed": 1.0,
+      "focus": [
+        0.3,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 66.32,
+      "t1": 73.0,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c02",
+      "asset": "nasa:JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20230406_techf_0001_ingenuity_flight_update_media_r/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.899,
+      "src_out": 9.771,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 73.0,
+      "t1": 78.538,
+      "label": "NASA · MARS 2020 · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T221013358850Z/footage/nasa_jpl_20210419_techf_0001_first_video_of_nasa_s_ingenuity/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.568,
+      "src_out": 15.432,
+      "speed": 1.0,
+      "focus": [
+        0.49,
+        0.7
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 78.538,
+      "t1": 83.07,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}
