@@ -1,0 +1,521 @@
+{
+  "duration": 89.16,
+  "handle": "@Facctsaboutspace",
+  "hook": "An ocean under the ice",
+  "kicker": "Real footage · NASA",
+  "closing": "The spacecraft arrives at Jupiter in 2030.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c03",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 11.866,
+      "src_out": 17.864,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 5.665,
+      "label": "NASA · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 18.901,
+      "src_out": 23.869,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 5.665,
+      "t1": 10.3,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c05",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.362,
+      "src_out": 12.108,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        296,
+        392,
+        1216,
+        688
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 10.3,
+      "t1": 15.712,
+      "label": "NASA · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c03",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.0,
+      "src_out": 3.73,
+      "speed": 0.783,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 15.712,
+      "t1": 20.14,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c00",
+      "asset": "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_jpl_20220310_clipprf_0001_europa_clipper_mission_animat/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 4.738,
+      "src_out": 10.462,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "active": [
+        1252,
+        108,
+        2492,
+        1756
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 20.14,
+      "t1": 25.53,
+      "label": "NASA · 2024",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 11.03,
+      "src_out": 15.43,
+      "speed": 0.928,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 25.53,
+      "t1": 29.94,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c01",
+      "asset": "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_jpl_20220310_clipprf_0001_europa_clipper_mission_animat/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 8.714,
+      "src_out": 14.486,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 29.94,
+      "t1": 35.38,
+      "label": "NASA · 2024",
+      "callout": null,
+      "kind": "animation",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 3,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 7.33,
+      "src_out": 11.03,
+      "speed": 0.773,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 35.38,
+      "t1": 39.83,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c06",
+      "asset": "hubble:heic1322b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/hubble_heic1322b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 7.305,
+      "src_out": 13.095,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 1.0,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 39.83,
+      "t1": 45.286,
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.13,
+      "src_out": 3.8,
+      "speed": 0.765,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 45.286,
+      "t1": 49.75,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c02",
+      "asset": "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_jpl_20220310_clipprf_0001_europa_clipper_mission_animat/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 12.02,
+      "src_out": 17.71,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.55
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 49.75,
+      "t1": 55.107,
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.8,
+      "src_out": 7.33,
+      "speed": 0.748,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 55.107,
+      "t1": 59.49,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c04",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 15.43,
+      "src_out": 18.77,
+      "speed": 0.8,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 59.49,
+      "t1": 63.332,
+      "label": "NASA · JUNO · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c02",
+      "asset": "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_jpl_20220310_clipprf_0001_europa_clipper_mission_animat/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 0.0,
+      "src_out": 3.73,
+      "speed": 0.8,
+      "focus": [
+        0.55,
+        0.55
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 63.332,
+      "t1": 67.661,
+      "label": "",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c07",
+      "asset": "hubble:heic1322a",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/hubble_heic1322a/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 12.529,
+      "src_out": 14.271,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        212,
+        0,
+        1708,
+        1080
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 67.661,
+      "t1": 69.07,
+      "label": "",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c07",
+      "asset": "hubble:heic1322a",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/hubble_heic1322a/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.808,
+      "src_out": 17.992,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        212,
+        0,
+        1708,
+        1080
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 69.07,
+      "t1": 77.92,
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": {
+        "value": "49",
+        "label": "flybys planned"
+      },
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c02",
+      "asset": "nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_jpl_20220310_clipprf_0001_europa_clipper_mission_animat/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 11.607,
+      "src_out": 18.123,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.55
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 77.92,
+      "t1": 84.102,
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c03",
+      "asset": "nasa:2022-H1_V_EuropaClipper-4",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261221T180009225727Z/footage/nasa_2022_h1_v_europaclipper_4/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 12.169,
+      "src_out": 17.561,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 84.102,
+      "t1": 89.16,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

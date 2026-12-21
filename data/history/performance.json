@@ -7459,5 +7459,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "s0AALX1Sy9s",
+    "platform": "youtube",
+    "run_id": "50863909464",
+    "published_at": "2026-12-21T18:32:31+00:00",
+    "event": {
+      "title": "An ocean under the ice",
+      "series": "NASA footage",
+      "issue": "europa",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 172,
+      "duration": 89.2,
+      "words_per_minute": 116,
+      "hook": "Europa is slightly smaller than our Moon, with a surface of water ice marked by long reddish lines.",
+      "hook_words": 18,
+      "title": "NASA is searching for an ocean on a moon of Jupiter",
+      "title_length": 51,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

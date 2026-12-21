@@ -1,0 +1,164 @@
+{
+  "title": "NASA is searching for an ocean on a moon of Jupiter",
+  "description": "The Europa Clipper mission will investigate whether Jupiter's moon Europa could support life. This massive spacecraft will perform forty-nine flybys to study the salty ocean hidden beneath the moon's frozen surface.",
+  "hook_card": "An ocean under the ice",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c03",
+      "narration": "Europa is slightly smaller than our Moon, with a surface of water ice marked by long reddish lines.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c05",
+      "narration": "Beneath fifteen to twenty-five kilometres of ice lies a salty ocean containing twice the water of all Earth's oceans.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c00",
+      "narration": "Jupiter's gravity flexes the moon as it orbits, and that constant flexing keeps the hidden ocean in a liquid state.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c01",
+      "narration": "Europa Clipper launched on 14 October 2024, becoming the largest spacecraft NASA has ever built for a planetary mission.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c06",
+      "narration": "This spacecraft features massive solar arrays that span about 30 metres to power its journey toward the outer solar system.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c02",
+      "narration": "In September 2022, the Juno spacecraft flew about 350 kilometres from the surface to photograph the moon's icy crust.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c04",
+      "narration": "The mission arrives at Jupiter in 2030 to begin a detailed study of the moon through forty-nine planned flybys.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c07",
+      "narration": "These flybys will bring the spacecraft as low as 25 kilometres above the surface to observe the cracked ice.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c02",
+      "narration": "The spacecraft will use these close approaches to study the moon's surface and the ocean hidden beneath the ice.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Europa is slightly smaller than our Moon, with a surface of water ice marked by long reddish lines. Beneath fifteen to twenty-five kilometres of ice lies a salty ocean containing twice the water of all Earth's oceans. Jupiter's gravity flexes the moon as it orbits, and that constant flexing keeps the hidden ocean in a liquid state. Europa Clipper launched on 14 October 2024, becoming the largest spacecraft NASA has ever built for a planetary mission. This spacecraft features massive solar arrays that span about 30 metres to power its journey toward the outer solar system. In September 2022, the Juno spacecraft flew about 350 kilometres from the surface to photograph the moon's icy crust. The mission arrives at Jupiter in 2030 to begin a detailed study of the moon through forty-nine planned flybys. These flybys will bring the spacecraft as low as 25 kilometres above the surface to observe the cracked ice. The spacecraft will use these close approaches to study the moon's surface and the ocean hidden beneath the ice.",
+  "event": {
+    "id": "film_europa_20261221T180009225727Z",
+    "title": "An ocean under the ice",
+    "series": "NASA footage",
+    "issue": "europa",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "europa",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://esahubble.org/videos/heic1322a/",
+      "https://esahubble.org/videos/heic1322b/",
+      "https://images.nasa.gov/details/2022-H1_V_EuropaClipper-4",
+      "https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations"
+    ]
+  },
+  "scenario": "europa",
+  "beats": [
+    {
+      "clip": "c03",
+      "narration": "Europa is slightly smaller than our Moon, with a surface of water ice marked by long reddish lines.",
+      "label": "NASA · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Beneath fifteen to twenty-five kilometres of ice lies a salty ocean containing twice the water of all Earth's oceans.",
+      "label": "NASA · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Jupiter's gravity flexes the moon as it orbits, and that constant flexing keeps the hidden ocean in a liquid state.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Europa Clipper launched on 14 October 2024, becoming the largest spacecraft NASA has ever built for a planetary mission.",
+      "label": "NASA · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "This spacecraft features massive solar arrays that span about 30 metres to power its journey toward the outer solar system.",
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "In September 2022, the Juno spacecraft flew about 350 kilometres from the surface to photograph the moon's icy crust.",
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "The mission arrives at Jupiter in 2030 to begin a detailed study of the moon through forty-nine planned flybys.",
+      "label": "NASA · JUNO · 2022",
+      "callout": null
+    },
+    {
+      "clip": "c07",
+      "narration": "These flybys will bring the spacecraft as low as 25 kilometres above the surface to observe the cracked ice.",
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": {
+        "value": "49",
+        "label": "flybys planned"
+      }
+    },
+    {
+      "clip": "c02",
+      "narration": "The spacecraft will use these close approaches to study the moon's surface and the ocean hidden beneath the ice.",
+      "label": "NASA · ARTIST IMPRESSION",
+      "callout": null
+    }
+  ],
+  "closing": "The spacecraft arrives at Jupiter in 2030.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
