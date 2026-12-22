@@ -7541,5 +7541,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "rmXP8pSkfy4",
+    "platform": "youtube",
+    "run_id": "51161814685",
+    "published_at": "2026-12-22T20:47:37+00:00",
+    "event": {
+      "title": "Calm in the middle, terrifying everywhere else.",
+      "series": "NASA footage",
+      "issue": "hurricane",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 126,
+      "duration": 73.0,
+      "words_per_minute": 103,
+      "hook": "From orbit, the eye of a hurricane forms a calm center framed by a violent wall of wind.",
+      "hook_words": 18,
+      "title": "What a Hurricane Looks Like From Orbit",
+      "title_length": 38,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

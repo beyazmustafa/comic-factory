@@ -1,0 +1,152 @@
+{
+  "title": "What a Hurricane Looks Like From Orbit",
+  "description": "Cameras aboard the International Space Station capture the vast scale and peaceful eye of major hurricanes. High above the atmosphere, these storms reveal both immense power and quiet symmetry.",
+  "hook_card": "Calm in the middle, terrifying everywhere else.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c02",
+      "narration": "From orbit, the eye of a hurricane forms a calm center framed by a violent wall of wind.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c01",
+      "narration": "This central eye is typically thirty to sixty-five kilometres wide and remains almost completely calm.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c05",
+      "narration": "In a category five storm, the eyewall winds around that opening exceed two hundred and fifty kilometres per hour.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c07",
+      "narration": "North of the equator, the massive storm cloud system rotates in an anticlockwise direction.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c03",
+      "narration": "A mature hurricane releases heat at a rate about two hundred times the world's electricity generation.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c06",
+      "narration": "A large hurricane can measure more than one thousand kilometres across the ocean.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c04",
+      "narration": "GOES weather satellites watch from thirty-five thousand eight hundred kilometres up, imaging storms every thirty seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c00",
+      "narration": "Passing high above the swirling clouds, the space station crosses one in about two minutes.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "From orbit, the eye of a hurricane forms a calm center framed by a violent wall of wind. This central eye is typically thirty to sixty-five kilometres wide and remains almost completely calm. In a category five storm, the eyewall winds around that opening exceed two hundred and fifty kilometres per hour. North of the equator, the massive storm cloud system rotates in an anticlockwise direction. A mature hurricane releases heat at a rate about two hundred times the world's electricity generation. A large hurricane can measure more than one thousand kilometres across the ocean. GOES weather satellites watch from thirty-five thousand eight hundred kilometres up, imaging storms every thirty seconds. Passing high above the swirling clouds, the space station crosses one in about two minutes.",
+  "event": {
+    "id": "film_hurricane_20261222T202848651511Z",
+    "title": "Calm in the middle, terrifying everywhere else.",
+    "series": "NASA footage",
+    "issue": "hurricane",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "hurricane",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "https://images.nasa.gov/details/jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008",
+      "https://images.nasa.gov/details/jsc2024m000174_Cameras_On_The_International_Space_Station_Capture_New_Views_Of_Hurricane_Milton-241009"
+    ]
+  },
+  "scenario": "hurricane",
+  "beats": [
+    {
+      "clip": "c02",
+      "narration": "From orbit, the eye of a hurricane forms a calm center framed by a violent wall of wind.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "This central eye is typically thirty to sixty-five kilometres wide and remains almost completely calm.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "In a category five storm, the eyewall winds around that opening exceed two hundred and fifty kilometres per hour.",
+      "label": "NASA · ISS · 2024",
+      "callout": {
+        "value": "250 km/h",
+        "label": "in the eyewall"
+      }
+    },
+    {
+      "clip": "c07",
+      "narration": "North of the equator, the massive storm cloud system rotates in an anticlockwise direction.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "A mature hurricane releases heat at a rate about two hundred times the world's electricity generation.",
+      "label": "NASA · ISS · 2024",
+      "callout": {
+        "value": "200×",
+        "label": "the world's electricity"
+      }
+    },
+    {
+      "clip": "c06",
+      "narration": "A large hurricane can measure more than one thousand kilometres across the ocean.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "GOES weather satellites watch from thirty-five thousand eight hundred kilometres up, imaging storms every thirty seconds.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Passing high above the swirling clouds, the space station crosses one in about two minutes.",
+      "label": "NASA · ISS · 2024",
+      "callout": null
+    }
+  ],
+  "closing": "Inside the eye. Real footage.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
