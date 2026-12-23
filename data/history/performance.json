@@ -7623,5 +7623,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "Aaoc95TcZ6M",
+    "platform": "youtube",
+    "run_id": "51425481133",
+    "published_at": "2026-12-23T20:48:44+00:00",
+    "event": {
+      "title": "Touching an asteroid.",
+      "series": "NASA footage",
+      "issue": "bennu",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 10,
+      "words": 133,
+      "duration": 79.6,
+      "words_per_minute": 100,
+      "hook": "Watch a spacecraft arm touch an asteroid more than 320 million kilometres away from Earth.",
+      "hook_words": 15,
+      "title": "A robot arm touches an asteroid 320 million kilometres away",
+      "title_length": 59,
+      "emphasis": {
+        "normal": 10
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

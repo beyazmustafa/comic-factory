@@ -1,0 +1,425 @@
+{
+ "candidates": [
+  {
+   "id": "nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+   "title": "Tour of NASA Moon Rover South Pole Landing Site",
+   "date": "2021-09-20",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:jsc2025m000041_Tour_the_International_Space_Station-25_Years_of_Humans_in_Space",
+   "title": "Tour the International Space Station: 25 Years of Humans in Space",
+   "date": "2025-12-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:HD_Silent President Kennedy Tours Cape Canaveral",
+   "title": "HD_Silent President Kennedy Tours Cape Canaveral",
+   "date": "2020-08-14",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:iss070m260861518_Expedition_70_Texas_Governor_State_Officials_Call_Space_Station_240426",
+   "title": "Expedition 70 Texas Governor State Officials Call Space Station - March 26, 2024",
+   "date": "2024-03-26",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:Step_Inside_the_Station-4K-Clean",
+   "title": "Step_Inside_the_Station-4K-Clean",
+   "date": "2025-12-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:Step_Inside_the_Station-4K",
+   "title": "Step Inside the International Space Station (Full Tour)",
+   "date": "2025-12-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:ksc_051404_admiral",
+   "title": "KSC-04-S-00173",
+   "date": "2004-05-14",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20170912_Cassini_m12709_CIRS_Long",
+   "title": "Cassini's Infrared Saturn (Directors Cut)",
+   "date": "2017-09-12",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20170912_Cassini_m12709_CIRS_Short",
+   "title": "Cassini's Infrared Saturn (Short Version)",
+   "date": "2017-09-12",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:HD 049 Mercury_Gemini_Apollo_Resource Reel 1",
+   "title": "Mercury Gemini Apollo Resource Reel 1 SILENT",
+   "date": "2019-05-20",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20080611_LRO_m10257_Return_short",
+   "title": "Return with LRO short",
+   "date": "2008-06-11",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20080611_LRO_m10257_Return",
+   "title": "Return with LRO",
+   "date": "2008-06-11",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20190618_LRO_m13229_10Years",
+   "title": "10 Years at the Moon",
+   "date": "2019-06-18",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20150727_LRO_m11949_Lunar",
+   "title": "Driving A Lunar Spacecraft",
+   "date": "2015-07-27",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20120220_LRO_m10915_ graben_moon",
+   "title": "NASA Spacecraft Reveals Recent Geological Activity on the Moon",
+   "date": "2012-02-20",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20150317_LRO_m11806_NewCrater",
+   "title": "New Craters on the Moon",
+   "date": "2015-03-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20140717_LROC_m11612_Lunar_Pit",
+   "title": "Peeking Into Lunar Pits",
+   "date": "2014-07-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20171006_LRO_m12739_100LunarDays_Pt2",
+   "title": "100 Lunar Days - Part II",
+   "date": "2017-10-06",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20171006_LRO_m12739_100LunarDays_Pt1",
+   "title": "100 Lunar Days - Part I",
+   "date": "2017-10-06",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20170721_LRO_m12648_SolarEclipse",
+   "title": "The Moon's Role in a Solar Eclipse",
+   "date": "2017-07-21",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20171120_JSchmitt_m12705_Apollo17toLRO",
+   "title": "Jack Schmitt: From Apollo 17 to LRO",
+   "date": "2017-11-20",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20190207_LRO_m13144_Impacts",
+   "title": "Moon Sheds Light on Earth's Impact History",
+   "date": "2019-02-07",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20161003_MusicVideo_m12366",
+   "title": "The Moon and More",
+   "date": "2016-10-03",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20170921_Eclipse_m12715_Baseball",
+   "title": "Baseball Hits an Eclipse",
+   "date": "2017-09-21",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20190715_HST_m13258_Moon",
+   "title": "Hubble and Going Forward to the Moon",
+   "date": "2019-07-15",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20180703_STEM_m12985_Fenway",
+   "title": "NASA at Fenway",
+   "date": "2018-07-03",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+   "title": "The Moon's Permanently Shadowed Regions",
+   "date": "2013-03-06",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20140408_LRO_m11514_Eclipse",
+   "title": "Need To Know: Lunar Eclipse and LRO",
+   "date": "2014-04-08",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:ksc_061809_lrolcross_sep",
+   "title": "KSC-09-S-00066",
+   "date": "2009-06-18",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20140324_LROC_m11494_JGarvin",
+   "title": "Jim Garvin's Top \"Pics\" - LROC Images",
+   "date": "2014-03-24",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+   "title": "Lee Lincoln Scarp at the Apollo 17 Landing Site",
+   "date": "2019-05-13",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110315_LRO_m10146_PDS",
+   "title": "LRO PDS Release",
+   "date": "2011-03-15",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20140408_LRO_M11516_Lunar",
+   "title": "Understanding Lunar Eclipses",
+   "date": "2014-04-08",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20130603_LEND_m11292_Water",
+   "title": "Water on the Moon",
+   "date": "2013-06-03",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Eclipse_closeup",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse: Eclipse Closeup",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Eclipse_Diviner",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse: Diviner",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Temp",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Eclipse_Librating_Moon",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse: Librating Moon",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Eclipse_Moonview",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse: Moon View",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:GSFC_20110617_LRO_m10794_Eclipse_Shadow",
+   "title": "LRO's Diviner Takes the Moon's Temperature During Eclipse: Shadow Line",
+   "date": "2011-06-17",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:NHQ_2019_1219_How We Are Going to the Moon - 4K",
+   "title": "How We Are Going to the Moon - 4K",
+   "date": "2019-12-19",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:Artemis_I_Orion_in_space_animation4K_2021",
+   "title": "Artemis_I_Orion_in_space_animation4K_2021",
+   "date": "2021-10-05",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:jsc2023m000114_Artemis_II_Announcement_in_4k",
+   "title": "jsc2023m000114_Artemis_II_Announcement_in_4k",
+   "date": "2023-05-02",
+   "source": "nasa"
+  },
+  {
+   "id": "nasa:KSC-20261107-VP-FXM01-001-MOON-BASE-NEW-CONFERENCE-UPDATE-PROGRAM-4K-M27974",
+   "title": "NASA Moon Base: November 2026 Update",
+   "date": "2026-11-07",
+   "source": "nasa"
+  }
+ ],
+ "ranked": [
+  "nasa:GSFC_20110315_LRO_m10146_PDS",
+  "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+  "nasa:GSFC_20140717_LROC_m11612_Lunar_Pit",
+  "nasa:GSFC_20120220_LRO_m10915_ graben_moon",
+  "nasa:GSFC_20150317_LRO_m11806_NewCrater",
+  "nasa:GSFC_20130306_Moons_m11218_Shadowed",
+  "nasa:ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+  "nasa:GSFC_20110617_LRO_m10794_Eclipse_Librating_Moon",
+  "nasa:GSFC_20110617_LRO_m10794_Eclipse_Moonview",
+  "nasa:GSFC_20110617_LRO_m10794_Eclipse_Shadow",
+  "nasa:GSFC_20190618_LRO_m13229_10Years",
+  "nasa:GSFC_20130603_LEND_m11292_Water"
+ ],
+ "judged": [
+  {
+   "id": "nasa:GSFC_20110315_LRO_m10146_PDS",
+   "title": "LRO PDS Release",
+   "relevant": true,
+   "usable": true,
+   "quality": 8,
+   "kind": "visualization",
+   "what": "Lunar Reconnaissance Orbiter Camera (LROC) global mosaic and close-up views of the lunar surface",
+   "excluded": [
+    0,
+    1,
+    10,
+    12
+   ],
+   "stretches": [
+    {
+     "start": 2,
+     "end": 6,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Global view and high-resolution flyover of lunar surface features and rilles",
+     "score": 8
+    },
+    {
+     "start": 8,
+     "end": 9,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Lunar cratered terrain and rotating globe of the Moon",
+     "score": 8
+    }
+   ]
+  },
+  {
+   "id": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+   "title": "Lee Lincoln Scarp at the Apollo 17 Landing Site",
+   "relevant": true,
+   "usable": true,
+   "quality": 9,
+   "kind": "visualization",
+   "what": "3D orbital visualization of the Lee Lincoln scarp at the Apollo 17 landing site rendered from LRO data",
+   "excluded": [],
+   "stretches": [
+    {
+     "start": 0,
+     "end": 7,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "3D flyover of Lee Lincoln fault scarp and Taurus-Littrow lunar valley",
+     "score": 9
+    }
+   ]
+  },
+  {
+   "id": "nasa:GSFC_20140717_LROC_m11612_Lunar_Pit",
+   "title": "Peeking Into Lunar Pits",
+   "relevant": true,
+   "usable": true,
+   "quality": 7,
+   "kind": "visualization",
+   "what": "NASA's Lunar Reconnaissance Orbiter video explaining lunar pits and lava tubes on the Moon",
+   "excluded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    10,
+    12
+   ],
+   "stretches": [
+    {
+     "start": 6,
+     "end": 6,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Close-up orbital view of a steep-walled lunar pit with shadows cast across its interior",
+     "score": 8
+    },
+    {
+     "start": 9,
+     "end": 9,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "High-altitude orbital view of the cratered lunar surface showing a small pit entry point",
+     "score": 7
+    },
+    {
+     "start": 11,
+     "end": 11,
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "width": 0.32,
+     "shows": "Animation of the Lunar Reconnaissance Orbiter spacecraft in orbit",
+     "score": 7
+    }
+   ]
+  },
+  {
+   "id": "nasa:GSFC_20120220_LRO_m10915_ graben_moon",
+   "title": "NASA Spacecraft Reveals Recent Geological Activity on the Moon",
+   "relevant": true,
+   "usable": false,
+   "quality": 6,
+   "kind": "visualization",
+   "what": "NASA produced report on LRO findings featuring interviews with Dr. Thomas Watters",
+   "excluded": [
+    2,
+    3,
+    4,
+    6,
+    10,
+    11,
+    16,
+    18,
+    19,
+    20,
+    21
+   ],
+   "stretches": []
+  }
+ ]
+}
