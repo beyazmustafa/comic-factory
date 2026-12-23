@@ -1,0 +1,168 @@
+{
+  "script": {
+    "title": "The Raw Power of Apollo and Artemis Launches",
+    "description": "A calm look at the immense scale and force behind humanity's largest rockets. Discover the incredible physics required to break free from Earth.",
+    "hook_card": "The most powerful machines ever built",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c03",
+        "narration": "This rocket burned about thirteen tonnes of fuel every second at ignition.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c06",
+        "narration": "Before it, the Saturn V stood one hundred ten metres tall and weighed about twenty-nine hundred tonnes fully fuelled.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c00",
+        "narration": "At liftoff, most of that massive stack is sheer propellant.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c04",
+        "narration": "The tiny Apollo capsule sat at the very top, forming only a small fraction of the total weight.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c02",
+        "narration": "Five F-one engines powered the Saturn V, generating thirty-four million newtons of thrust.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c01",
+        "narration": "The sound of that Saturn V launch was among the loudest noise ever produced by a machine.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c05",
+        "narration": "Here, NASA's Space Launch System ignites thirty-nine million newtons at liftoff, producing even more force.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c03",
+        "narration": "Thirteen Saturn V rockets flew between 1967 and 1973, and every single one succeeded.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "This rocket burned about thirteen tonnes of fuel every second at ignition. Before it, the Saturn V stood one hundred ten metres tall and weighed about twenty-nine hundred tonnes fully fuelled. At liftoff, most of that massive stack is sheer propellant. The tiny Apollo capsule sat at the very top, forming only a small fraction of the total weight. Five F-one engines powered the Saturn V, generating thirty-four million newtons of thrust. The sound of that Saturn V launch was among the loudest noise ever produced by a machine. Here, NASA's Space Launch System ignites thirty-nine million newtons at liftoff, producing even more force. Thirteen Saturn V rockets flew between 1967 and 1973, and every single one succeeded.",
+    "event": {
+      "id": "film_launch-power_20261223T155307521552Z",
+      "title": "The most powerful machines ever built",
+      "series": "NASA footage",
+      "issue": "launch-power",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "launch-power",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+        "https://images.nasa.gov/details/KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+        "https://images.nasa.gov/details/KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254"
+      ]
+    },
+    "scenario": "launch-power",
+    "beats": [
+      {
+        "clip": "c03",
+        "narration": "This rocket burned about thirteen tonnes of fuel every second at ignition.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "Before it, the Saturn V stood one hundred ten metres tall and weighed about twenty-nine hundred tonnes fully fuelled.",
+        "label": "NASA · SATURN V · 1967",
+        "callout": {
+          "value": "110 m",
+          "label": "tall"
+        }
+      },
+      {
+        "clip": "c00",
+        "narration": "At liftoff, most of that massive stack is sheer propellant.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "The tiny Apollo capsule sat at the very top, forming only a small fraction of the total weight.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "Five F-one engines powered the Saturn V, generating thirty-four million newtons of thrust.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "The sound of that Saturn V launch was among the loudest noise ever produced by a machine.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "Here, NASA's Space Launch System ignites thirty-nine million newtons at liftoff, producing even more force.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "Thirteen Saturn V rockets flew between 1967 and 1973, and every single one succeeded.",
+        "label": "NASA · SATURN V · 1973",
+        "callout": null
+      }
+    ],
+    "closing": "Humanity continues to reach for the stars on columns of fire.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "A calm look at the immense scale and force behind humanity's largest rockets. Discover the incredible physics required to break free from Earth.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: KSC — Artemis I Isolated Launch Views (https://images.nasa.gov/details/KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595); KSC — Artemis I Slow Motion Liftoff (https://images.nasa.gov/details/KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595); KSC — Artemis I Launch Imagery (https://images.nasa.gov/details/KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "The Raw Power of Apollo and Artemis Launches\n\nA calm look at the immense scale and force behind humanity's largest rockets. Discover the incredible physics required to break free from Earth.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}

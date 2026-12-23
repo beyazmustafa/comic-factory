@@ -7582,5 +7582,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "6zgMGym3Das",
+    "platform": "youtube",
+    "run_id": "51374121691",
+    "published_at": "2026-12-23T16:20:20+00:00",
+    "event": {
+      "title": "The most powerful machines ever built",
+      "series": "NASA footage",
+      "issue": "launch-power",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 118,
+      "duration": 68.1,
+      "words_per_minute": 104,
+      "hook": "This rocket burned about thirteen tonnes of fuel every second at ignition.",
+      "hook_words": 12,
+      "title": "The Raw Power of Apollo and Artemis Launches",
+      "title_length": 44,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
