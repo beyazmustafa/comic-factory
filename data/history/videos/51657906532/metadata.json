@@ -1,0 +1,172 @@
+{
+  "script": {
+    "title": "How a Capsule Flew Beyond the Reach of Apollo",
+    "description": "In 2022, the uncrewed Artemis I mission sent the Orion capsule deeper into space than any craft built for humans. Over twenty-five days, cameras on its solar wings watched Earth shrink and vanish behind the Moon.",
+    "hook_card": "Farther than Apollo",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "This uncrewed Orion capsule flew farther from Earth than any spacecraft built for people.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c06",
+        "narration": "Artemis I launched on 16 November 2022 on the Space Launch System, the most powerful rocket ever to fly at the time.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c01",
+        "narration": "In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c03",
+        "narration": "Cameras on Orion's solar arrays filmed Earth and the Moon together in space.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c04",
+        "narration": "During its journey, Orion reached 432,000 km from Earth, setting a new distance record.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c02",
+        "narration": "The uncrewed spacecraft flew for 25.5 days as it looped around the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c07",
+        "narration": "Returning home, the capsule entered the atmosphere at about 40,000 km/h.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c05",
+        "narration": "Its heat shield reached around 2,800 °C before Orion splashed down in the Pacific on 11 December 2022.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "This uncrewed Orion capsule flew farther from Earth than any spacecraft built for people. Artemis I launched on 16 November 2022 on the Space Launch System, the most powerful rocket ever to fly at the time. In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos. Cameras on Orion's solar arrays filmed Earth and the Moon together in space. During its journey, Orion reached 432,000 km from Earth, setting a new distance record. The uncrewed spacecraft flew for 25.5 days as it looped around the Moon. Returning home, the capsule entered the atmosphere at about 40,000 km/h. Its heat shield reached around 2,800 °C before Orion splashed down in the Pacific on 11 December 2022.",
+    "event": {
+      "id": "film_artemis-1_20261224T200355684661Z",
+      "title": "Farther than Apollo",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "artemis-1",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+        "https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+        "https://images.nasa.gov/details/Artemis_I_Post-RPF_Leaving_Moon_221205_1735009",
+        "https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031",
+        "https://images.nasa.gov/details/Flight Day 14",
+        "https://images.nasa.gov/details/Moon Below Orion art001m1013251756",
+        "https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022"
+      ]
+    },
+    "scenario": "artemis-1",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "This uncrewed Orion capsule flew farther from Earth than any spacecraft built for people.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "Artemis I launched on 16 November 2022 on the Space Launch System, the most powerful rocket ever to fly at the time.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "In the commander's seat sat a mannequin wired with sensors, nicknamed Commander Moonikin Campos.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "Cameras on Orion's solar arrays filmed Earth and the Moon together in space.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "During its journey, Orion reached 432,000 km from Earth, setting a new distance record.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": {
+          "value": "432,000 km",
+          "label": "from Earth"
+        }
+      },
+      {
+        "clip": "c02",
+        "narration": "The uncrewed spacecraft flew for 25.5 days as it looped around the Moon.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "Returning home, the capsule entered the atmosphere at about 40,000 km/h.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "Its heat shield reached around 2,800 °C before Orion splashed down in the Pacific on 11 December 2022.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "Orion splashed down in the Pacific on 11 December 2022.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "In 2022, the uncrewed Artemis I mission sent the Orion capsule deeper into space than any craft built for humans. Over twenty-five days, cameras on its solar wings watched Earth shrink and vanish behind the Moon.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Earthset as Orion Prepares for Outbound Powered Flyby (https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209); JSC — Flight Day 6: Orion Captures Earthset (https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B); JSC — Artemis I Flight Day 14: Orion Sees the Earth and Moon (https://images.nasa.gov/details/Flight Day 14); JSC — Flight Day 6: Orion Focuses on Moon (https://images.nasa.gov/details/Moon Below Orion art001m1013251756); JSC — Flight Day 20: Orion Sees Earth After Lunar Flyby (https://images.nasa.gov/details/FD 20 Artemis_I_Post-RPF_AOS_221205_1735031); JSC — Artemis I Flight Day Five: Orion and the Moon (https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022); JSC — Flight Day 20: Orion Completes Lunar Flyby (https://images.nasa.gov/details/Artemis_I_Post-RPF_Leaving_Moon_221205_1735009)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "How a Capsule Flew Beyond the Reach of Apollo\n\nIn 2022, the uncrewed Artemis I mission sent the Orion capsule deeper into space than any craft built for humans. Over twenty-five days, cameras on its solar wings watched Earth shrink and vanish behind the Moon.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
