@@ -1,0 +1,166 @@
+{
+  "title": "A spacecraft mapped the Moon in precise detail",
+  "description": "Since 2009, the Lunar Reconnaissance Orbiter has mapped almost every square metre of the lunar surface. From deep permanently shadowed craters to ancient Apollo footprints, these images reveal the Moon in unprecedented clarity.",
+  "hook_card": "The Moon in 4K",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c03",
+      "narration": "This spacecraft mapped the Moon from orbit as it traveled through space.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c06",
+      "narration": "The Moon is 3,474 kilometres wide and 384,400 kilometres away from Earth.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c05",
+      "narration": "Every year, the Moon drifts outward from Earth by 3.8 centimetres.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c01",
+      "narration": "The South Pole-Aitken basin is about 2,500 kilometres across and 8 kilometres deep.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c07",
+      "narration": "Tycho crater is 86 kilometres wide with a central peak about 2 kilometres tall.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c02",
+      "narration": "Some polar crater floors have not seen sunlight in billions of years and hold water ice.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c04",
+      "narration": "These dark crater floors are colder than minus 230 °C.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c00",
+      "narration": "With no wind or rain, the astronauts' footprints will last for millions of years.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre. This spacecraft mapped the Moon from orbit as it traveled through space. The Moon is 3,474 kilometres wide and 384,400 kilometres away from Earth. Every year, the Moon drifts outward from Earth by 3.8 centimetres. The South Pole-Aitken basin is about 2,500 kilometres across and 8 kilometres deep. Tycho crater is 86 kilometres wide with a central peak about 2 kilometres tall. Some polar crater floors have not seen sunlight in billions of years and hold water ice. These dark crater floors are colder than minus 230 °C. With no wind or rain, the astronauts' footprints will last for millions of years.",
+  "event": {
+    "id": "film_moon-tour_20261224T154703875258Z",
+    "title": "The Moon in 4K",
+    "series": "NASA footage",
+    "issue": "moon-tour",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "moon-tour",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+      "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
+      "https://images.nasa.gov/details/GSFC_20171006_LRO_m12739_100LunarDays_Pt2"
+    ]
+  },
+  "scenario": "moon-tour",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "Since 2009, the Lunar Reconnaissance Orbiter has circled the Moon, photographing almost every square metre.",
+      "label": "NASA · LRO · 2011",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "This spacecraft mapped the Moon from orbit as it traveled through space.",
+      "label": "NASA · LRO · 2013",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "The Moon is 3,474 kilometres wide and 384,400 kilometres away from Earth.",
+      "label": "NASA · LRO · 2017",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "Every year, the Moon drifts outward from Earth by 3.8 centimetres.",
+      "label": "NASA · LRO · 2017",
+      "callout": {
+        "value": "3.8 cm",
+        "label": "farther away every year"
+      }
+    },
+    {
+      "clip": "c01",
+      "narration": "The South Pole-Aitken basin is about 2,500 kilometres across and 8 kilometres deep.",
+      "label": "NASA · LRO · 2011",
+      "callout": null
+    },
+    {
+      "clip": "c07",
+      "narration": "Tycho crater is 86 kilometres wide with a central peak about 2 kilometres tall.",
+      "label": "NASA · LRO · 2017",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Some polar crater floors have not seen sunlight in billions of years and hold water ice.",
+      "label": "NASA · LRO · 2013",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "These dark crater floors are colder than minus 230 °C.",
+      "label": "NASA · LRO · 2013",
+      "callout": {
+        "value": "-230 °C",
+        "label": "inside polar craters"
+      }
+    },
+    {
+      "clip": "c00",
+      "narration": "With no wind or rain, the astronauts' footprints will last for millions of years.",
+      "label": "NASA · LRO · 2011",
+      "callout": null
+    }
+  ],
+  "closing": "The Moon keeps every mark we leave upon it.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

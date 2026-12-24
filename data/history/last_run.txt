@@ -1,6 +1,6 @@
-run_id: 51425481133  attempt: 1  event: schedule
+run_id: 51617854775  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261223T200151019737Z/run.json
+--- data/runs/20261224T154703875258Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,51 +40,42 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "51425481133",
+  "run_id": "51617854775",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "6b9a5ba50919f554979941c4b49a143b419c26677993a01b6644edb655910b98",
-  "metadata_sha256": "bbe6e8127aa71aba0eaa1633f46ae31f7cd10aa9dd26e20d65d86615695c4bff",
+  "video_sha256": "3ad4435ffe69f8c9d4e3301a917dcbbd11b881c4e800bd64b9fceedef0514a03",
+  "metadata_sha256": "3549ccdc45d0f0e57e21da06579eb1a313f7d7d6bbcf5180d88c96d66572dea8",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 50,
-  "duration": 79.59,
+  "api_calls": 28,
+  "duration": 76.29,
   "voice": "Charon",
   "event": {
-    "id": "film_bennu_20261223T200151019737Z",
-    "title": "Touching an asteroid.",
+    "id": "film_moon-tour_20261224T154703875258Z",
+    "title": "The Moon in 4K",
     "series": "NASA footage",
-    "issue": "bennu",
+    "issue": "moon-tour",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "bennu",
+    "scenario": "moon-tour",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
-      "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
-      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
-      "https://images.nasa.gov/details/GSFC_20210511_M13857_OREx_Imagery"
+      "https://images.nasa.gov/details/GSFC_20110315_LRO_m10146_PDS",
+      "https://images.nasa.gov/details/GSFC_20130306_Moons_m11218_Shadowed",
+      "https://images.nasa.gov/details/GSFC_20171006_LRO_m12739_100LunarDays_Pt2"
     ]
   },
   "localized": []
 }
---- data/runs/20261223T200151019737Z/diagnostics/provider_events.json
+--- data/runs/20261224T154703875258Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:GSFC_20200227_M13565_Nightingale: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.",
-  "Görüntü değerlendirme nasa:GSFC_20210511_M13857_OREx_Imagery: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor."
+  "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
+  "Görüntü değerlendirme nasa:GSFC_20171006_LRO_m12739_100LunarDays_Pt2: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261223T200151019737Z/diagnostics/providers.json
+--- data/runs/20261224T154703875258Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -223,137 +214,43 @@ produce step outcome: success
     "qwen/qwen3.8-27b"
   ]
 }
---- data/runs/20261223T200151019737Z/diagnostics/api_030.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=443 candidates_tokens_details=None prompt_token_count=1905 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=830\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 1196,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 9,\n    \"kind\": \"visualization\",\n    \"what\": \"A detailed data-driven visualization of asteroid Bennu's surface and the OSIRIS-REx mission trajectory.\",\n    \"text_frames\": [0, 2, 3, 6, 8, 10, 13, 15, 20, 22, 23],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 4,\n        \"end\": 5,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Full view of the spinning asteroid Bennu against black space.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 11,\n        \"end\": 12,\n        \"focus\": [0.5, 0.4],\n        \"width\": 0.32,\n        \"shows\": \"Low-altitude flyover of the rocky, boulder-strewn surface of Bennu.\",\n        \"score\": 8\n      },\n      {\n        \"start\": 16,\n        \"end\": 19,\n        \"focus\": [0.5, 0.6],\n        \"width\": 0.32,\n        \"shows\": \"Cinematic close-up views of large boulders and craters on the asteroid surface.\",\n        \"score\": 9\n      },\n      {\n        \"start\": 21,\n        \"end\": 21,\n        \"focus\": [0.4, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up of the horizon of the asteroid showing the rugged terrain.\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261223T200151019737Z/diagnostics/api_041.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=419 candidates_tokens_details=None prompt_token_count=1908 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.TEXT: 'TEXT'>,\n  token_count=833\n), ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'I"
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 1124,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"visualization\",\n    \"what\": \"NASA visualization of OSIRIS-REx mission and the rocky surface of asteroid Bennu\",\n    \"text_frames\": [1, 5, 11, 14, 15, 17, 23],\n    \"people_frames\": [12, 13],\n    \"stretches\": [\n      {\n        \"start\": 3,\n        \"end\": 4,\n        \"focus\": [0.5, 0.5],\n        \"width\": 1.0,\n        \"shows\": \"Cinematic visualization of Bennu's rugged, rocky surface\",\n        \"score\": 8\n      },\n      {\n        \"start\": 6,\n        \"end\": 6,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up orbital view of the asteroid's cratered terrain\",\n        \"score\": 7\n      },\n      {\n        \"start\": 18,\n        \"end\": 18,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"High-resolution detail of the Nightingale sample site\",\n        \"score\": 9\n      },\n      {\n        \"start\": 19,\n        \"end\": 21,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Animation of the OSIRIS-REx spacecraft approaching the asteroid surface\",\n        \"score\": 8\n      }\n    ]\n  }\n]"
-}
---- data/runs/20261223T200151019737Z/diagnostics/api_043.json
-{
-  "provider": "gemini",
-  "model": "gemini-3-flash-preview",
-  "info": {
-    "finish_reason": "FinishReason.STOP",
-    "prompt_feedback": "",
-    "usage": "cache_tokens_details=None cached_content_token_count=None candidates_token_count=416 candidates_tokens_details=None prompt_token_count=1913 prompt_tokens_details=[ModalityTokenCount(\n  modality=<MediaModality.IMAGE: 'IMAGE'>,\n  token_count=1075\n), ModalityTokenCount(\n  modality=<MediaModality.TEXT: "
-  },
-  "error": "JSON nesnesi gerekli.",
-  "response_length": 1149,
-  "response_text": "[\n  {\n    \"relevant\": true,\n    \"usable\": true,\n    \"quality\": 8,\n    \"kind\": \"footage\",\n    \"what\": \"A compilation of OSIRIS-REx mission imagery including asteroid Bennu's surface and the TAG sampling event.\",\n    \"text_frames\": [7, 8, 9, 10, 13, 14, 15],\n    \"people_frames\": [],\n    \"stretches\": [\n      {\n        \"start\": 2,\n        \"end\": 4,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Approach and high-resolution surface imagery of asteroid Bennu\",\n        \"score\": 8\n      },\n      {\n        \"start\": 11,\n        \"end\": 12,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.6,\n        \"shows\": \"Animation of the spacecraft descending toward the rocky surface\",\n        \"score\": 7\n      },\n      {\n        \"start\": 16,\n        \"end\": 18,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"Close-up footage of the asteroid surface and debris\",\n        \"score\": 9\n      },\n      {\n        \"start\": 19,\n        \"end\": 21,\n        \"focus\": [0.5, 0.5],\n        \"width\": 0.32,\n        \"shows\": \"The TAGSAM head and the sample collection event with flying regolith\",\n        \"score\": 10\n      }\n    ]\n  }\n]"
-}
 --- studio.log (son 300 satır)
 → Konu: moon-tour
 SVS araması (Tour of the Moon): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 SVS araması (Moon): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 SVS araması (LRO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
 Görüntü adayları: 44 (moon-tour)
+Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
 Sıralanan aday: 12
 Çözümlenen video: 12
-nasa:GSFC_20110315_LRO_m10146_PDS: kullanılır (8/10, visualization) Lunar Reconnaissance Orbiter Camera (LROC) global mosaic and close-up 
-Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover: kullanılır (9/10, visualization) 3D orbital visualization of the Lee Lincoln scarp at the Apollo 17 lan
-nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: kullanılır (7/10, visualization) NASA's Lunar Reconnaissance Orbiter video explaining lunar pits and la
+nasa:GSFC_20190618_LRO_m13229_10Years: kullanılır (7/10, visualization) A 10-year anniversary overview of NASA's Lunar Reconnaissance Orbiter 
+nasa:GSFC_20190618_LRO_m13229_10Years: üretilmiş program gibi (0 karede insan, 13/19 kare elendi); atlandı
+nasa:GSFC_20110315_LRO_m10146_PDS: kullanılır (8/10, visualization) High-resolution global imagery and terrain maps of the lunar surface c
+nasa:GSFC_20130306_Moons_m11218_Shadowed: kullanılır (8/10, visualization) NASA visualization of the Moon's permanently shadowed regions and topo
+nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: kullanılır (7/10, visualization) Visualization of lunar pits discovered on the Moon by NASA's Lunar Rec
 nasa:GSFC_20140717_LROC_m11612_Lunar_Pit: üretilmiş program gibi (0 karede insan, 10/13 kare elendi); atlandı
-nasa:GSFC_20120220_LRO_m10915_ graben_moon: elendi (6/10, visualization) NASA produced report on LRO findings featuring interviews with Dr. Tho
-SVS araması (Tour of the Moon): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-SVS araması (Moon): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-SVS araması (LRO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-Görüntü adayları: 0 (moon-tour, Commons)
-Kullanılır kesit: 3 (66 sn temiz görüntü)
-Konu atlandı (moon-tour): Yeterli temiz görüntü yok (3 kesit, 66 sn).
-→ Konu: bennu
-SVS araması (Bennu): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-SVS araması (OSIRIS-REx): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-Görüntü adayları: 38 (bennu)
-Sıralanan aday: 11
-Süre uygun değil nasa:GSFC_20210510_OSIRIS_Departure: 3540 sn
-Çözümlenen video: 10
-nasa:GSFC_20201021_M13745_TAG: elendi (6/10, footage) NASA OSIRIS-REx mission sequence showing control room scenes, animatio
-nasa:GSFC_20210415_M13837_Flyover: kullanılır (8/10, footage) Before and after imagery of OSIRIS-REx Touch-and-Go (TAG) sample colle
-nasa:GSFC_20210510_M13854_BennuFarewell: elendi (7/10, animation) A retrospective look back at the OSIRIS-REx mission's sampling of aste
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-2.5-pro kapalı/erişilemez, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-omni-1.2-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:GSFC_20201008_M13729_BennuTour: gemini-omni-1.1-flash yanıt vermiyor, bu koşuda atlanacak.
-nasa:GSFC_20201008_M13729_BennuTour: kullanılır (8/10, visualization) Science visualization flyover tour of asteroid Bennu and its rocky sur
-nasa:GSFC_20200226_M4795_BennuGlobal: kullanılır (8/10, visualization) A high-resolution 3D global model of asteroid Bennu rotating against a
-nasa:GSFC_20191212_M4771_site_flyovers: elendi (7/10, visualization) A multi-panel visualization of asteroid Bennu and its candidate sample
-Görüntü değerlendirme nasa:GSFC_20200227_M13565_Nightingale: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-nasa:GSFC_20200227_M13565_Nightingale: elendi (6/10, visualization) Produced documentary explaining the selection of sample site Nightinga
-Görüntü değerlendirme nasa:GSFC_20210511_M13857_OREx_Imagery: gemini-3-flash-preview bozuk JSON verdi; sıkı istemle ve sıradaki modelle yeniden deneniyor.
-nasa:GSFC_20210511_M13857_OREx_Imagery: kullanılır (8/10, footage) Imagery and animations documenting OSIRIS-REx's mapping and sampling o
-Kullanılır kesit: 8 (132 sn temiz görüntü)
+nasa:GSFC_20120220_LRO_m10915_ graben_moon: elendi (6/10, visualization) A produced NASA news report featuring Dr. Thomas Watters explaining re
+nasa:GSFC_20150317_LRO_m11806_NewCrater: elendi (6/10, visualization) Documentary about the Lunar Reconnaissance Orbiter detecting new crate
+Görüntü değerlendirme nasa:GSFC_20171006_LRO_m12739_100LunarDays_Pt2: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
+nasa:GSFC_20171006_LRO_m12739_100LunarDays_Pt2: kullanılır (8/10, visualization) Visualization celebrating 100 lunar days of LRO science operations
+Kullanılır kesit: 8 (119 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 92.9/100 | whisper-large-v3
+Ses eşleştirme: 99.7/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses eşleştirme: 99.6/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 99.9/100 | whisper-large-v3
-Ses bölümü 4, deneme 1
-Ses eşleştirme: 93.3/100 | whisper-large-v3
-→ Kurgu (79.6 sn, 10 beat, 8 kesit)
-  kurgu 10/80 sn
-  kurgu 20/80 sn
-  kurgu 30/80 sn
-  kurgu 40/80 sn
-  kurgu 50/80 sn
-  kurgu 60/80 sn
-  kurgu 70/80 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261223T200151019737Z/review.html
-
-==============================================================================
-YOUTUBE YÜKLEME
-==============================================================================
-
-Başlık: A robot arm touches an asteroid 320 million kilometres away #Shorts
-Görünürlük: public
-
-Yükleme: %7
-Yükleme: %15
-Yükleme: %23
-Yükleme: %31
-Yükleme: %39
-Yükleme: %47
-Yükleme: %55
-Yükleme: %63
-Yükleme: %71
-Yükleme: %79
-Yükleme: %86
-Yükleme: %94
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=Aaoc95TcZ6M&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
-====================================================================
-COMIC FACTORY - INSTAGRAM REELS
-====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261223T200151019737Z/video.mp4
-Boyut: 101.2 MB
-Açıklama uzunluğu: 356 karakter
-Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 106133591. Maximum is 104857600.
+Ses eşleştirme: 95.1/100 | whisper-large-v3
+→ Kurgu (76.3 sn, 9 beat, 8 kesit)
+  kurgu 10/76 sn
+  kurgu 20/76 sn
+  kurgu 30/76 sn
+  kurgu 40/76 sn
+  kurgu 50/76 sn
+  kurgu 60/76 sn
+  kurgu 70/76 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261224T154703875258Z/review.html
+Aynı başlıklı video son günlerde yayınlanmış (fz4lGk-XH7I); tekrar yüklenmedi.
