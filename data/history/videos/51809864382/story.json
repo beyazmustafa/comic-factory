@@ -1,0 +1,148 @@
+{
+  "title": "Real Footage of a Rover Landing on Mars",
+  "description": "Cameras captured the landing of Perseverance on the surface of Mars in February 2021. The rover hit the atmosphere at 20,000 kilometres per hour before touching down in Jezero Crater.",
+  "hook_card": "Seven minutes of terror.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c01",
+      "narration": "This is real footage of the 1,025-kilogram Perseverance rover landing on the surface of Mars.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c03",
+      "narration": "On 18 February 2021, the craft arrived at Jezero Crater, the site of an ancient river delta.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c02",
+      "narration": "It hit the top of the atmosphere at 20,000 kilometres per hour to begin its descent.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c00",
+      "narration": "Radio signals took 11 minutes to reach Earth, so the landing ended before mission control heard.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c02",
+      "narration": "A 21.5-metre parachute opened at supersonic speeds, its binary pattern spelling out a message.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c01",
+      "narration": "Cameras on the back shell, descent stage, and rover filmed a landing on another planet for the first time.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c00",
+      "narration": "A rocket-powered descent stage lowered the car-sized rover to the ground on 7.6-metre cables.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c03",
+      "narration": "After touchdown, the descent stage cut the lines and flew away to crash at a safe distance.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "This is real footage of the 1,025-kilogram Perseverance rover landing on the surface of Mars. On 18 February 2021, the craft arrived at Jezero Crater, the site of an ancient river delta. It hit the top of the atmosphere at 20,000 kilometres per hour to begin its descent. Radio signals took 11 minutes to reach Earth, so the landing ended before mission control heard. A 21.5-metre parachute opened at supersonic speeds, its binary pattern spelling out a message. Cameras on the back shell, descent stage, and rover filmed a landing on another planet for the first time. A rocket-powered descent stage lowered the car-sized rover to the ground on 7.6-metre cables. After touchdown, the descent stage cut the lines and flew away to crash at a safe distance.",
+  "event": {
+    "id": "film_perseverance-landing_20261225T155119811379Z",
+    "title": "Seven minutes of terror.",
+    "series": "NASA footage",
+    "issue": "perseverance-landing",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "perseverance-landing",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "https://images.nasa.gov/details/NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars"
+    ]
+  },
+  "scenario": "perseverance-landing",
+  "beats": [
+    {
+      "clip": "c01",
+      "narration": "This is real footage of the 1,025-kilogram Perseverance rover landing on the surface of Mars.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "On 18 February 2021, the craft arrived at Jezero Crater, the site of an ancient river delta.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "It hit the top of the atmosphere at 20,000 kilometres per hour to begin its descent.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": {
+        "value": "20,000 km/h",
+        "label": "speed at entry"
+      }
+    },
+    {
+      "clip": "c00",
+      "narration": "Radio signals took 11 minutes to reach Earth, so the landing ended before mission control heard.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "A 21.5-metre parachute opened at supersonic speeds, its binary pattern spelling out a message.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Cameras on the back shell, descent stage, and rover filmed a landing on another planet for the first time.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "A rocket-powered descent stage lowered the car-sized rover to the ground on 7.6-metre cables.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "After touchdown, the descent stage cut the lines and flew away to crash at a safe distance.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    }
+  ],
+  "closing": "From atmospheric entry to touchdown, the entire landing took seven minutes.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

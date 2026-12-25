@@ -7705,5 +7705,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "eu8yGSvI89U",
+    "platform": "youtube",
+    "run_id": "51809864382",
+    "published_at": "2026-12-25T16:24:36+00:00",
+    "event": {
+      "title": "Seven minutes of terror.",
+      "series": "NASA footage",
+      "issue": "perseverance-landing",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 128,
+      "duration": 68.9,
+      "words_per_minute": 111,
+      "hook": "This is real footage of the 1,025-kilogram Perseverance rover landing on the surface of Mars.",
+      "hook_words": 15,
+      "title": "Real Footage of a Rover Landing on Mars",
+      "title_length": 39,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
