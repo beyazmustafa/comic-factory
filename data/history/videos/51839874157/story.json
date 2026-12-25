@@ -1,0 +1,166 @@
+{
+  "title": "A satellite photographs the Sun every twelve seconds",
+  "description": "Since 2010, the Solar Dynamics Observatory has monitored solar flares, magnetic loops, and eruptions in extreme ultraviolet light. Its continuous stream of data reveals how our star's magnetic field shapes space weather.",
+  "hook_card": "The Sun, every twelve seconds.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "Since 2010, the Solar Dynamics Observatory has observed the Sun continuously in several wavelengths.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c02",
+      "narration": "It images the Sun about every twelve seconds, sending back around 1.5 terabytes a day.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c05",
+      "narration": "The Sun spans 1.39 million kilometres across, wide enough for 109 Earths side by side.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c01",
+      "narration": "Its visible surface is about 5,500 °C, yet the outer corona is over a million degrees.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "Glowing loops of plasma ride magnetic field lines, each often larger than many Earths.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c03",
+      "narration": "During an eruption, a large flare releases as much energy as millions of hydrogen bombs.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c06",
+      "narration": "Light from the solar flare reaches Earth in eight minutes and twenty seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c00",
+      "narration": "A cloud of erupting particles travels more slowly, taking one to three days to arrive.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c02",
+      "narration": "Roughly every eleven years, the Sun's magnetic poles swap places entirely.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Since 2010, the Solar Dynamics Observatory has observed the Sun continuously in several wavelengths. It images the Sun about every twelve seconds, sending back around 1.5 terabytes a day. The Sun spans 1.39 million kilometres across, wide enough for 109 Earths side by side. Its visible surface is about 5,500 °C, yet the outer corona is over a million degrees. Glowing loops of plasma ride magnetic field lines, each often larger than many Earths. During an eruption, a large flare releases as much energy as millions of hydrogen bombs. Light from the solar flare reaches Earth in eight minutes and twenty seconds. A cloud of erupting particles travels more slowly, taking one to three days to arrive. Roughly every eleven years, the Sun's magnetic poles swap places entirely.",
+  "event": {
+    "id": "film_sdo-sun_20261225T195801433227Z",
+    "title": "The Sun, every twelve seconds.",
+    "series": "NASA footage",
+    "issue": "sdo-sun",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "sdo-sun",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
+      "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+    ]
+  },
+  "scenario": "sdo-sun",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "Since 2010, the Solar Dynamics Observatory has observed the Sun continuously in several wavelengths.",
+      "label": "NASA · SDO · 2016",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "It images the Sun about every twelve seconds, sending back around 1.5 terabytes a day.",
+      "label": "NASA · SDO · 2016",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "The Sun spans 1.39 million kilometres across, wide enough for 109 Earths side by side.",
+      "label": "NASA · SDO · 2015",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Its visible surface is about 5,500 °C, yet the outer corona is over a million degrees.",
+      "label": "NASA · SDO · 2016",
+      "callout": {
+        "value": "1,000,000 °C",
+        "label": "the outer atmosphere"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "Glowing loops of plasma ride magnetic field lines, each often larger than many Earths.",
+      "label": "NASA · SDO · 2015",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "During an eruption, a large flare releases as much energy as millions of hydrogen bombs.",
+      "label": "NASA · SDO · 2014",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "Light from the solar flare reaches Earth in eight minutes and twenty seconds.",
+      "label": "NASA · SDO · 2015",
+      "callout": {
+        "value": "8 min 20 s",
+        "label": "for its light to reach us"
+      }
+    },
+    {
+      "clip": "c00",
+      "narration": "A cloud of erupting particles travels more slowly, taking one to three days to arrive.",
+      "label": "NASA · SDO · 2016",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Roughly every eleven years, the Sun's magnetic poles swap places entirely.",
+      "label": "NASA · SDO · 2016",
+      "callout": null
+    }
+  ],
+  "closing": "It continues to watch, twelve seconds at a time.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}

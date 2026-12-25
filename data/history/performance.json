@@ -7746,5 +7746,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "wts5lQGjy3Q",
+    "platform": "youtube",
+    "run_id": "51839874157",
+    "published_at": "2026-12-25T20:27:46+00:00",
+    "event": {
+      "title": "The Sun, every twelve seconds.",
+      "series": "NASA footage",
+      "issue": "sdo-sun",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 128,
+      "duration": 83.5,
+      "words_per_minute": 92,
+      "hook": "Since 2010, the Solar Dynamics Observatory has observed the Sun continuously in several wavelengths.",
+      "hook_words": 14,
+      "title": "A satellite photographs the Sun every twelve seconds",
+      "title_length": 52,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

@@ -1,6 +1,6 @@
-run_id: 51809864382  attempt: 1  event: schedule
+run_id: 51839874157  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261225T155119811379Z/run.json
+--- data/runs/20261225T195801433227Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,43 +40,39 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "51809864382",
+  "run_id": "51839874157",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "685ad76032f782a78d21bd212c9220bf5164331e237dac85321f3eccc3d5c8a9",
-  "metadata_sha256": "243b7179b480980be8e3a39f2271d6e156436cee749995971adc0ce52d65a78a",
+  "video_sha256": "17be6d189e42ac2d4173b8bd6c479e7287d3a9afe930e6c475f2a1367657e147",
+  "metadata_sha256": "dcb7b3c8c5466effee2f5a0b776ac090f7d2e6b6801373222f1e4be628da6478",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 31,
-  "duration": 68.94,
+  "api_calls": 20,
+  "duration": 83.55,
   "voice": "Charon",
   "event": {
-    "id": "film_perseverance-landing_20261225T155119811379Z",
-    "title": "Seven minutes of terror.",
+    "id": "film_sdo-sun_20261225T195801433227Z",
+    "title": "The Sun, every twelve seconds.",
     "series": "NASA footage",
-    "issue": "perseverance-landing",
+    "issue": "sdo-sun",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "perseverance-landing",
+    "scenario": "sdo-sun",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
-      "https://images.nasa.gov/details/NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars"
+      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
+      "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
+      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
     ]
   },
   "localized": []
 }
---- data/runs/20261225T155119811379Z/diagnostics/provider_events.json
+--- data/runs/20261225T195801433227Z/diagnostics/provider_events.json
 [
-  "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.",
-  "Belgesel senaryosu: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Senaryo düzelti: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.",
-  "Senaryo düzelti: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak."
 ]
---- data/runs/20261225T155119811379Z/diagnostics/providers.json
+--- data/runs/20261225T195801433227Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -107,8 +103,8 @@ produce step outcome: success
   ],
   "groq": [
     "openai/gpt-oss-20b",
-    "openai/gpt-oss-120b",
-    "qwen/qwen3.8-27b"
+    "qwen/qwen3.8-27b",
+    "openai/gpt-oss-120b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -216,67 +212,70 @@ produce step outcome: success
   ]
 }
 --- studio.log (son 300 satır)
-→ Konu: perseverance-landing
-SVS araması (Jezero): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-Görüntü adayları: 48 (perseverance-landing)
-Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-Sıralanan aday: 8
-Çözümlenen video: 8
-nasa:JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars: kullanılır (8/10, footage) Perseverance rover's real onboard descent and landing cameras capturin
-Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
-Görüntü değerlendirme nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
-nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars: kullanılır (9/10, footage) First-of-its-kind raw footage of the Perseverance rover landing on Mar
-nasa:JPL-20210218-M2020f-0003-Perseverance Landing Wrap v2: elendi (6/10, animation) Animated sequence of Perseverance rover entry, descent, and landing on
-SVS araması (Jezero): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-Görüntü adayları: 0 (perseverance-landing, Commons)
-Kullanılır kesit: 4 (99 sn temiz görüntü)
+→ Konu: sdo-sun
+SVS araması (SDO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+SVS araması (solar flare): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+SVS araması (Sun 4K): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Görüntü adayları: 63 (sdo-sun)
+Sıralanan aday: 12
+Çözümlenen video: 12
+nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA SDO extreme ultraviolet imagery of the April 17, 2016 solar flare
+Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+sdo:20240510_0171: elendi (7/10, footage) Full-disk Solar Dynamics Observatory 171 Angstrom extreme ultraviolet 
+sdo:20241003_0171: elendi (7/10, footage) Solar Dynamics Observatory full-disk observation of the Sun in 171 Å s
+nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) SDO extreme ultraviolet views of an M6.5 solar flare and coronal loops
+nasa:GSFC_20150630_SDO_m11908_ArchingEruption: kullanılır (9/10, footage) SDO observations of an arching solar eruption and coronal mass ejectio
+Kullanılır kesit: 7 (135 sn temiz görüntü)
 → Senaryo
-Belgesel senaryosu: gemini-3.6-flash yanıt vermiyor, bu koşuda atlanacak.
-Senaryo düzelti: gemini-3.5-flash yanıt vermiyor, bu koşuda atlanacak.
-Senaryo düzelti: gemini-3.1-pro-preview yanıt vermiyor, bu koşuda atlanacak.
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 100.0/100 | whisper-large-v3
+Ses eşleştirme: 96.6/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 96.9/100 | whisper-large-v3
+Ses eşleştirme: 93.8/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 99.9/100 | whisper-large-v3
+Ses eşleştirme: 95.2/100 | whisper-large-v3
 Ses bölümü 4, deneme 1
-Ses eşleştirme: 99.9/100 | whisper-large-v3
-→ Kurgu (68.9 sn, 8 beat, 4 kesit)
-  kurgu 10/69 sn
-  kurgu 20/69 sn
-  kurgu 30/69 sn
-  kurgu 40/69 sn
-  kurgu 50/69 sn
-  kurgu 60/69 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T155119811379Z/review.html
+Ses eşleştirme: 96.2/100 | whisper-large-v3
+→ Kurgu (83.5 sn, 9 beat, 7 kesit)
+  kurgu 10/84 sn
+  kurgu 20/84 sn
+  kurgu 30/84 sn
+  kurgu 40/84 sn
+  kurgu 50/84 sn
+  kurgu 60/84 sn
+  kurgu 70/84 sn
+  kurgu 80/84 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T195801433227Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: Real Footage of a Rover Landing on Mars #Shorts
+Başlık: A satellite photographs the Sun every twelve seconds #Shorts
 Görünürlük: public
 
-Yükleme: %7
-Yükleme: %15
-Yükleme: %23
-Yükleme: %31
-Yükleme: %39
-Yükleme: %47
-Yükleme: %55
-Yükleme: %63
-Yükleme: %71
+Yükleme: %6
+Yükleme: %12
+Yükleme: %18
+Yükleme: %24
+Yükleme: %30
+Yükleme: %36
+Yükleme: %42
+Yükleme: %48
+Yükleme: %54
+Yükleme: %60
+Yükleme: %67
+Yükleme: %73
 Yükleme: %79
-Yükleme: %87
-Yükleme: %95
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=eu8yGSvI89U&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Yükleme: %85
+Yükleme: %91
+Yükleme: %97
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=wts5lQGjy3Q&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T155119811379Z/video.mp4
-Boyut: 100.2 MB
-Açıklama uzunluğu: 321 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T195801433227Z/video.mp4
+Boyut: 131.2 MB
+Açıklama uzunluğu: 371 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 105116581. Maximum is 104857600.
+instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 137562048. Maximum is 104857600.
