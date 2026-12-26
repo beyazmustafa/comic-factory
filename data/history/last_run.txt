@@ -1,6 +1,6 @@
-run_id: 51839874157  attempt: 1  event: schedule
+run_id: 51964764350  attempt: 1  event: schedule
 produce step outcome: success
---- data/runs/20261225T195801433227Z/run.json
+--- data/runs/20261226T150027226248Z/run.json
 {
   "schema": 2,
   "version": "",
@@ -40,39 +40,40 @@ produce step outcome: success
     "archive_max_year": 1963,
     "archive_scan_limit": 72
   },
-  "run_id": "51839874157",
+  "run_id": "51964764350",
   "technical_passed": true,
   "quality_passed": true,
-  "video_sha256": "17be6d189e42ac2d4173b8bd6c479e7287d3a9afe930e6c475f2a1367657e147",
-  "metadata_sha256": "dcb7b3c8c5466effee2f5a0b776ac090f7d2e6b6801373222f1e4be628da6478",
+  "video_sha256": "926c931a0ec13f5eaab055a4a27ba1e5756222172312ec6b1fbb28c0908a477f",
+  "metadata_sha256": "8135ddc377853f03b9f70552bdde5397577e3db99f2c0efb26338ab1d1af2bda",
   "quality_sha256": "0fca8410984da0de311c830c8cce90314f4851c96d977b8439a787a8637af6ed",
-  "api_calls": 20,
-  "duration": 83.55,
+  "api_calls": 22,
+  "duration": 70.53,
   "voice": "Charon",
   "event": {
-    "id": "film_sdo-sun_20261225T195801433227Z",
-    "title": "The Sun, every twelve seconds.",
+    "id": "film_europa_20261226T150027226248Z",
+    "title": "An ocean under the ice",
     "series": "NASA footage",
-    "issue": "sdo-sun",
+    "issue": "europa",
     "year": 2026,
     "publisher": "NASA",
     "universe": "science",
-    "scenario": "sdo-sun",
+    "scenario": "europa",
     "_source": "film",
     "url": "",
     "source_urls": [
-      "https://images.nasa.gov/details/GSFC_20140404_SDO_m11517_Flare",
-      "https://images.nasa.gov/details/GSFC_20150630_SDO_m11908_ArchingEruption",
-      "https://images.nasa.gov/details/GSFC_20160426_SDO_m12224_SolarFlare_4K"
+      "https://esahubble.org/videos/heic1322b/",
+      "https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations"
     ]
   },
   "localized": []
 }
---- data/runs/20261225T195801433227Z/diagnostics/provider_events.json
+--- data/runs/20261226T150027226248Z/diagnostics/provider_events.json
 [
-  "Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak."
+  "Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.",
+  "Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak."
 ]
---- data/runs/20261225T195801433227Z/diagnostics/providers.json
+--- data/runs/20261226T150027226248Z/diagnostics/providers.json
 {
   "gemini": [
     "gemini-flash-latest",
@@ -103,8 +104,8 @@ produce step outcome: success
   ],
   "groq": [
     "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b",
-    "openai/gpt-oss-120b"
+    "openai/gpt-oss-120b",
+    "qwen/qwen3.8-27b"
   ],
   "errors": [],
   "gemini_raw": [
@@ -212,70 +213,70 @@ produce step outcome: success
   ]
 }
 --- studio.log (son 300 satır)
-→ Konu: sdo-sun
-SVS araması (SDO): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-SVS araması (solar flare): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-SVS araması (Sun 4K): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
-Görüntü adayları: 63 (sdo-sun)
-Sıralanan aday: 12
-Çözümlenen video: 12
-nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K: kullanılır (9/10, footage) NASA SDO extreme ultraviolet imagery of the April 17, 2016 solar flare
-Görüntü değerlendirme sdo:20240510_0171: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
-sdo:20240510_0171: elendi (7/10, footage) Full-disk Solar Dynamics Observatory 171 Angstrom extreme ultraviolet 
-sdo:20241003_0171: elendi (7/10, footage) Solar Dynamics Observatory full-disk observation of the Sun in 171 Å s
-nasa:GSFC_20140404_SDO_m11517_Flare: kullanılır (9/10, footage) SDO extreme ultraviolet views of an M6.5 solar flare and coronal loops
-nasa:GSFC_20150630_SDO_m11908_ArchingEruption: kullanılır (9/10, footage) SDO observations of an arching solar eruption and coronal mass ejectio
-Kullanılır kesit: 7 (135 sn temiz görüntü)
+→ Konu: europa
+SVS araması (Europa): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Görüntü adayları: 42 (europa)
+Görüntü adayları: gemini-3.7-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-3.8-flash yanıt vermiyor, bu koşuda atlanacak.
+Görüntü adayları: gemini-2.5-flash kapalı/erişilemez, bu koşuda atlanacak.
+Sıralanan aday: 11
+Çözümlenen video: 11
+nasa:JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations: kullanılır (8/10, animation) Computer animations depicting NASA's Europa Clipper spacecraft traject
+hubble:heic1322b: kullanılır (8/10, animation) Artist's impression animation of a flyby past Europa's water vapour pl
+SVS araması (Europa): JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Görüntü adayları: 4 (europa, Commons)
+Sıralanan aday: 4
+Çözümlenemedi commons:Nasa's europa clipper mission animations (updated april, 2024) (2160p).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:Europa Clipper REASON Deployment.webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:NASA's Europa Clipper Mission- Spacecraft Separation.webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenemedi commons:Europa Clipper Launches From Florida (CIRA 2024-10-14 - nolabels).webm: HTTPError: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipe
+Çözümlenen video: 0
+Kullanılır kesit: 4 (81 sn temiz görüntü)
 → Senaryo
 → Anlatım sesi
 Ses bölümü 1, deneme 1
-Ses eşleştirme: 96.6/100 | whisper-large-v3
+Ses eşleştirme: 99.9/100 | whisper-large-v3
 Ses bölümü 2, deneme 1
-Ses eşleştirme: 93.8/100 | whisper-large-v3
+Ses eşleştirme: 99.9/100 | whisper-large-v3
 Ses bölümü 3, deneme 1
-Ses eşleştirme: 95.2/100 | whisper-large-v3
+Ses eşleştirme: 96.6/100 | whisper-large-v3
 Ses bölümü 4, deneme 1
-Ses eşleştirme: 96.2/100 | whisper-large-v3
-→ Kurgu (83.5 sn, 9 beat, 7 kesit)
-  kurgu 10/84 sn
-  kurgu 20/84 sn
-  kurgu 30/84 sn
-  kurgu 40/84 sn
-  kurgu 50/84 sn
-  kurgu 60/84 sn
-  kurgu 70/84 sn
-  kurgu 80/84 sn
-Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T195801433227Z/review.html
+Ses eşleştirme: 99.9/100 | whisper-large-v3
+→ Kurgu (70.5 sn, 8 beat, 4 kesit)
+  kurgu 10/71 sn
+  kurgu 20/71 sn
+  kurgu 30/71 sn
+  kurgu 40/71 sn
+  kurgu 50/71 sn
+  kurgu 60/71 sn
+  kurgu 70/71 sn
+Çalışma hazır: /home/runner/work/comic-factory/comic-factory/data/runs/20261226T150027226248Z/review.html
 
 ==============================================================================
 YOUTUBE YÜKLEME
 ==============================================================================
 
-Başlık: A satellite photographs the Sun every twelve seconds #Shorts
+Başlık: The NASA spacecraft built to inspect an ocean moon #Shorts
 Görünürlük: public
 
-Yükleme: %6
-Yükleme: %12
-Yükleme: %18
-Yükleme: %24
-Yükleme: %30
-Yükleme: %36
-Yükleme: %42
-Yükleme: %48
+Yükleme: %13
+Yükleme: %27
+Yükleme: %41
 Yükleme: %54
-Yükleme: %60
-Yükleme: %67
-Yükleme: %73
-Yükleme: %79
-Yükleme: %85
-Yükleme: %91
-Yükleme: %97
-Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=wts5lQGjy3Q&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
+Yükleme: %68
+Yükleme: %82
+Yükleme: %95
+Kapak görseli yüklenemedi: HttpError: <HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=SAukUE_8z7g&alt=json&uploadType=media returned "The authenticated user doesn't have permissions t (Kanal telefonla doğrulanmamış: YouTube Studio → Ayarlar → Kanal → Özellik uygunluğu)
 ====================================================================
 COMIC FACTORY - INSTAGRAM REELS
 ====================================================================
-Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261225T195801433227Z/video.mp4
-Boyut: 131.2 MB
-Açıklama uzunluğu: 371 karakter
+Video: /home/runner/work/comic-factory/comic-factory/data/runs/20261226T150027226248Z/video.mp4
+Boyut: 58.5 MB
+Açıklama uzunluğu: 324 karakter
 Cloudinary: video geçici olarak yükleniyor...
-instagram: yükleme başarısız, YouTube yayını korunuyor: File size too large. Got 137562048. Maximum is 104857600.
+Cloudinary: video hazır.
+Cloudinary CDN erişimi kontrol ediliyor...
+Cloudinary CDN: video erişilebilir.
+Instagram: Reel container oluşturuluyor...
+Cloudinary: geçici video silindi (ok).
+instagram: yükleme başarısız, YouTube yayını korunuyor: Instagram API hatası: HTTP 401 - Error validating access token: Session has expired on Wednesday, 21-Oct-26 06:39:40 PDT. The current time is Saturday, 26-Dec-26 07:25:53 PST. (code=190, subcode=0)
