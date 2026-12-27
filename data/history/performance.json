@@ -7828,5 +7828,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "rpQ73mP8Ds0",
+    "platform": "youtube",
+    "run_id": "52130183332",
+    "published_at": "2026-12-27T15:56:28+00:00",
+    "event": {
+      "title": "A helicopter on Mars",
+      "series": "NASA footage",
+      "issue": "ingenuity",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 125,
+      "duration": 75.8,
+      "words_per_minute": 99,
+      "hook": "Perseverance captured the first aircraft ever to fly on another planet, high above the Martian surface.",
+      "hook_words": 16,
+      "title": "The First Aircraft to Fly on Another World",
+      "title_length": 42,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]

@@ -1,0 +1,166 @@
+{
+  "title": "The First Aircraft to Fly on Another World",
+  "description": "NASA's Ingenuity helicopter made history by performing the first powered flight on Mars. Over nearly three years, it flew 72 times across the Martian surface.",
+  "hook_card": "A helicopter on Mars",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "Perseverance captured the first aircraft ever to fly on another planet, high above the Martian surface.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c01",
+      "narration": "On April 19, 2021, Ingenuity completed a three-metre hover lasting about 39 seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c02",
+      "narration": "Mars air is only about one percent as dense as Earth's atmosphere at sea level.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c03",
+      "narration": "To generate lift, its rotors span 1.2 metres and spin around 2,400 rpm.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c04",
+      "narration": "The 1.8-kilogram helicopter carried a small piece of fabric from the Wright brothers' 1903 Flyer.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c01",
+      "narration": "Engineers originally built Ingenuity for five test flights across thirty days.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c03",
+      "narration": "Instead, the aircraft flew 72 flights over almost three years across the Martian landscape.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c04",
+      "narration": "It covered more than 17 kilometres, reached 36 km/h, and climbed to 24 metres.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c02",
+      "narration": "The mission ended in January 2024 when a rotor blade was damaged on landing.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Perseverance captured the first aircraft ever to fly on another planet, high above the Martian surface. On April 19, 2021, Ingenuity completed a three-metre hover lasting about 39 seconds. Mars air is only about one percent as dense as Earth's atmosphere at sea level. To generate lift, its rotors span 1.2 metres and spin around 2,400 rpm. The 1.8-kilogram helicopter carried a small piece of fabric from the Wright brothers' 1903 Flyer. Engineers originally built Ingenuity for five test flights across thirty days. Instead, the aircraft flew 72 flights over almost three years across the Martian landscape. It covered more than 17 kilometres, reached 36 km/h, and climbed to 24 metres. The mission ended in January 2024 when a rotor blade was damaged on landing.",
+  "event": {
+    "id": "film_ingenuity_20261227T152917716985Z",
+    "title": "A helicopter on Mars",
+    "series": "NASA footage",
+    "issue": "ingenuity",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "ingenuity",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/JPL-20210419-TECHf-0001-First Video of NASA’s Ingenuity Mars Helicopter in Flight",
+      "https://images.nasa.gov/details/JPL-20210425-TECHf-0001-Ingenuity Third Flight MastcamZ Video",
+      "https://images.nasa.gov/details/JPL-20230406-TECHf-0001-Ingenuity Flight Update Media Reel 1080"
+    ]
+  },
+  "scenario": "ingenuity",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "Perseverance captured the first aircraft ever to fly on another planet, high above the Martian surface.",
+      "label": "NASA · PERSEVERANCE · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "On April 19, 2021, Ingenuity completed a three-metre hover lasting about 39 seconds.",
+      "label": "NASA · INGENUITY · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "Mars air is only about one percent as dense as Earth's atmosphere at sea level.",
+      "label": "NASA · INGENUITY · 2023",
+      "callout": {
+        "value": "1%",
+        "label": "of Earth's air density"
+      }
+    },
+    {
+      "clip": "c03",
+      "narration": "To generate lift, its rotors span 1.2 metres and spin around 2,400 rpm.",
+      "label": "NASA · INGENUITY · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "The 1.8-kilogram helicopter carried a small piece of fabric from the Wright brothers' 1903 Flyer.",
+      "label": "NASA · PERSEVERANCE · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "Engineers originally built Ingenuity for five test flights across thirty days.",
+      "label": "NASA · INGENUITY · 2021",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "Instead, the aircraft flew 72 flights over almost three years across the Martian landscape.",
+      "label": "NASA · INGENUITY · 2023",
+      "callout": {
+        "value": "72",
+        "label": "flights, planned for 5"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "It covered more than 17 kilometres, reached 36 km/h, and climbed to 24 metres.",
+      "label": "NASA · PERSEVERANCE · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "The mission ended in January 2024 when a rotor blade was damaged on landing.",
+      "label": "NASA · INGENUITY · 2023",
+      "callout": null
+    }
+  ],
+  "closing": "It rests permanently on the Martian surface.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
