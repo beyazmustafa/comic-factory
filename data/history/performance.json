@@ -7869,5 +7869,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "ZRwgbtslSbg",
+    "platform": "youtube",
+    "run_id": "52156080553",
+    "published_at": "2026-12-27T19:37:05+00:00",
+    "event": {
+      "title": "Inside the Eye",
+      "series": "NASA footage",
+      "issue": "hurricane",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 126,
+      "duration": 71.6,
+      "words_per_minute": 106,
+      "hook": "From space, a storm's calm center contrasts with the fierce eyewall surrounding it.",
+      "hook_words": 13,
+      "title": "How Hurricanes Look From the Space Station",
+      "title_length": 42,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
