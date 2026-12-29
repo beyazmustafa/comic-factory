@@ -1,0 +1,322 @@
+{
+  "duration": 67.95,
+  "handle": "@Facctsaboutspace",
+  "hook": "The most powerful machines ever built.",
+  "kicker": "Real footage · NASA",
+  "closing": "The journey back to the Moon begins with raw physics.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_fmx_01_0001_artemis_1_slowmo_liftoff_33/clip_0.mp4",
+      "width": 4096,
+      "height": 2160,
+      "src_in": 10.133,
+      "src_out": 15.867,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 5.401,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_ajn01_0001_artemis_i_isolated_launch_vi/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 4.624,
+      "src_out": 9.376,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 5.401,
+      "t1": 9.82,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c06",
+      "asset": "nasa:KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_wel01_0001_artemis_i_launch_imagery_331/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.058,
+      "src_out": 10.512,
+      "speed": 1.0,
+      "focus": [
+        0.82,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 9.82,
+      "t1": 16.94,
+      "label": "NASA · SATURN V · 1967",
+      "callout": {
+        "value": "110 m",
+        "label": "tall"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "nasa:KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_wel01_0001_artemis_i_launch_imagery_331/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.603,
+      "src_out": 17.397,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 16.94,
+      "t1": 25.4,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c02",
+      "asset": "nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_ajn01_0001_artemis_i_isolated_launch_vi/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 16.708,
+      "src_out": 24.092,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 25.4,
+      "t1": 32.45,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c02",
+      "asset": "nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_ajn01_0001_artemis_i_isolated_launch_vi/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 0.0,
+      "src_out": 7.2,
+      "speed": 0.914,
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 32.45,
+      "t1": 39.99,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c03",
+      "asset": "nasa:KSC-20221116-MH-AJN01-0001-Artemis_I_Isolated_Launch_Views-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_ajn01_0001_artemis_i_isolated_launch_vi/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 8.518,
+      "src_out": 17.482,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.35
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 39.99,
+      "t1": 48.62,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c05",
+      "asset": "nasa:KSC-20221116-MH-WEL01-0001-Artemis_I_Launch_Imagery-3319254",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_wel01_0001_artemis_i_launch_imagery_331/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.254,
+      "src_out": 15.746,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.58
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 48.62,
+      "t1": 53.779,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c07",
+      "asset": "nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_artemis_i_launch_2022_cu_tracking_from_press_site_compr/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.723,
+      "src_out": 15.277,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "active": [
+        432,
+        400,
+        2168,
+        1760
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 53.779,
+      "t1": 58.0,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c07",
+      "asset": "nasa:Artemis I Launch 2022 CU tracking from Press Site_compressed",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_artemis_i_launch_2022_cu_tracking_from_press_site_compr/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.097,
+      "src_out": 15.903,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "active": [
+        432,
+        400,
+        2168,
+        1760
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 58.0,
+      "t1": 63.473,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c00",
+      "asset": "nasa:KSC-20221116--MH-FMX-01-0001-Artemis_1_slowmo_liftoff-3314595",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261229T165640607666Z/footage/nasa_ksc_20221116_mh_fmx_01_0001_artemis_1_slowmo_liftoff_33/clip_0.mp4",
+      "width": 4096,
+      "height": 2160,
+      "src_in": 10.595,
+      "src_out": 15.405,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.45
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 63.473,
+      "t1": 67.95,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

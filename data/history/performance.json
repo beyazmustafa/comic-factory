@@ -7951,5 +7951,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "phAeDd77Big",
+    "platform": "youtube",
+    "run_id": "52565697070",
+    "published_at": "2026-12-29T17:20:35+00:00",
+    "event": {
+      "title": "The most powerful machines ever built.",
+      "series": "NASA footage",
+      "issue": "launch-power",
+      "year": 2026,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 121,
+      "duration": 68.0,
+      "words_per_minute": 107,
+      "hook": "During its ascent, the Saturn V burned roughly thirteen tonnes of propellant every single second.",
+      "hook_words": 15,
+      "title": "The Raw Power of America's Giant Rockets",
+      "title_length": 40,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
