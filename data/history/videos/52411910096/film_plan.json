@@ -1,0 +1,403 @@
+{
+  "duration": 89.18,
+  "handle": "@Facctsaboutspace",
+  "hook": "The telescope that was born blind",
+  "kicker": "Real footage · ESA/Hubble",
+  "closing": "Hubble has made more than 1.6 million observations.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c02",
+      "asset": "hubble:heic1608c",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic1608c/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.583,
+      "src_out": 16.417,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.5,
+      "label": "NASA · HUBBLE · 1990",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c03",
+      "asset": "hubble:heic2408b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic2408b/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.843,
+      "src_out": 16.157,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.5,
+      "t1": 12.48,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20080519_HST_m10212_OutNaround",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/nasa_gsfc_20080519_hst_m10212_outnaround/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.648,
+      "src_out": 17.352,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 12.48,
+      "t1": 20.85,
+      "label": "NASA · HUBBLE · 1990",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c00",
+      "asset": "hubble:heic0907b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic0907b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 4.823,
+      "src_out": 11.547,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "active": [
+        0,
+        260,
+        1920,
+        820
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 20.85,
+      "t1": 27.241,
+      "label": "NASA · STS-61 · 1993",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c01",
+      "asset": "hubble:mountain-neb_4kultrahd",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_mountain_neb_4kultrahd/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 5.104,
+      "src_out": 10.666,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 27.241,
+      "t1": 32.47,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c03",
+      "asset": "hubble:heic2408b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic2408b/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 8.803,
+      "src_out": 17.197,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 32.47,
+      "t1": 40.53,
+      "label": "NASA · HUBBLE · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20080519_HST_m10212_OutNaround",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/nasa_gsfc_20080519_hst_m10212_outnaround/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.858,
+      "src_out": 16.142,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 40.53,
+      "t1": 46.481,
+      "label": "NASA · HUBBLE · 2008",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c02",
+      "asset": "hubble:heic1608c",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic1608c/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.399,
+      "src_out": 15.601,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 46.481,
+      "t1": 51.35,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c00",
+      "asset": "hubble:heic0907b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic0907b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.778,
+      "src_out": 12.592,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.45
+      ],
+      "active": [
+        0,
+        260,
+        1920,
+        820
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 51.35,
+      "t1": 59.83,
+      "label": "NASA · STS-125 · 2009",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c01",
+      "asset": "hubble:mountain-neb_4kultrahd",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_mountain_neb_4kultrahd/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 4.908,
+      "src_out": 10.862,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 59.83,
+      "t1": 65.451,
+      "label": "NASA · HUBBLE · 2010",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c02",
+      "asset": "hubble:heic1608c",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic1608c/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.534,
+      "src_out": 15.466,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 65.451,
+      "t1": 70.05,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c02",
+      "asset": "hubble:heic1608c",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic1608c/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 8.908,
+      "src_out": 17.092,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 70.05,
+      "t1": 77.9,
+      "label": "NASA · HUBBLE · 2016",
+      "callout": {
+        "value": "1.6 million",
+        "label": "observations"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c03",
+      "asset": "hubble:heic2408b",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic2408b/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.731,
+      "src_out": 16.269,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 77.9,
+      "t1": 84.104,
+      "label": "NASA · HUBBLE · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c02",
+      "asset": "hubble:heic1608c",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261228T235253072259Z/footage/hubble_heic1608c/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.295,
+      "src_out": 15.705,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 84.104,
+      "t1": 89.18,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}
