@@ -1,0 +1,178 @@
+{
+  "title": "A space probe touched an asteroid millions of kilometres away",
+  "description": "In October 2020, NASA's OSIRIS-REx spacecraft briefly touched the surface of asteroid Bennu. It collected dark, ancient rocks and returned them safely to Earth.",
+  "hook_card": "Touching an asteroid.",
+  "shots": [
+    {
+      "id": "shot_000",
+      "panel_id": "c00",
+      "narration": "Watch a robot arm touch an asteroid more than 320 million kilometres from Earth.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_001",
+      "panel_id": "c02",
+      "narration": "The target was Bennu, a rubble-pile asteroid about 500 metres wide.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_002",
+      "panel_id": "c05",
+      "narration": "OSIRIS-REx reached Bennu in December 2018 to study the dark, rocky surface.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_003",
+      "panel_id": "c04",
+      "narration": "On 20 October 2020, the spacecraft descended toward the rugged ground.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_004",
+      "panel_id": "c00",
+      "narration": "Its metal arm touched the surface for a few seconds.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_005",
+      "panel_id": "c06",
+      "narration": "Instead of solid ground, the surface gave way like a ball pit.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_006",
+      "panel_id": "c01",
+      "narration": "The arm sank about half a metre before thrusters pulled it back.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_007",
+      "panel_id": "c03",
+      "narration": "It collected 121.6 grams, the largest sample returned from beyond the Moon.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_008",
+      "panel_id": "c04",
+      "narration": "The sample capsule landed in the Utah desert on 24 September 2023.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    },
+    {
+      "id": "shot_009",
+      "panel_id": "c06",
+      "narration": "The rocks contain water-bearing minerals and organic molecules.",
+      "fact_ids": [],
+      "motion": "footage",
+      "emphasis": "normal"
+    }
+  ],
+  "narration": "Watch a robot arm touch an asteroid more than 320 million kilometres from Earth. The target was Bennu, a rubble-pile asteroid about 500 metres wide. OSIRIS-REx reached Bennu in December 2018 to study the dark, rocky surface. On 20 October 2020, the spacecraft descended toward the rugged ground. Its metal arm touched the surface for a few seconds. Instead of solid ground, the surface gave way like a ball pit. The arm sank about half a metre before thrusters pulled it back. It collected 121.6 grams, the largest sample returned from beyond the Moon. The sample capsule landed in the Utah desert on 24 September 2023. The rocks contain water-bearing minerals and organic molecules.",
+  "event": {
+    "id": "film_bennu_20261229T213019954067Z",
+    "title": "Touching an asteroid.",
+    "series": "NASA footage",
+    "issue": "bennu",
+    "year": 2026,
+    "publisher": "NASA",
+    "universe": "science",
+    "scenario": "bennu",
+    "_source": "film",
+    "url": "",
+    "source_urls": [
+      "https://images.nasa.gov/details/GSFC_20200226_M4795_BennuGlobal",
+      "https://images.nasa.gov/details/GSFC_20201008_M13729_BennuTour",
+      "https://images.nasa.gov/details/GSFC_20210415_M13837_Flyover",
+      "https://images.nasa.gov/details/GSFC_20210511_M13857_OREx_Imagery"
+    ]
+  },
+  "scenario": "bennu",
+  "beats": [
+    {
+      "clip": "c00",
+      "narration": "Watch a robot arm touch an asteroid more than 320 million kilometres from Earth.",
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c02",
+      "narration": "The target was Bennu, a rubble-pile asteroid about 500 metres wide.",
+      "label": "NASA · BENNU · 2018",
+      "callout": null
+    },
+    {
+      "clip": "c05",
+      "narration": "OSIRIS-REx reached Bennu in December 2018 to study the dark, rocky surface.",
+      "label": "NASA · OSIRIS-REx · 2018",
+      "callout": null
+    },
+    {
+      "clip": "c04",
+      "narration": "On 20 October 2020, the spacecraft descended toward the rugged ground.",
+      "label": "NASA · BENNU · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c00",
+      "narration": "Its metal arm touched the surface for a few seconds.",
+      "label": "NASA · OSIRIS-REx · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "Instead of solid ground, the surface gave way like a ball pit.",
+      "label": "NASA · BENNU · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c01",
+      "narration": "The arm sank about half a metre before thrusters pulled it back.",
+      "label": "NASA · BENNU · 2020",
+      "callout": null
+    },
+    {
+      "clip": "c03",
+      "narration": "It collected 121.6 grams, the largest sample returned from beyond the Moon.",
+      "label": "NASA · OSIRIS-REx · 2023",
+      "callout": {
+        "value": "121.6 g",
+        "label": "brought home"
+      }
+    },
+    {
+      "clip": "c04",
+      "narration": "The sample capsule landed in the Utah desert on 24 September 2023.",
+      "label": "NASA · UTAH · 2023",
+      "callout": null
+    },
+    {
+      "clip": "c06",
+      "narration": "The rocks contain water-bearing minerals and organic molecules.",
+      "label": "NASA · BENNU SAMPLE · 2023",
+      "callout": null
+    }
+  ],
+  "closing": "Bennu has a 1-in-2,700 chance of hitting Earth in 2182.",
+  "panel_validation": {
+    "passed": true,
+    "shots": [],
+    "generated": true
+  }
+}
