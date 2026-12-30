@@ -1,0 +1,357 @@
+{
+  "duration": 76.15,
+  "handle": "@Facctsaboutspace",
+  "hook": "The Moon in 4K",
+  "kicker": "NASA visualization",
+  "closing": "The footprints remain untouched in the lunar dust.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.127,
+      "src_out": 12.643,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        112,
+        1920,
+        968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.182,
+      "label": "NASA · LRO · 2019",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.419,
+      "src_out": 8.811,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.182,
+      "t1": 11.24,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.583,
+      "src_out": 16.417,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 11.24,
+      "t1": 17.74,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 3.638,
+      "src_out": 10.032,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 17.74,
+      "t1": 23.8,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 3.868,
+      "src_out": 9.802,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 23.8,
+      "t1": 29.4,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.803,
+      "src_out": 16.197,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 29.4,
+      "t1": 35.461,
+      "label": "NASA · LRO · 2011",
+      "callout": {
+        "value": "3.8 cm",
+        "label": "farther away every year"
+      },
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 3,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.739,
+      "src_out": 12.031,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        112,
+        1920,
+        968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 35.461,
+      "t1": 40.42,
+      "label": "",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 3.688,
+      "src_out": 9.982,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 40.42,
+      "t1": 46.38,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.343,
+      "src_out": 15.657,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 46.38,
+      "t1": 51.36,
+      "label": "NASA · LRO · 2011",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20110315_LRO_m10146_PDS",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20110315_lro_m10146_pds/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 2.538,
+      "src_out": 11.132,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 51.36,
+      "t1": 59.62,
+      "label": "NASA · LRO · 2011",
+      "callout": {
+        "value": "-230 °C",
+        "label": "inside polar craters"
+      },
+      "kind": "visualization",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 7,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 2.148,
+      "src_out": 10.082,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 59.62,
+      "t1": 67.22,
+      "label": "NASA · LRO · 2019",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20190513_m4714_Lee_Lincoln_Scarp_Moon_Flyover",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T205024789927Z/footage/nasa_gsfc_20190513_m4714_lee_lincoln_scarp_moon_flyover/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 4.753,
+      "src_out": 14.017,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        112,
+        1920,
+        968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 67.22,
+      "t1": 76.15,
+      "label": "NASA · LRO · 2019",
+      "callout": null,
+      "kind": "visualization",
+      "transition": "cut"
+    }
+  ]
+}
