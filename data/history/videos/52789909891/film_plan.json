@@ -1,0 +1,517 @@
+{
+  "duration": 98.3,
+  "handle": "@Facctsaboutspace",
+  "hook": "Farther than Apollo.",
+  "kicker": "Real footage · NASA",
+  "closing": "Artemis I completed its flight around the Moon in 2022.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_dl_1_2022_325_1209_shared_art001m1013251209/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.583,
+      "src_out": 16.417,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        12,
+        1280,
+        596
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.5,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_saw2_2022_325_1230b_shared_art001m1203251230b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.983,
+      "src_out": 16.017,
+      "speed": 1.0,
+      "focus": [
+        0.4,
+        0.45
+      ],
+      "active": [
+        0,
+        0,
+        1920,
+        976
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.5,
+      "t1": 12.2,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c03",
+      "asset": "nasa:art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art001m1013241924art_dl_1_2022_324_1924_43000_1724160_1/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.949,
+      "src_out": 16.051,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": [
+        0,
+        144,
+        652,
+        576
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 12.2,
+      "t1": 17.97,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c05",
+      "asset": "nasa:art001m1013241859ART-DL-1_2022_324_1859_53000_11202022_000000-033946",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art001m1013241859art_dl_1_2022_324_1859_53000_11202022_/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.473,
+      "src_out": 15.527,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 17.97,
+      "t1": 22.69,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c02",
+      "asset": "nasa:ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_saw2_2022_325_1230b_shared_art001m1203251230b/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.616,
+      "src_out": 16.384,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": [
+        0,
+        0,
+        1920,
+        928
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 22.69,
+      "t1": 29.125,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c06",
+      "asset": "nasa:Flight Day 14",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_flight_day_14/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.201,
+      "src_out": 15.799,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        2,
+        214,
+        984,
+        864
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 29.125,
+      "t1": 34.39,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c07",
+      "asset": "nasa:FD14 SAW",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_fd14_saw/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.688,
+      "src_out": 17.312,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 34.39,
+      "t1": 42.68,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c04",
+      "asset": "nasa:art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art001m1013241924art_dl_1_2022_324_1924_43000_1724160_1/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 2.532,
+      "src_out": 8.938,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.45
+      ],
+      "active": [
+        2,
+        152,
+        648,
+        568
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 42.68,
+      "t1": 48.752,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c02",
+      "asset": "nasa:ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_saw2_2022_325_1230b_shared_art001m1203251230b/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.349,
+      "src_out": 15.651,
+      "speed": 1.0,
+      "focus": [
+        0.55,
+        0.5
+      ],
+      "active": [
+        0,
+        0,
+        1920,
+        928
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 48.752,
+      "t1": 53.72,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c01",
+      "asset": "nasa:ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_saw2_2022_325_1230b_shared_art001m1203251230b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.908,
+      "src_out": 17.092,
+      "speed": 1.0,
+      "focus": [
+        0.4,
+        0.45
+      ],
+      "active": [
+        0,
+        0,
+        1920,
+        976
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 53.72,
+      "t1": 61.57,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c06",
+      "asset": "nasa:Flight Day 14",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_flight_day_14/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.885,
+      "src_out": 16.115,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        2,
+        214,
+        984,
+        864
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 61.57,
+      "t1": 67.466,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 6,
+      "clip": "c00",
+      "asset": "nasa:ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_dl_1_2022_325_1209_shared_art001m1013251209/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.421,
+      "src_out": 15.579,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        12,
+        1280,
+        596
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 67.466,
+      "t1": 72.29,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c04",
+      "asset": "nasa:art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art001m1013241924art_dl_1_2022_324_1924_43000_1724160_1/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 2.64,
+      "src_out": 8.83,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.45
+      ],
+      "active": [
+        2,
+        152,
+        648,
+        568
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 72.29,
+      "t1": 78.148,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": {
+        "value": "2,800 °C",
+        "label": "on the heat shield"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 7,
+      "clip": "c00",
+      "asset": "nasa:ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_dl_1_2022_325_1209_shared_art001m1013251209/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.437,
+      "src_out": 15.563,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        12,
+        1280,
+        596
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 78.148,
+      "t1": 82.94,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c00",
+      "asset": "nasa:ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_dl_1_2022_325_1209_shared_art001m1013251209/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.583,
+      "src_out": 16.417,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        0,
+        12,
+        1280,
+        596
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 82.94,
+      "t1": 89.44,
+      "label": "NASA · ARTEMIS I · 2022",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c01",
+      "asset": "nasa:ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261230T161855474727Z/footage/nasa_art_saw2_2022_325_1230b_shared_art001m1203251230b/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 8.403,
+      "src_out": 17.597,
+      "speed": 1.0,
+      "focus": [
+        0.4,
+        0.45
+      ],
+      "active": [
+        0,
+        0,
+        1920,
+        976
+      ],
+      "crop_width": 1.0,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 89.44,
+      "t1": 98.3,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "script": {
+    "title": "The spacecraft that flew farther than any built for humans",
+    "description": "In 2022, the Artemis I mission sent the uncrewed Orion capsule on a record-breaking journey around the Moon. This mission tested the limits of human-rated spacecraft before the next generation of lunar explorers takes flight.",
+    "hook_card": "Farther than Apollo.",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "This capsule flew farther from Earth than any spacecraft built for humans, reaching a distance of 432,000 kilometres.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c03",
+        "narration": "The mission began on 16 November 2022, launched by the Space Launch System, the most powerful rocket ever to fly.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c05",
+        "narration": "The uncrewed Orion capsule spent 25.5 days in space, drifting through the black void with Earth visible in the distance.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c07",
+        "narration": "Cameras mounted on the solar arrays capture this view, showing our home planet and the Moon together in a single frame.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c02",
+        "narration": "Inside the cabin, a mannequin nicknamed Commander Moonikin Campos sits in the commander's seat, wired with sensors to record the journey.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c01",
+        "narration": "As Orion passes the lunar limb, it prepares for the high-speed return journey toward the Pacific Ocean.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c06",
+        "narration": "The capsule hits the atmosphere at 40,000 kilometres per hour, creating intense friction against the outer shell.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c04",
+        "narration": "The heat shield reaches 2,800 °C, protecting the interior of the capsule during the high-speed descent through the atmosphere.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c00",
+        "narration": "On 11 December 2022, the Orion capsule splashes down in the Pacific, completing its 25.5-day mission around the Moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "This capsule flew farther from Earth than any spacecraft built for humans, reaching a distance of 432,000 kilometres. The mission began on 16 November 2022, launched by the Space Launch System, the most powerful rocket ever to fly. The uncrewed Orion capsule spent 25.5 days in space, drifting through the black void with Earth visible in the distance. Cameras mounted on the solar arrays capture this view, showing our home planet and the Moon together in a single frame. Inside the cabin, a mannequin nicknamed Commander Moonikin Campos sits in the commander's seat, wired with sensors to record the journey. As Orion passes the lunar limb, it prepares for the high-speed return journey toward the Pacific Ocean. The capsule hits the atmosphere at 40,000 kilometres per hour, creating intense friction against the outer shell. The heat shield reaches 2,800 °C, protecting the interior of the capsule during the high-speed descent through the atmosphere. On 11 December 2022, the Orion capsule splashes down in the Pacific, completing its 25.5-day mission around the Moon.",
+    "event": {
+      "id": "film_artemis-1_20261230T161855474727Z",
+      "title": "Farther than Apollo.",
+      "series": "NASA footage",
+      "issue": "artemis-1",
+      "year": 2026,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "artemis-1",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209",
+        "https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B",
+        "https://images.nasa.gov/details/FD14 SAW",
+        "https://images.nasa.gov/details/Flight Day 14",
+        "https://images.nasa.gov/details/art001m1013241859ART-DL-1_2022_324_1859_53000_11202022_000000-033946",
+        "https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022"
+      ]
+    },
+    "scenario": "artemis-1",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "This capsule flew farther from Earth than any spacecraft built for humans, reaching a distance of 432,000 kilometres.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "The mission began on 16 November 2022, launched by the Space Launch System, the most powerful rocket ever to fly.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "The uncrewed Orion capsule spent 25.5 days in space, drifting through the black void with Earth visible in the distance.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "Cameras mounted on the solar arrays capture this view, showing our home planet and the Moon together in a single frame.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "Inside the cabin, a mannequin nicknamed Commander Moonikin Campos sits in the commander's seat, wired with sensors to record the journey.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "As Orion passes the lunar limb, it prepares for the high-speed return journey toward the Pacific Ocean.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c06",
+        "narration": "The capsule hits the atmosphere at 40,000 kilometres per hour, creating intense friction against the outer shell.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "The heat shield reaches 2,800 °C, protecting the interior of the capsule during the high-speed descent through the atmosphere.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": {
+          "value": "2,800 °C",
+          "label": "on the heat shield"
+        }
+      },
+      {
+        "clip": "c00",
+        "narration": "On 11 December 2022, the Orion capsule splashes down in the Pacific, completing its 25.5-day mission around the Moon.",
+        "label": "NASA · ARTEMIS I · 2022",
+        "callout": null
+      }
+    ],
+    "closing": "Artemis I completed its flight around the Moon in 2022.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "In 2022, the Artemis I mission sent the uncrewed Orion capsule on a record-breaking journey around the Moon. This mission tested the limits of human-rated spacecraft before the next generation of lunar explorers takes flight.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Earthset as Orion Prepares for Outbound Powered Flyby (https://images.nasa.gov/details/ART-DL-1_2022_325_1209_SHARED_art001m1013251209); JSC — Flight Day 6: Orion Captures Earthset (https://images.nasa.gov/details/ART-SAW2_2022_325_1230B_SHARED_art001m1203251230B); JSC — Artemis I Flight Day Five: Orion and the Moon (https://images.nasa.gov/details/art001m1013241924ART-DL-1_2022_324_1924_43000_1724160_11202022); JSC — Artemis I Flight Day 5: Orion and Earth (https://images.nasa.gov/details/art001m1013241859ART-DL-1_2022_324_1859_53000_11202022_000000-033946); JSC — Artemis I Flight Day 14: Orion Sees the Earth and Moon (https://images.nasa.gov/details/Flight Day 14); JSC — Flight Day 14: Orion's Solar Array Splits Earth and Moon (https://images.nasa.gov/details/FD14 SAW)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "The spacecraft that flew farther than any built for humans\n\nIn 2022, the Artemis I mission sent the uncrewed Orion capsule on a record-breaking journey around the Moon. This mission tested the limits of human-rated spacecraft before the next generation of lunar explorers takes flight.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
