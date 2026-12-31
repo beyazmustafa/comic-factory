@@ -1,0 +1,451 @@
+{
+  "duration": 81.1,
+  "handle": "@Facctsaboutspace",
+  "hook": "The Sun, every twelve seconds.",
+  "kicker": "Real footage · NASA",
+  "closing": "The Sun's magnetic poles swap places roughly every eleven years.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 6.468,
+      "src_out": 13.302,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        124,
+        3348,
+        1968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 6.5,
+      "label": "NASA · SDO · 2016",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20140404_SDO_m11517_Flare",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20140404_sdo_m11517_flare/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 10.153,
+      "src_out": 15.847,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.55
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 6.5,
+      "t1": 11.86,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c04",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.443,
+      "src_out": 16.557,
+      "speed": 1.0,
+      "focus": [
+        0.6,
+        0.45
+      ],
+      "active": [
+        0,
+        320,
+        1656,
+        760
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 11.86,
+      "t1": 18.64,
+      "label": "NASA · SDO · 2014",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c06",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 6.103,
+      "src_out": 12.897,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.4
+      ],
+      "active": [
+        108,
+        480,
+        1332,
+        600
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 18.64,
+      "t1": 25.1,
+      "label": "NASA · SDO · 2015",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c02",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 2.338,
+      "src_out": 11.592,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 25.1,
+      "t1": 34.02,
+      "label": "NASA · SDO · 2016",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.368,
+      "src_out": 16.202,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.5
+      ],
+      "active": [
+        0,
+        68,
+        3348,
+        2024
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 34.02,
+      "t1": 40.52,
+      "label": "NASA · SDO · 2016",
+      "callout": {
+        "value": "1,000,000 °C",
+        "label": "the outer atmosphere"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 4,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 5.028,
+      "src_out": 11.102,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.45
+      ],
+      "active": [
+        414,
+        102,
+        1092,
+        752
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 40.52,
+      "t1": 46.26,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c01",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 0.0,
+      "src_out": 3.2,
+      "speed": 0.8,
+      "focus": [
+        0.65,
+        0.5
+      ],
+      "active": [
+        0,
+        68,
+        3348,
+        2024
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 46.26,
+      "t1": 49.927,
+      "label": "NASA · SDO · 2015",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 16.13,
+      "src_out": 19.0,
+      "speed": 0.8,
+      "focus": [
+        0.65,
+        0.45
+      ],
+      "active": [
+        414,
+        102,
+        1092,
+        752
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 49.927,
+      "t1": 53.181,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c06",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.024,
+      "src_out": 9.976,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.4
+      ],
+      "active": [
+        108,
+        480,
+        1332,
+        600
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 53.181,
+      "t1": 53.8,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c05",
+      "asset": "nasa:GSFC_20150630_SDO_m11908_ArchingEruption",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20150630_sdo_m11908_archingeruption/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 3.978,
+      "src_out": 12.152,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.45
+      ],
+      "active": [
+        414,
+        102,
+        1092,
+        752
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 53.8,
+      "t1": 61.64,
+      "label": "NASA · SDO · 2015",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 7,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 5.253,
+      "src_out": 14.517,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        124,
+        3348,
+        1968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 61.64,
+      "t1": 70.57,
+      "label": "NASA · SDO · 2016",
+      "callout": {
+        "value": "8 min 20 s",
+        "label": "for its light to reach us"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c03",
+      "asset": "nasa:GSFC_20140404_SDO_m11517_Flare",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20140404_sdo_m11517_flare/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 9.938,
+      "src_out": 16.062,
+      "speed": 1.0,
+      "focus": [
+        0.65,
+        0.55
+      ],
+      "active": null,
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 70.57,
+      "t1": 76.362,
+      "label": "NASA · SDO · 2014",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c00",
+      "asset": "nasa:GSFC_20160426_SDO_m12224_SolarFlare_4K",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T205858770542Z/footage/nasa_gsfc_20160426_sdo_m12224_solarflare_4k/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.349,
+      "src_out": 12.421,
+      "speed": 1.0,
+      "focus": [
+        0.75,
+        0.45
+      ],
+      "active": [
+        0,
+        124,
+        3348,
+        1968
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 76.362,
+      "t1": 81.1,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}
