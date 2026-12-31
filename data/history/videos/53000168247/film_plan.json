@@ -1,0 +1,345 @@
+{
+  "duration": 77.4,
+  "handle": "@Facctsaboutspace",
+  "hook": "Seven minutes of terror.",
+  "kicker": "Real footage · NASA",
+  "closing": "This was the first time a landing on another planet was filmed.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:JPL-20210222-M2020f-0001-Perseverance Rover’s Descent and Touchdown on Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0001_perseverance_rover_s_descent_a/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.863,
+      "src_out": 16.137,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        842,
+        0,
+        2264,
+        1808
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 5.94,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_nhq_2021_0222_vf_nasa_provides_first_front_row_seat_to_/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.403,
+      "src_out": 15.597,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        570,
+        0,
+        2700,
+        2160
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 5.94,
+      "t1": 10.8,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c02",
+      "asset": "nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_nhq_2021_0222_vf_nasa_provides_first_front_row_seat_to_/clip_1.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 7.518,
+      "src_out": 13.682,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        570,
+        0,
+        2700,
+        2160
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 10.8,
+      "t1": 16.63,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": {
+        "value": "20,000 km/h",
+        "label": "speed at entry"
+      },
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c03",
+      "asset": "nasa:NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_nhq_2021_0222_vf_nasa_provides_first_front_row_seat_to_/clip_2.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 10.448,
+      "src_out": 15.552,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": [
+        842,
+        0,
+        2264,
+        1808
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 16.63,
+      "t1": 21.4,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 2.203,
+      "src_out": 10.097,
+      "speed": 1.0,
+      "focus": [
+        0.35,
+        0.35
+      ],
+      "active": [
+        4,
+        30,
+        1916,
+        900
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 21.4,
+      "t1": 28.96,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c05",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.0,
+      "src_out": 9.07,
+      "speed": 0.978,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 28.96,
+      "t1": 37.9,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": {
+        "value": "11 min",
+        "label": "for the signal to reach Earth"
+      },
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c07",
+      "asset": "nasa:JPL-20201221-M2020f-0002-EDL Full Version w SFX",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20201221_m2020f_0002_edl_full_version_w_sfx/clip_0.mp4",
+      "width": 3840,
+      "height": 2160,
+      "src_in": 9.093,
+      "src_out": 16.907,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.6
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 37.9,
+      "t1": 45.38,
+      "label": "NASA · MARS 2020 · 2020",
+      "callout": null,
+      "kind": "animation",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c06",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.208,
+      "src_out": 8.862,
+      "speed": 1.0,
+      "focus": [
+        0.8,
+        0.6
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 45.38,
+      "t1": 53.7,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c06",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_2.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 1.293,
+      "src_out": 7.777,
+      "speed": 1.0,
+      "focus": [
+        0.8,
+        0.6
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 53.7,
+      "t1": 59.85,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 7,
+      "clip": "c04",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_0.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 1.703,
+      "src_out": 10.597,
+      "speed": 1.0,
+      "focus": [
+        0.35,
+        0.35
+      ],
+      "active": [
+        4,
+        30,
+        1916,
+        900
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 59.85,
+      "t1": 68.41,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c05",
+      "asset": "nasa:JPL-20210222-M2020f-0002-NASA’S Perseverance Rover’s First 360 View of Mars",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20261231T163248453622Z/footage/nasa_jpl_20210222_m2020f_0002_nasa_s_perseverance_rover_s_fi/clip_1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "src_in": 0.0,
+      "src_out": 9.07,
+      "speed": 0.973,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.5,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 68.41,
+      "t1": 77.4,
+      "label": "NASA · MARS 2020 · 2021",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}
