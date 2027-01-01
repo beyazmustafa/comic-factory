@@ -8197,5 +8197,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "ebU2Ble7dhQ",
+    "platform": "youtube",
+    "run_id": "53201756910",
+    "published_at": "2027-01-01T21:42:00+00:00",
+    "event": {
+      "title": "The first flight on another planet",
+      "series": "NASA footage",
+      "issue": "ingenuity",
+      "year": 2027,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 9,
+      "words": 130,
+      "duration": 76.2,
+      "words_per_minute": 102,
+      "hook": "This is the first powered, controlled flight on another world, captured directly from the Martian surface.",
+      "hook_words": 16,
+      "title": "How a tiny helicopter flew on Mars",
+      "title_length": 34,
+      "emphasis": {
+        "normal": 9
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
