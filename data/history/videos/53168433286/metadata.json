@@ -1,0 +1,168 @@
+{
+  "script": {
+    "title": "A spacecraft is travelling to a frozen moon with an ocean",
+    "description": "NASA's Europa Clipper is on its way to investigate Europa, a moon of Jupiter. Deep beneath its ice crust lies a vast ocean kept liquid by gravitational forces.",
+    "hook_card": "An ocean under the ice.",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c02",
+        "narration": "Europa is slightly smaller than our Moon, with a surface of water ice cracked by long reddish lines.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c03",
+        "narration": "Beneath 15 to 25 km of ice lies a salty ocean that may hold about twice the water of Earth's oceans.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c04",
+        "narration": "Jupiter's gravity flexes the moon as it orbits, and that flexing keeps the ocean liquid.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c03",
+        "narration": "In September 2022 Juno flew about 350 km from Europa's surface and photographed its ice.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c00",
+        "narration": "Europa Clipper launched on 14 October 2024 to explore this world.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c01",
+        "narration": "It is the largest spacecraft NASA has built for a planetary mission, with solar arrays spanning about 30 metres.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c02",
+        "narration": "It arrives at Jupiter in 2030 and will make 49 flybys of Europa, some as low as 25 km.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c01",
+        "narration": "The spacecraft will spend years in deep space studying the distant moon.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "Europa is slightly smaller than our Moon, with a surface of water ice cracked by long reddish lines. Beneath 15 to 25 km of ice lies a salty ocean that may hold about twice the water of Earth's oceans. Jupiter's gravity flexes the moon as it orbits, and that flexing keeps the ocean liquid. In September 2022 Juno flew about 350 km from Europa's surface and photographed its ice. Europa Clipper launched on 14 October 2024 to explore this world. It is the largest spacecraft NASA has built for a planetary mission, with solar arrays spanning about 30 metres. It arrives at Jupiter in 2030 and will make 49 flybys of Europa, some as low as 25 km. The spacecraft will spend years in deep space studying the distant moon.",
+    "event": {
+      "id": "film_europa_20270101T164920852451Z",
+      "title": "An ocean under the ice.",
+      "series": "NASA footage",
+      "issue": "europa",
+      "year": 2027,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "europa",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://esahubble.org/videos/heic1322a/",
+        "https://esahubble.org/videos/heic1322b/",
+        "https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations"
+      ]
+    },
+    "scenario": "europa",
+    "beats": [
+      {
+        "clip": "c02",
+        "narration": "Europa is slightly smaller than our Moon, with a surface of water ice cracked by long reddish lines.",
+        "label": "NASA · EUROPA CLIPPER · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "Beneath 15 to 25 km of ice lies a salty ocean that may hold about twice the water of Earth's oceans.",
+        "label": "ESA · HUBBLE · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "Jupiter's gravity flexes the moon as it orbits, and that flexing keeps the ocean liquid.",
+        "label": "ESA · HUBBLE · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "In September 2022 Juno flew about 350 km from Europa's surface and photographed its ice.",
+        "label": "ESA · HUBBLE · 2020",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "Europa Clipper launched on 14 October 2024 to explore this world.",
+        "label": "NASA · EUROPA CLIPPER · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "It is the largest spacecraft NASA has built for a planetary mission, with solar arrays spanning about 30 metres.",
+        "label": "NASA · EUROPA CLIPPER · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "It arrives at Jupiter in 2030 and will make 49 flybys of Europa, some as low as 25 km.",
+        "label": "NASA · EUROPA CLIPPER · 2024",
+        "callout": {
+          "value": "49",
+          "label": "flybys planned"
+        }
+      },
+      {
+        "clip": "c01",
+        "narration": "The spacecraft will spend years in deep space studying the distant moon.",
+        "label": "NASA · EUROPA CLIPPER · 2024",
+        "callout": null
+      }
+    ],
+    "closing": "A salty ocean awaits beneath 15 to 25 km of ice.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "NASA's Europa Clipper is on its way to investigate Europa, a moon of Jupiter. Deep beneath its ice crust lies a vast ocean kept liquid by gravitational forces.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JPL — NASA’s Europa Clipper Mission Animations (https://images.nasa.gov/details/JPL-20220310-CLIPPRf-0001-Europa Clipper Mission Animations); NASA, ESA, and M. Kornmesser Science Credit: NASA, ESA, L. Roth (Southwest Research Institute and University of Cologne, — Flying past Europa’s plumes (artist’s impression) (https://esahubble.org/videos/heic1322b/); NASA, ESA, and M. Kornmesser. Science Credit: NASA, ESA, L. Roth (Southwest Research Institute and University of Cologne — Illustrated fly-by of Europa's plumes (artist's impression) (https://esahubble.org/videos/heic1322a/)\nLicences: CC BY 4.0, public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "A spacecraft is travelling to a frozen moon with an ocean\n\nNASA's Europa Clipper is on its way to investigate Europa, a moon of Jupiter. Deep beneath its ice crust lies a vast ocean kept liquid by gravitational forces.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}

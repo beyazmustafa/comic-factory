@@ -8156,5 +8156,46 @@
     },
     "experiment": null,
     "stats": {}
+  },
+  {
+    "video_id": "3nAEeRUIzCI",
+    "platform": "youtube",
+    "run_id": "53168433286",
+    "published_at": "2027-01-01T17:12:17+00:00",
+    "event": {
+      "title": "An ocean under the ice.",
+      "series": "NASA footage",
+      "issue": "europa",
+      "year": 2027,
+      "publisher": "NASA"
+    },
+    "profile": {
+      "shots": 8,
+      "words": 130,
+      "duration": 71.2,
+      "words_per_minute": 109,
+      "hook": "Europa is slightly smaller than our Moon, with a surface of water ice cracked by long reddish lines.",
+      "hook_words": 18,
+      "title": "A spacecraft is travelling to a frozen moon with an ocean",
+      "title_length": 57,
+      "emphasis": {
+        "normal": 8
+      }
+    },
+    "voice": "Charon",
+    "visibility": "public",
+    "review": {
+      "mode": "film",
+      "scores": {
+        "subtitle_sync": 100,
+        "scene_match": 100,
+        "delivery": 100,
+        "visual_readability": 95
+      },
+      "issues": [],
+      "summary": "Documentary edit from NASA footage; narration aligned per chunk at synthesis."
+    },
+    "experiment": null,
+    "stats": {}
   }
 ]
