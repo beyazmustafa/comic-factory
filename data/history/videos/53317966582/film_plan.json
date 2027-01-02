@@ -1,0 +1,342 @@
+{
+  "duration": 71.1,
+  "handle": "@Facctsaboutspace",
+  "hook": "Inside the Eye",
+  "kicker": "Real footage · NASA",
+  "closing": "The station flies past, but the storm rages on.",
+  "hook_seconds": 3.4,
+  "end_seconds": 2.8,
+  "dissolve_frames": 10,
+  "shots": [
+    {
+      "beat": 0,
+      "clip": "c00",
+      "asset": "nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000130_expedition_71_international_space_statio/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.309,
+      "src_out": 15.691,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.55
+      ],
+      "active": [
+        196,
+        0,
+        892,
+        504
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 0.0,
+      "t1": 5.049,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 0,
+      "clip": "c01",
+      "asset": "nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000130_expedition_71_international_space_statio/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.768,
+      "src_out": 15.232,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.42
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 5.049,
+      "t1": 9.18,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 1,
+      "clip": "c02",
+      "asset": "nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000130_expedition_71_international_space_statio/clip_2.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.993,
+      "src_out": 17.007,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.55
+      ],
+      "active": [
+        166,
+        0,
+        860,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 9.18,
+      "t1": 16.86,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 2,
+      "clip": "c04",
+      "asset": "nasa:jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000173_international_space_station_cameras_capt/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.028,
+      "src_out": 15.972,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.4
+      ],
+      "active": [
+        6,
+        0,
+        1108,
+        720
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 16.86,
+      "t1": 22.47,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 3,
+      "clip": "c03",
+      "asset": "nasa:jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000173_international_space_station_cameras_capt/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.603,
+      "src_out": 17.397,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 22.47,
+      "t1": 30.93,
+      "label": "NASA · ISS · 2024",
+      "callout": {
+        "value": "250 km/h",
+        "label": "in the eyewall"
+      },
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 4,
+      "clip": "c06",
+      "asset": "nasa:iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_iss072m262701649_live_views_of_hurricane_helene_from_th/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.153,
+      "src_out": 16.847,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "active": [
+        6,
+        10,
+        1220,
+        416
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 30.93,
+      "t1": 38.29,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 5,
+      "clip": "c07",
+      "asset": "nasa:iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_iss072m262701649_live_views_of_hurricane_helene_from_th/clip_2.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.888,
+      "src_out": 16.112,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 38.29,
+      "t1": 44.18,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 6,
+      "clip": "c05",
+      "asset": "nasa:iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_iss072m262701649_live_views_of_hurricane_helene_from_th/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.253,
+      "src_out": 16.747,
+      "speed": 1.0,
+      "focus": [
+        0.6,
+        0.4
+      ],
+      "active": [
+        588,
+        8,
+        692,
+        644
+      ],
+      "crop_width": 0.32,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 44.18,
+      "t1": 51.34,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "dissolve"
+    },
+    {
+      "beat": 7,
+      "clip": "c07",
+      "asset": "nasa:iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_iss072m262701649_live_views_of_hurricane_helene_from_th/clip_2.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 8.623,
+      "src_out": 17.377,
+      "speed": 1.0,
+      "focus": [
+        0.5,
+        0.3
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 51.34,
+      "t1": 59.76,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c00",
+      "asset": "nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000130_expedition_71_international_space_statio/clip_0.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 9.715,
+      "src_out": 16.285,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.55
+      ],
+      "active": [
+        196,
+        0,
+        892,
+        504
+      ],
+      "crop_width": 0.6,
+      "zoom": [
+        1.06,
+        1.0
+      ],
+      "t0": 59.76,
+      "t1": 65.997,
+      "label": "NASA · ISS · 2024",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    },
+    {
+      "beat": 8,
+      "clip": "c01",
+      "asset": "nasa:jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+      "file": "/home/runner/work/comic-factory/comic-factory/data/runs/20270102T153224568309Z/footage/nasa_jsc2024m000130_expedition_71_international_space_statio/clip_1.mp4",
+      "width": 1280,
+      "height": 720,
+      "src_in": 10.282,
+      "src_out": 15.718,
+      "speed": 1.0,
+      "focus": [
+        0.45,
+        0.42
+      ],
+      "active": null,
+      "crop_width": 0.32,
+      "zoom": [
+        1.0,
+        1.06
+      ],
+      "t0": 65.997,
+      "t1": 71.1,
+      "label": "",
+      "callout": null,
+      "kind": "footage",
+      "transition": "cut"
+    }
+  ]
+}

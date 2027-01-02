@@ -1,0 +1,182 @@
+{
+  "script": {
+    "title": "How Hurricanes Look From Space Station Orbit",
+    "description": "Astronauts aboard the International Space Station capture massive atmospheric storms from orbit. High above Earth, weather satellites monitor these rotating storm systems in real time.",
+    "hook_card": "Inside the Eye",
+    "shots": [
+      {
+        "id": "shot_000",
+        "panel_id": "c00",
+        "narration": "A hurricane can stretch more than 1,000 km across, showing its immense scale from orbit.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_001",
+        "panel_id": "c01",
+        "narration": "The eye of a hurricane is typically 30 to 65 km wide and almost calm.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_002",
+        "panel_id": "c04",
+        "narration": "The strongest winds blow in the eyewall directly surrounding that quiet center.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_003",
+        "panel_id": "c02",
+        "narration": "In a category 5 storm, the eyewall winds exceed 250 km/h.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_004",
+        "panel_id": "c06",
+        "narration": "A large hurricane can span over 1,000 km across the surface of the Earth.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_005",
+        "panel_id": "c03",
+        "narration": "Travelling at orbital speed, the space station crosses a storm in about two minutes.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_006",
+        "panel_id": "c05",
+        "narration": "Hurricanes spin anticlockwise north of the equator and clockwise south of it.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_007",
+        "panel_id": "c07",
+        "narration": "GOES weather satellites watch from 35,800 km up and can image a storm every thirty seconds.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      },
+      {
+        "id": "shot_008",
+        "panel_id": "c00",
+        "narration": "A mature hurricane releases heat at a rate about 200 times the world's electricity generation.",
+        "fact_ids": [],
+        "motion": "footage",
+        "emphasis": "normal"
+      }
+    ],
+    "narration": "A hurricane can stretch more than 1,000 km across, showing its immense scale from orbit. The eye of a hurricane is typically 30 to 65 km wide and almost calm. The strongest winds blow in the eyewall directly surrounding that quiet center. In a category 5 storm, the eyewall winds exceed 250 km/h. A large hurricane can span over 1,000 km across the surface of the Earth. Travelling at orbital speed, the space station crosses a storm in about two minutes. Hurricanes spin anticlockwise north of the equator and clockwise south of it. GOES weather satellites watch from 35,800 km up and can image a storm every thirty seconds. A mature hurricane releases heat at a rate about 200 times the world's electricity generation.",
+    "event": {
+      "id": "film_hurricane_20270102T153224568309Z",
+      "title": "Inside the Eye",
+      "series": "NASA footage",
+      "issue": "hurricane",
+      "year": 2027,
+      "publisher": "NASA",
+      "universe": "science",
+      "scenario": "hurricane",
+      "_source": "film",
+      "url": "",
+      "source_urls": [
+        "https://images.nasa.gov/details/iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926",
+        "https://images.nasa.gov/details/jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701",
+        "https://images.nasa.gov/details/jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008"
+      ]
+    },
+    "scenario": "hurricane",
+    "beats": [
+      {
+        "clip": "c00",
+        "narration": "A hurricane can stretch more than 1,000 km across, showing its immense scale from orbit.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c01",
+        "narration": "The eye of a hurricane is typically 30 to 65 km wide and almost calm.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c04",
+        "narration": "The strongest winds blow in the eyewall directly surrounding that quiet center.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c02",
+        "narration": "In a category 5 storm, the eyewall winds exceed 250 km/h.",
+        "label": "NASA · ISS · 2024",
+        "callout": {
+          "value": "250 km/h",
+          "label": "in the eyewall"
+        }
+      },
+      {
+        "clip": "c06",
+        "narration": "A large hurricane can span over 1,000 km across the surface of the Earth.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c03",
+        "narration": "Travelling at orbital speed, the space station crosses a storm in about two minutes.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c05",
+        "narration": "Hurricanes spin anticlockwise north of the equator and clockwise south of it.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c07",
+        "narration": "GOES weather satellites watch from 35,800 km up and can image a storm every thirty seconds.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      },
+      {
+        "clip": "c00",
+        "narration": "A mature hurricane releases heat at a rate about 200 times the world's electricity generation.",
+        "label": "NASA · ISS · 2024",
+        "callout": null
+      }
+    ],
+    "closing": "The station flies past, but the storm rages on.",
+    "panel_validation": {
+      "passed": true,
+      "shots": [],
+      "generated": true
+    },
+    "full_description": "Astronauts aboard the International Space Station capture massive atmospheric storms from orbit. High above Earth, weather satellites monitor these rotating storm systems in real time.\n\nReal footage and visualizations from public space-agency archives, edited for @Facctsaboutspace.\nFootage: JSC — Expedition 71 International Space Station Flyover of Hurricane Beryl - Monday, J (https://images.nasa.gov/details/jsc2024m000130_Expedition_71_International_Space_Station_Flyover_of_Hurricane_Beryl_240701); JSC — INTERNATIONAL SPACE STATION CAMERAS CAPTURE NEW VIEWS OF HURRICANE MILTON (https://images.nasa.gov/details/jsc2024m000173_International_Space_Station_Cameras_Capture_New_Views_Of_Hurricane_Milton_241008); JSC — Live Views of Hurricane Helene from the International Space Station – Thursday,  (https://images.nasa.gov/details/iss072m262701649_Live_Views_of_Hurricane_Helene_from_the_International_Space_Station_240926)\nLicences: public domain (NASA)\n",
+    "hashtags": [
+      "space",
+      "nasa",
+      "shorts",
+      "astronomy",
+      "science",
+      "universe",
+      "documentary"
+    ],
+    "instagram_caption": "How Hurricanes Look From Space Station Orbit\n\nAstronauts aboard the International Space Station capture massive atmospheric storms from orbit. High above Earth, weather satellites monitor these rotating storm systems in real time.\n\nFootage: NASA (public domain)."
+  },
+  "sources": [],
+  "voice": {
+    "voice": "none"
+  },
+  "editing_profile": "film-v1",
+  "language": "en"
+}
